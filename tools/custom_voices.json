@@ -1,0 +1,50 @@
+{
+  "nicolas": {
+    "es": "EBDuiZpb76d4NgbsNyXN",
+    "en": "vWJ6xLnJSukWwEskmyFW"
+  },
+  "ricky": {
+    "es": "bbMFD9elDJgsuLMcdUr9",
+    "en": "Uksk8K3iDMV8OP8ExVxT"
+  },
+  "barbara": {
+    "es": "v9psn6YA1OjTveJq9eHg",
+    "en": "9ZCaBClS3EAxBaQlKCFY"
+  },
+  "v_fem": {
+    "es": "yKSdWc9iLoqy8SKr3vVg",
+    "en": "mse24uOUO0vUtwmlSuSW"
+  },
+  "v_male": {
+    "es": "zIybPyqdVFC18UIjxJ7x",
+    "en": "khhcal8CFIgCYRwlmz99"
+  },
+  "_selection_report": {
+    "nicolas_es": {
+      "voice_id": "EBDuiZpb76d4NgbsNyXN",
+      "f0_med_hz": 102.1
+    },
+    "ricky_es": {
+      "voice_id": "bbMFD9elDJgsuLMcdUr9",
+      "cand": 2,
+      "f0_med_hz": 128.9
+    },
+    "barbara_es": {
+      "voice_id": "v9psn6YA1OjTveJq9eHg",
+      "cand": 2,
+      "f0_med_hz": 180.0
+    },
+    "nicolas_en": {
+      "voice_id": "vWJ6xLnJSukWwEskmyFW",
+      "cand": 1
+    },
+    "ricky_en": {
+      "voice_id": "Uksk8K3iDMV8OP8ExVxT",
+      "cand": 1
+    },
+    "barbara_en": {
+      "voice_id": "9ZCaBClS3EAxBaQlKCFY",
+      "cand": 1
+    }
+  }
+}

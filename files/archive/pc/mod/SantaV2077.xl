@@ -1,0 +1,8 @@
+# S.A.N.T.A. v2.077 (SantaV2077) — ArchiveXL manifest
+journal:
+  - santa_v2077\journal\santa_v2077.journal
+localization:
+  onscreens:
+    en-us: santa_v2077\localization\en-us.json
+    es-es: santa_v2077\localization\es-es.json
+    es-mx: santa_v2077\localization\es-es.json

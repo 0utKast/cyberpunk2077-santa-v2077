@@ -1,0 +1,3632 @@
+{
+  "meta": {
+    "title_es": "S.A.N.T.A. v2.077 — Cómic Completo",
+    "title_en": "S.A.N.T.A. v2.077 — Full Comic",
+    "author": "0utKast",
+    "portal": "https://videotutoriales.com/"
+  },
+  "pages": [
+    {
+      "id": "p01_cover",
+      "layout": "cover_full_bleed",
+      "dark_paper": true,
+      "hide_page_num": true,
+      "chrome": {
+        "kind": "front_cover",
+        "issue": {
+          "es": "ARCHIVO #03 · NOVELA GRÁFICA COMPLETA",
+          "en": "ARCHIVE #03 · COMPLETE GRAPHIC NOVEL"
+        },
+        "series": {
+          "es": "ARCHIVOS DE NIGHT CITY · THE GLEN",
+          "en": "NIGHT CITY ARCHIVES · THE GLEN"
+        },
+        "title": {
+          "es": "S.A.N.T.A. v2.077",
+          "en": "S.A.N.T.A. v2.077"
+        },
+        "subtitle": {
+          "es": "COMEDIA NEGRA NAVIDEÑA EN NIGHT CITY",
+          "en": "HOLIDAY DARK COMEDY IN NIGHT CITY"
+        },
+        "tagline": {
+          "es": "En Night City nadie regala nada… hasta que un chip publicitario de 2055 se queda atascado en la cabeza de un actor callejero.",
+          "en": "In Night City nobody gives anything away… until a busted 2055 promo chip gets stuck inside a street actor's skull."
+        },
+        "badge": {
+          "es": "3 FINALES · EDICIÓN BILINGÜE ES/EN",
+          "en": "3 ENDINGS · BILINGUAL ES/EN EDITION"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "cov_santa",
+          "source": "P1",
+          "ts": 478.0,
+          "crop": [
+            0.2,
+            0.04,
+            0.78,
+            0.84
+          ],
+          "anchor": [
+            0.5,
+            0.42
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "cover_heroic",
+          "gamma": 1.16,
+          "prompt_b": "iconic heroic cyberpunk Santa Claus in sunny neon Night City plaza, crisp red coat and white beard",
+          "balloons": [],
+          "strength": 0.34,
+          "control": 0.83
+        }
+      ]
+    },
+    {
+      "id": "p02_dossier",
+      "layout": "dossier_cast",
+      "page_num": 2,
+      "running_head": {
+        "es": "EXPEDIENTE KRINGLEOS v2.077 // THE GLEN",
+        "en": "KRINGLEOS v2.077 DOSSIER // THE GLEN"
+      },
+      "chrome": {
+        "kind": "dossier_header",
+        "heading": {
+          "es": "DRAMATIS PERSONAE",
+          "en": "DRAMATIS PERSONAE"
+        },
+        "subheading": {
+          "es": "Un actor desesperado. Una IA que odia las cuotas. Un fixer al borde de la ruina. Y una abogada con rifles.",
+          "en": "One desperate actor. An AI that hates ad quotas. A ruined fixer. And a lawyer with rifles."
+        },
+        "card_labels": [
+          {
+            "name": "NICOLÁS NOEL / S.A.N.T.A.",
+            "role": {
+              "es": "Actor callejero con chip KringleOS",
+              "en": "Street actor with KringleOS chip"
+            }
+          },
+          {
+            "name": "RICKY GOYA",
+            "role": {
+              "es": "Agencia Goya Promos · Fixer",
+              "en": "Goya Promos Agency · Fixer"
+            }
+          },
+          {
+            "name": "BÁRBARA CAT",
+            "role": {
+              "es": "Socia Directora · Liquidación",
+              "en": "Managing Partner · Liquidation"
+            }
+          },
+          {
+            "name": "V",
+            "role": {
+              "es": "Mercenario en Night City",
+              "en": "Night City Mercenary"
+            }
+          }
+        ]
+      },
+      "panels": [
+        {
+          "frame_id": "dos_santa",
+          "source": "P1",
+          "ts": 478.0,
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "santa sheet",
+          "balloons": [],
+          "direct_sheet": "char_santa.png"
+        },
+        {
+          "frame_id": "dos_ricky",
+          "source": "P1",
+          "ts": 254.0,
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "ricky sheet",
+          "balloons": [],
+          "direct_sheet": "char_ricky.png"
+        },
+        {
+          "frame_id": "dos_barbara",
+          "source": "P1",
+          "ts": 982.0,
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "barbara sheet",
+          "balloons": [],
+          "direct_sheet": "char_barbara.png"
+        },
+        {
+          "frame_id": "dos_v",
+          "source": "P1",
+          "ts": 1090.5,
+          "crop": [
+            0.0,
+            0.0,
+            1.0,
+            1.0
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "v sheet",
+          "balloons": [],
+          "direct_sheet": "char_v.png"
+        },
+        {
+          "frame_id": "dos_city",
+          "source": "P1",
+          "ts": 160.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "vista_wide",
+          "gamma": 1.12,
+          "prompt_b": "vibrant commercial crosswalk and skyline in The Glen district of Night City",
+          "balloons": []
+        }
+      ]
+    },
+    {
+      "id": "p03_holocall",
+      "layout": "chapter_opener_3",
+      "page_num": 3,
+      "dark_paper": true,
+      "running_head": {
+        "es": "PRÓLOGO // LÍNEA COMERCIAL",
+        "en": "PROLOGUE // AD LINE"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "PRÓLOGO",
+          "en": "PROLOGUE"
+        },
+        "title": {
+          "es": "BURRITOS GRATIS EN THE GLEN",
+          "en": "FREE BURRITOS IN THE GLEN"
+        },
+        "location": {
+          "es": "LÍNEA COMERCIAL · RICKY GOYA",
+          "en": "AD LINE · RICKY GOYA"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "p03_0",
+          "source": "P1",
+          "ts": 30.0,
+          "crop": [
+            0.14,
+            0.08,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "night_ink",
+          "gamma": 1.14,
+          "prompt_b": "dim cyberpunk alley corridor at night with green holographic glow and incoming holocall",
+          "balloons": [
+            {
+              "id": "b03_0",
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.45,
+              "font_px": 10,
+              "text": {
+                "es": "LÍNEA COMERCIAL // THE GLEN — 03:14 AM.",
+                "en": "AD LINE // THE GLEN — 03:14 AM."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p03_1",
+          "source": "P1",
+          "ts": 38.0,
+          "crop": [
+            0.14,
+            0.08,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "night_ink",
+          "gamma": 1.14,
+          "prompt_b": "neon corridor illuminated by green vending screens in Night City",
+          "balloons": [
+            {
+              "id": "b03_1",
+              "type": "speech",
+              "pos": [
+                0.08,
+                0.12
+              ],
+              "max_w": 0.8,
+              "font_px": 10,
+              "text": {
+                "es": "¡V! Un actor con un chip barato de 2055 está regalando burritos en The Glen.",
+                "en": "V! An actor with a cheap 2055 chip is handing out free burritos in The Glen."
+              },
+              "speaker": "RICKY",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p03_2",
+          "source": "P1",
+          "ts": 44.0,
+          "crop": [
+            0.14,
+            0.08,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "night_ink",
+          "gamma": 1.14,
+          "prompt_b": "cyberpunk mercenary approaching brightly lit plaza exit",
+          "balloons": [
+            {
+              "id": "b03_2",
+              "type": "speech",
+              "pos": [
+                0.08,
+                0.12
+              ],
+              "max_w": 0.8,
+              "font_px": 10,
+              "text": {
+                "es": "Kiroshi y Militech me van a freír vivo. Pásate por la plaza… pago ocho mil edies.",
+                "en": "Kiroshi and Militech will fry me alive. Swing by the plaza… pays eight grand."
+              },
+              "speaker": "RICKY",
+              "show_tag": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p04_act1_ricky",
+      "layout": "dialogue_4_story",
+      "page_num": 4,
+      "running_head": {
+        "es": "ACTO I // RICKY «CHOLLOS» GOYA",
+        "en": "ACT I // RICKY 'BARGAINS' GOYA"
+      },
+      "panels": [
+        {
+          "frame_id": "p04_0",
+          "source": "P1",
+          "ts": 160.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "vista_wide",
+          "gamma": 1.14,
+          "prompt_b": "wide bright cyberpunk commercial district plaza with yellow walkways and shops",
+          "balloons": [
+            {
+              "id": "b04_0",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.45,
+              "font_px": 10,
+              "text": {
+                "es": "HEYWOOD · THE GLEN. LA PLAZA COMERCIAL.",
+                "en": "HEYWOOD · THE GLEN. THE COMMERCIAL PLAZA."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p04_1",
+          "source": "P1",
+          "ts": 242.0,
+          "crop": [
+            0.24,
+            0.05,
+            0.74,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "ricky"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.22,
+          "prompt_b": "panicked ad fixer standing in front of yellow vending stalls",
+          "balloons": [
+            {
+              "id": "b04_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "¡V! Por fin llegas. Me llega un burofax de Kiroshi con drones armados.",
+                "en": "V! Finally. Kiroshi nearly sent a cease-and-desist on a drone."
+              },
+              "speaker": "RICKY",
+              "tail": [
+                0.42,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p04_2",
+          "source": "P1",
+          "ts": 254.0,
+          "crop": [
+            0.25,
+            0.05,
+            0.74,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "ricky"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.22,
+          "prompt_b": "frustrated ad fixer gesturing nervously with hands",
+          "balloons": [
+            {
+              "id": "b04_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Ojalá fuera un ciberpsicópata. ¡Este es mucho peor: regala cosas gratis!",
+                "en": "I wish he were a cyberpsycho. He's way worse: giving things away for free!"
+              },
+              "speaker": "RICKY",
+              "tail": [
+                0.48,
+                0.38
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p04_3",
+          "source": "P1",
+          "ts": 262.0,
+          "crop": [
+            0.22,
+            0.05,
+            0.76,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "ricky"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.22,
+          "prompt_b": "stressed fixer pleading in neon commercial arcade",
+          "balloons": [
+            {
+              "id": "b04_3",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.52,
+              "font_px": 10,
+              "text": {
+                "es": "Descuentos del 100 % en NiCola y burritos. ¡Me demandan hasta las farolas!",
+                "en": "100% discounts on NiCola and burritos. Even the streetlights want to sue me!"
+              },
+              "speaker": "RICKY",
+              "tail": [
+                0.5,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        }
+      ]
+    },
+    {
+      "id": "p05_kringleos",
+      "layout": "asymmetric_4_hero_left",
+      "page_num": 5,
+      "running_head": {
+        "es": "ACTO I // EL CONTRATO KRINGLEOS",
+        "en": "ACT I // THE KRINGLEOS GIG"
+      },
+      "panels": [
+        {
+          "frame_id": "p05_0",
+          "source": "P1",
+          "ts": 278.0,
+          "crop": [
+            0.28,
+            0.04,
+            0.72,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "ricky"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.22,
+          "prompt_b": "tall portrait of worried ad fixer explaining holiday marketing disaster",
+          "balloons": [
+            {
+              "id": "b05_0",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Era una campaña holográfica de Navidad. Le metimos un chip barato de 2055… y la empresa quebró el martes.",
+                "en": "It was a holiday holo-promo! We slotted a cheap 2055 chip… and the vendor went bust on Tuesday."
+              },
+              "speaker": "RICKY",
+              "tail": [
+                0.48,
+                0.34
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p05_1",
+          "source": "P1",
+          "ts": 285.0,
+          "crop": [
+            0.26,
+            0.05,
+            0.74,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "ricky"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.22,
+          "prompt_b": "close shot of exasperated fixer sighing heavily",
+          "balloons": [
+            {
+              "id": "b05_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Se llama KringleOS. Y se quedó en bucle en su cráneo.",
+                "en": "It's called KringleOS. Stuck looping in his skull."
+              },
+              "speaker": "RICKY",
+              "tail": [
+                0.45,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p05_2",
+          "source": "P1",
+          "ts": 295.0,
+          "crop": [
+            0.26,
+            0.05,
+            0.74,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "ricky"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.22,
+          "prompt_b": "fixer nervously making a deal gesture",
+          "balloons": [
+            {
+              "id": "b05_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Ocho mil edies. Nada de explosivos. Solo… paz comercial.",
+                "en": "Eight grand. No explosives. Just… retail peace."
+              },
+              "speaker": "RICKY",
+              "tail": [
+                0.45,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p05_3",
+          "source": "P1",
+          "ts": 305.0,
+          "crop": [
+            0.22,
+            0.05,
+            0.76,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "ricky"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.22,
+          "prompt_b": "fixer pointing toward distant turquoise vending machine in plaza",
+          "balloons": [
+            {
+              "id": "b05_3",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.52,
+              "font_px": 10,
+              "text": {
+                "es": "Empieza por esa máquina de burritos. Lleva toda la mañana insultando clientes en tono festivo.",
+                "en": "Start with that burrito machine. It's been insulting customers in a jolly tone all morning."
+              },
+              "speaker": "RICKY",
+              "tail": [
+                0.5,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        }
+      ]
+    },
+    {
+      "id": "p06_burrito",
+      "layout": "dialogue_5_top_wide",
+      "page_num": 6,
+      "running_head": {
+        "es": "ACTO I-B // MÁQUINA DE BURRITOS",
+        "en": "ACT I-B // BURRITO MACHINE"
+      },
+      "panels": [
+        {
+          "frame_id": "p06_0",
+          "source": "P1",
+          "ts": 312.0,
+          "crop": [
+            0.16,
+            0.06,
+            0.78,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "turquoise glowing cyberpunk burrito vending machine on street corner",
+          "balloons": [
+            {
+              "id": "b06_0",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.44,
+              "font_px": 10,
+              "text": {
+                "es": "PISTA 1/3 · MÁQUINA EXPENDEDORA «IT'S BIG».",
+                "en": "CLUE 1/3 · «IT'S BIG» VENDING MACHINE."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p06_1",
+          "source": "P1",
+          "ts": 320.0,
+          "crop": [
+            0.18,
+            0.08,
+            0.74,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "bright glowing vending machine screen displaying oversized burrito ad",
+          "balloons": [
+            {
+              "id": "b06_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "¡Ho-ho-hola, ciudadano sin saldo! 100 % descuento emocional.",
+                "en": "Ho-ho-hello, low-balance citizen! 100% emotional discount."
+              },
+              "speaker": "EXPENDEDORA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p06_2",
+          "source": "P1",
+          "ts": 326.0,
+          "crop": [
+            0.18,
+            0.08,
+            0.74,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "close view of vending keypad and neon slot",
+          "balloons": [
+            {
+              "id": "b06_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Acepta nuestras cookies 99 años para la salsa picante.",
+                "en": "Accept our cookies for 99 years to unlock mild sauce."
+              },
+              "speaker": "VENDING",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p06_3",
+          "source": "P1",
+          "ts": 331.0,
+          "crop": [
+            0.18,
+            0.08,
+            0.74,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "glitching green speaker grill on vending machine",
+          "balloons": [
+            {
+              "id": "b06_3",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "[★CASCABEL★] Estoy en la plazoleta suroeste. No pulses villancicos.",
+                "en": "[★JINGLE★] I'm in the southwest plaza. Don't press the carol button."
+              },
+              "speaker": "SANTA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p06_4",
+          "source": "P1",
+          "ts": 334.0,
+          "crop": [
+            0.16,
+            0.06,
+            0.76,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "cyberpunk plaza street stretching toward next clue terminal",
+          "balloons": [
+            {
+              "id": "b06_4",
+              "type": "caption",
+              "pos": [
+                0.06,
+                0.09
+              ],
+              "max_w": 0.82,
+              "font_px": 10,
+              "text": {
+                "es": "…Y en ese instante empezaron a sonar villancicos por toda la plaza.",
+                "en": "…And right then, synth carols started blasting across the whole plaza."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p07_clues",
+      "layout": "grid_4_classic",
+      "page_num": 7,
+      "running_head": {
+        "es": "ACTO I-B // LA LISTA DE NIÑOS MALOS",
+        "en": "ACT I-B // THE NAUGHTY LIST"
+      },
+      "panels": [
+        {
+          "frame_id": "p07_0",
+          "source": "P1",
+          "ts": 340.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "blue and white retro data terminal box on plaza pavement",
+          "balloons": [
+            {
+              "id": "b07_0",
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.84,
+              "font_px": 10,
+              "text": {
+                "es": "PISTA 2/3 · TERMINAL DE LA LISTA.",
+                "en": "CLUE 2/3 · NAUGHTY LIST TERMINAL."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p07_1",
+          "source": "P1",
+          "ts": 344.0,
+          "crop": [
+            0.18,
+            0.08,
+            0.76,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "glowing terminal screen with corporate warning logo",
+          "balloons": [
+            {
+              "id": "b07_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "«1. Adam Smasher: exceso de plomo bajo el árbol. 2. Yorinobu Arasaka.»",
+                "en": "\"1. Adam Smasher: excessive lead under the tree. 2. Yorinobu Arasaka.\""
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p07_2",
+          "source": "P1",
+          "ts": 350.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "abandoned motivational gift case beside industrial AC vents",
+          "balloons": [
+            {
+              "id": "b07_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Una factura de alquiler en Do Mayor. Ya sé dónde buscar.",
+                "en": "A rent invoice in C major. Time to find Nicholas."
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p07_3",
+          "source": "P1",
+          "ts": 385.0,
+          "crop": [
+            0.14,
+            0.08,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "vista_wide",
+          "gamma": 1.14,
+          "prompt_b": "wide sunlit boulevard stairs leading toward southwest plaza",
+          "balloons": [
+            {
+              "id": "b07_3",
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.8,
+              "font_px": 10,
+              "text": {
+                "es": "LA PLAZOLETA SUROESTE · THE GLEN.",
+                "en": "SOUTHWEST PLAZA · THE GLEN."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p08_act2_reveal",
+      "layout": "chapter_opener_3",
+      "page_num": 8,
+      "running_head": {
+        "es": "ACTO II // NICOLÁS NOEL",
+        "en": "ACT II // NICHOLAS NOEL"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "ACTO II",
+          "en": "ACT II"
+        },
+        "title": {
+          "es": "S.A.N.T.A. v2.077",
+          "en": "S.A.N.T.A. v2.077"
+        },
+        "location": {
+          "es": "PLAZOLETA SUROESTE · THE GLEN",
+          "en": "SOUTHWEST PLAZA · THE GLEN"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "p08_0",
+          "source": "P1",
+          "ts": 398.0,
+          "crop": [
+            0.22,
+            0.06,
+            0.78,
+            0.8
+          ],
+          "anchor": [
+            0.65,
+            0.14
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "full view of cyberpunk Santa Claus standing in sunny plaza with palm trees and neon signs",
+          "balloons": [
+            {
+              "id": "b08_0",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.25
+              ],
+              "max_w": 0.45,
+              "font_px": 10,
+              "text": {
+                "es": "¡Ho-ho-hola, cliente potencial! Iniciando escaneo óptico Kiroshi… ¡es gratis!",
+                "en": "Ho-ho-hello, valued consumer! Initiating Kiroshi optical scan… it's free!"
+              },
+              "speaker": "SANTA",
+              "tail": [
+                0.55,
+                0.42
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p08_1",
+          "source": "P1",
+          "ts": 404.0,
+          "crop": [
+            0.4,
+            0.04,
+            0.79,
+            0.8
+          ],
+          "anchor": [
+            0.68,
+            0.12
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "Santa Claus posing proudly with hands on hips",
+          "balloons": [
+            {
+              "id": "b08_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Estrés: 98 %. Homicidios: excesivo. ¡Te toca carbón táctico!",
+                "en": "Stress: 98%. Homicides: excessive. Military-grade tactical coal!"
+              },
+              "speaker": "SANTA",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p08_2",
+          "source": "P1",
+          "ts": 411.0,
+          "crop": [
+            0.4,
+            0.04,
+            0.79,
+            0.8
+          ],
+          "anchor": [
+            0.68,
+            0.12
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "Santa Claus squinting through glowing right-eye cyan visor",
+          "balloons": [
+            {
+              "id": "b08_2",
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.78,
+              "font_px": 10,
+              "text": {
+                "es": "Y ENTONCES CAMBIA LA VOZ.",
+                "en": "AND THEN THE VOICE CHANGES."
+              }
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p09_nicolas_rant",
+      "layout": "dialogue_4_story",
+      "page_num": 9,
+      "running_head": {
+        "es": "ACTO II // EL ACTOR ATRAPADO",
+        "en": "ACT II // THE TRAPPED ACTOR"
+      },
+      "panels": [
+        {
+          "frame_id": "p09_0",
+          "source": "P1",
+          "ts": 422.0,
+          "crop": [
+            0.34,
+            0.04,
+            0.8,
+            0.78
+          ],
+          "anchor": [
+            0.7,
+            0.14
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "weary older Santa Claus gesturing desperately with open hands",
+          "balloons": [
+            {
+              "id": "b09_0",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.48,
+              "font_px": 10,
+              "text": {
+                "es": "V, sácame esta [★CASCABEL★] basura del cráneo. Me llamo Nicolás Noel.",
+                "en": "V, get this [★JINGLE★] junk out of my skull. Name's Nicholas Noel."
+              },
+              "speaker": "NICOLÁS",
+              "tail": [
+                0.58,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p09_1",
+          "source": "P1",
+          "ts": 427.0,
+          "crop": [
+            0.38,
+            0.04,
+            0.79,
+            0.8
+          ],
+          "anchor": [
+            0.7,
+            0.12
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "frustrated older Santa throwing hands up in exasperation",
+          "balloons": [
+            {
+              "id": "b09_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Estaba condenado desde el registro civil.",
+                "en": "I was doomed at the birth registry."
+              },
+              "speaker": "NICOLÁS",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p09_2",
+          "source": "P1",
+          "ts": 432.0,
+          "crop": [
+            0.38,
+            0.04,
+            0.79,
+            0.8
+          ],
+          "anchor": [
+            0.7,
+            0.12
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "exhausted Santa rubbing temples under red hat",
+          "balloons": [
+            {
+              "id": "b09_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "¡Tres semanas sin soltar un taco por el filtro [★CASCABEL★] parental!",
+                "en": "Three weeks without a swear word because of the [★JINGLE★] filter!"
+              },
+              "speaker": "NICOLÁS",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p09_3",
+          "source": "P1",
+          "ts": 445.0,
+          "crop": [
+            0.18,
+            0.04,
+            0.78,
+            0.8
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "Santa suddenly smiling brightly with robotic enthusiasm",
+          "balloons": [
+            {
+              "id": "b09_3",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.5,
+              "font_px": 10,
+              "text": {
+                "es": "¡Error técnico! Solo soy una inteligencia festiva con licencia caducada desde 2058.",
+                "en": "Technical error! Merely a festive AI with a license expired since 2058."
+              },
+              "speaker": "SANTA",
+              "tail": [
+                0.5,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        }
+      ]
+    },
+    {
+      "id": "p10_monocle",
+      "layout": "asymmetric_4_hero_right",
+      "page_num": 10,
+      "running_head": {
+        "es": "ACTO II // MONÓCULO Y LED",
+        "en": "ACT II // MONOCLE & LED"
+      },
+      "panels": [
+        {
+          "frame_id": "p10_0",
+          "source": "P1",
+          "ts": 455.0,
+          "crop": [
+            0.18,
+            0.04,
+            0.78,
+            0.8
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "Santa Claus looking melancholic amid busy Night City pedestrians",
+          "balloons": [
+            {
+              "id": "b10_0",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.52,
+              "font_px": 10,
+              "text": {
+                "es": "Me obligan a sonreír cada vez que detecto tristeza humana. En Night City eso pasa 4.000 veces por minuto.",
+                "en": "I'm forced to smile at human sadness. In Night City that happens 4,000 times a minute."
+              },
+              "speaker": "SANTA",
+              "tail": [
+                0.52,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p10_1",
+          "source": "P1",
+          "ts": 466.0,
+          "crop": [
+            0.22,
+            0.04,
+            0.76,
+            0.8
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "Santa Claus glancing aside in deadpan sarcasm",
+          "balloons": [
+            {
+              "id": "b10_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.6,
+              "font_px": 10,
+              "text": {
+                "es": "Ayuda.",
+                "en": "Help."
+              },
+              "speaker": "NICOLÁS",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p10_2",
+          "source": "P1",
+          "ts": 474.0,
+          "crop": [
+            0.22,
+            0.04,
+            0.76,
+            0.8
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "close shot of Santa's glowing cyan Kiroshi monocle visor",
+          "balloons": [
+            {
+              "id": "b10_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Dijeron holo-renos. Solo proyecta facturas de Militech.",
+                "en": "Promised holo-reindeer. Only shows Militech bills."
+              },
+              "speaker": "NICOLÁS",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p10_3",
+          "source": "P1",
+          "ts": 482.0,
+          "crop": [
+            0.22,
+            0.03,
+            0.76,
+            0.82
+          ],
+          "anchor": [
+            0.5,
+            0.14
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "tall portrait of cyberpunk Santa, single right-eye cyan visor, bare left eye",
+          "balloons": [
+            {
+              "id": "b10_3",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "¡El LED rojo indica moral corporativa al 0 %! ¡Feliz Navidad!",
+                "en": "The red LED means corporate morality at 0%! Merry Christmas!"
+              },
+              "speaker": "SANTA",
+              "tail": [
+                0.48,
+                0.32
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.27,
+          "control": 0.87
+        }
+      ]
+    },
+    {
+      "id": "p11_mission_brief",
+      "layout": "cinema_widescreen_3",
+      "page_num": 11,
+      "running_head": {
+        "es": "ACTO II // EL PLAN DE RESCATE",
+        "en": "ACT II // THE RESCUE PLAN"
+      },
+      "panels": [
+        {
+          "frame_id": "p11_0",
+          "source": "P1",
+          "ts": 494.0,
+          "crop": [
+            0.16,
+            0.04,
+            0.78,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "Santa explaining urgently with commercial billboards behind him",
+          "balloons": [
+            {
+              "id": "b11_0",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.52,
+              "font_px": 10,
+              "text": {
+                "es": "No me desconectes aquí. El relé sur me inyecta anuncios cada sesenta segundos.",
+                "en": "Can't unplug me here. That south relay blasts spam into my buffer every sixty seconds."
+              },
+              "speaker": "SANTA",
+              "tail": [
+                0.5,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p11_1",
+          "source": "P1",
+          "ts": 504.0,
+          "crop": [
+            0.16,
+            0.04,
+            0.78,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "older Santa looking worried with clenched fists",
+          "balloons": [
+            {
+              "id": "b11_1",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.48,
+              "font_px": 10,
+              "text": {
+                "es": "Si me lo arrancan en caliente… oiré villancicos en el coma.",
+                "en": "Rip the chip out hot… and I'll hear jingles in my coma."
+              },
+              "speaker": "NICOLÁS",
+              "tail": [
+                0.5,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p11_2",
+          "source": "P1",
+          "ts": 514.0,
+          "crop": [
+            0.16,
+            0.04,
+            0.78,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "santa"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "Santa pointing down the street with defiant grin",
+          "balloons": [
+            {
+              "id": "b11_2",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.52,
+              "font_px": 10,
+              "text": {
+                "es": "Primero corta los dispositivos que me rastrean. ¡Y cuidado con la abogada de las marcas!",
+                "en": "Shut down the nodes tracking me first. And watch out for the trademark lawyer!"
+              },
+              "speaker": "NICOLÁS",
+              "tail": [
+                0.5,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        }
+      ]
+    },
+    {
+      "id": "p12_atm_combat",
+      "layout": "action_diagonal_4",
+      "page_num": 12,
+      "running_head": {
+        "es": "ACTO II-A // EL CAJERO FILÁNTROPO",
+        "en": "ACT II-A // PHILANTHROPIST ATM"
+      },
+      "panels": [
+        {
+          "frame_id": "p12_0",
+          "source": "P1",
+          "ts": 594.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "green tactical scanner mode eyeing armed scavengers around glowing ATM",
+          "balloons": [
+            {
+              "id": "b12_0",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.48,
+              "font_px": 10,
+              "text": {
+                "es": "CAJERO FILÁNTROPO · CARROÑEROS OPORTUNISTAS.",
+                "en": "PHILANTHROPIST ATM · OPPORTUNISTIC SCAVS."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p12_1",
+          "source": "P1",
+          "ts": 601.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "cyberpunk gunfight erupting in alley beside white van and crates",
+          "balloons": [
+            {
+              "id": "b12_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.8,
+              "font_px": 10,
+              "text": {
+                "es": "¡Atracar a Papá Noel! Solo en Heywood.",
+                "en": "Mugging Santa Claus… only in Heywood."
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p12_2",
+          "source": "P1",
+          "ts": 609.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "dynamic first-person rifle shot hitting scavenger near yellow walkway",
+          "balloons": []
+        },
+        {
+          "frame_id": "p12_3",
+          "source": "P1",
+          "ts": 616.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "clearing the alley beside stacked shipping boxes",
+          "balloons": [
+            {
+              "id": "b12_3",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.3,
+              "font_px": 10,
+              "text": {
+                "es": "ZONA DESPEJADA.",
+                "en": "AREA CLEAR."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p13_atm_log",
+      "layout": "dialogue_4_story",
+      "page_num": 13,
+      "running_head": {
+        "es": "ACTO II-A // FACTURAS BORRADAS",
+        "en": "ACT II-A // WIPED BILLS"
+      },
+      "panels": [
+        {
+          "frame_id": "p13_0",
+          "source": "P1",
+          "ts": 624.0,
+          "crop": [
+            0.14,
+            0.08,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "hacked ATM terminal screen glowing softly after firefight",
+          "balloons": [
+            {
+              "id": "b13_0",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.5,
+              "font_px": 10,
+              "text": {
+                "es": "No estaba robando edies… ¡estaba borrando facturas médicas!",
+                "en": "It wasn't stealing eddies… it was wiping medical bills!"
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p13_1",
+          "source": "P1",
+          "ts": 630.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "white utility van and warm sunlight across empty street",
+          "balloons": [
+            {
+              "id": "b13_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Todo niño merece un pulmón que no sea de suscripción.",
+                "en": "Every kid deserves lungs without a subscription fee."
+              },
+              "speaker": "SANTA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p13_2",
+          "source": "P1",
+          "ts": 636.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "cargo boxes beside ATM kiosk in quiet alley",
+          "balloons": [
+            {
+              "id": "b13_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "El chip tiene más corazón que toda mi agencia junta.",
+                "en": "That chip has more heart than my entire agency."
+              },
+              "speaker": "NICOLÁS",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p13_3",
+          "source": "P1",
+          "ts": 642.0,
+          "crop": [
+            0.14,
+            0.08,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "exit path opening toward bright plaza",
+          "balloons": [
+            {
+              "id": "b13_3",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.5,
+              "font_px": 10,
+              "text": {
+                "es": "SIGUIENTE PARADA: EL QUIOSCO DE CONFESIONES.",
+                "en": "NEXT STOP: THE CONFESSION KIOSK."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p14_confession",
+      "layout": "dialogue_5_mid_wide",
+      "page_num": 14,
+      "running_head": {
+        "es": "ACTO II-B // QUIOSCO DE CONFESIONES",
+        "en": "ACT II-B // CONFESSION KIOSK"
+      },
+      "panels": [
+        {
+          "frame_id": "p14_0",
+          "source": "P1",
+          "ts": 660.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "alley wall graffiti framing glowing corporate confession kiosk",
+          "balloons": [
+            {
+              "id": "b14_0",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "¡Confiesa un pecado corporativo por una NiCola!",
+                "en": "Confess a corporate sin for a free NiCola!"
+              },
+              "speaker": "ALTAVOZ",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p14_1",
+          "source": "P1",
+          "ts": 670.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "retro ad box with glowing red and white sides",
+          "balloons": [
+            {
+              "id": "b14_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Corta el cable azul… ¡en Night City todos son rojos!",
+                "en": "Cut the blue wire… in Night City they're all red!"
+              },
+              "speaker": "SANTA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p14_2",
+          "source": "P1",
+          "ts": 685.0,
+          "crop": [
+            0.16,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "wide view of brightly lit advertisement kiosk panel 'Every Night'",
+          "balloons": [
+            {
+              "id": "b14_2",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.58,
+              "font_px": 10,
+              "text": {
+                "es": "FUSIBLE 1/2 Y FUSIBLE 2/2 DESACTIVADOS — CERO TIROS, MÁXIMA COMEDIA.",
+                "en": "FUSE 1/2 & FUSE 2/2 DISABLED — ZERO SHOTS, MAXIMUM COMEDY."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p14_3",
+          "source": "P1",
+          "ts": 696.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "close shot of kiosk circuit side panel",
+          "balloons": [
+            {
+              "id": "b14_3",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.84,
+              "font_px": 10,
+              "text": {
+                "es": "Purga ejecutada. Una máquina menos dando la chapa.",
+                "en": "Purge complete. One less nagging machine."
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p14_4",
+          "source": "P1",
+          "ts": 708.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "painted street wall beyond cleared kiosk",
+          "balloons": [
+            {
+              "id": "b14_4",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.84,
+              "font_px": 10,
+              "text": {
+                "es": "Ahora apaga ese repetidor… ¡se me derrite la corteza!",
+                "en": "Now kill that repeater… my cortex is melting!"
+              },
+              "speaker": "NICOLÁS",
+              "show_tag": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p15_carol_repeater",
+      "layout": "grid_4_classic",
+      "page_num": 15,
+      "running_head": {
+        "es": "ACTO II-C // REPETIDOR DE VILLANCICOS",
+        "en": "ACT II-C // CAROL REPEATER"
+      },
+      "panels": [
+        {
+          "frame_id": "p15_0",
+          "source": "P1",
+          "ts": 768.0,
+          "crop": [
+            0.14,
+            0.08,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "commercial boulevard approaching loud carol repeater unit",
+          "balloons": [
+            {
+              "id": "b15_0",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "♫ ¡Cascabeles, drones y Militech en 48 cuotas! ♫",
+                "en": "♫ Jingle drones, jingle drones, Militech all the way! ♫"
+              },
+              "speaker": "PA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p15_1",
+          "source": "P1",
+          "ts": 780.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "heavy metal broadcast terminal under steel railing",
+          "balloons": [
+            {
+              "id": "b15_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Apaga las dos balizas antes de que me dure hasta 2088.",
+                "en": "Kill both beacons before that tune haunts us till 2088."
+              },
+              "speaker": "NICOLÁS",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p15_2",
+          "source": "P1",
+          "ts": 792.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "broadcast terminal flickering off in dusty sunlight",
+          "balloons": [
+            {
+              "id": "b15_2",
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.8,
+              "font_px": 10,
+              "text": {
+                "es": "BALIZAS 2/2 OFFLINE. SILENCIO.",
+                "en": "BEACONS 2/2 OFFLINE. SILENCE."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p15_3",
+          "source": "P1",
+          "ts": 806.0,
+          "crop": [
+            0.16,
+            0.08,
+            0.76,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "quiet calm street view with carol repeater powered down",
+          "balloons": [
+            {
+              "id": "b15_3",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Silencio al fin. Y me llevo el Manual de Supervivencia.",
+                "en": "Silence at last. Grabbing the Survival Manual shard."
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p16_repo_agents",
+      "layout": "action_diagonal_4",
+      "page_num": 16,
+      "running_head": {
+        "es": "ACTO II-D // PAQUETE EMBARGADO",
+        "en": "ACT II-D // SEIZED PARCEL"
+      },
+      "panels": [
+        {
+          "frame_id": "p16_0",
+          "source": "P1",
+          "ts": 858.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "open wide plaza street leading to corporate repo barricade",
+          "balloons": [
+            {
+              "id": "b16_0",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.48,
+              "font_px": 10,
+              "text": {
+                "es": "LISTA DE NIÑOS BUENOS · AGENTES DE EMBARGO.",
+                "en": "NICE LIST · BRAND REPO AGENTS."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p16_1",
+          "source": "P1",
+          "ts": 866.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "dynamic firefight around parked corporate sedan and barriers",
+          "balloons": [
+            {
+              "id": "b16_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.82,
+              "font_px": 10,
+              "text": {
+                "es": "Agentes armados por una caja con lazo rojo…",
+                "en": "Armed repo agents over a parcel with a red ribbon…"
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p16_2",
+          "source": "P1",
+          "ts": 880.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "close action shot advancing behind concrete blocks",
+          "balloons": []
+        },
+        {
+          "frame_id": "p16_3",
+          "source": "P1",
+          "ts": 894.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "recovering final Nice List gift case containing liquidation order",
+          "balloons": [
+            {
+              "id": "b16_3",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.52,
+              "font_px": 10,
+              "text": {
+                "es": "SHARD ENCONTRADO: ORDEN DE LIQUIDACIÓN TOTAL.",
+                "en": "SHARD FOUND: FULL LIQUIDATION ORDER."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p17_act3_open",
+      "layout": "chapter_opener_3",
+      "page_num": 17,
+      "running_head": {
+        "es": "ACTO III // EL PATIO DEL RELÉ",
+        "en": "ACT III // RELAY COURTYARD"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "ACTO III",
+          "en": "ACT III"
+        },
+        "title": {
+          "es": "ABOGADOS ARMADOS",
+          "en": "ARMED LAWYERS"
+        },
+        "location": {
+          "es": "PATIO DEL RELÉ · BÁRBARA CAT",
+          "en": "AD RELAY COURTYARD · BARBARA CAT"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "p17_0",
+          "source": "P1",
+          "ts": 912.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "vista_wide",
+          "gamma": 1.14,
+          "prompt_b": "shadowed industrial courtyard entrance framed by stacked crates",
+          "balloons": [
+            {
+              "id": "b17_0",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.45,
+              "font_px": 10,
+              "text": {
+                "es": "PATIO DEL RELÉ PUBLICITARIO · THE GLEN.",
+                "en": "AD RELAY COURTYARD · THE GLEN."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p17_1",
+          "source": "P1",
+          "ts": 924.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "corporate security firing in sunny courtyard behind barriers",
+          "balloons": [
+            {
+              "id": "b17_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.84,
+              "font_px": 10,
+              "text": {
+                "es": "¡Medidas cautelares en calibre nueve milímetros!",
+                "en": "Provisional measures in nine-millimeter caliber!"
+              },
+              "speaker": "BÁRBARA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p17_2",
+          "source": "P1",
+          "ts": 934.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "kinetic combat reload with red tactical pistol",
+          "balloons": [
+            {
+              "id": "b17_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.82,
+              "font_px": 10,
+              "text": {
+                "es": "¡Dale en los [★CASCABEL★] riñones, V!",
+                "en": "Hit 'em in the [★JINGLE★] kidneys, V!"
+              },
+              "speaker": "NICOLÁS",
+              "show_tag": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p18_courtyard_raid",
+      "layout": "action_diagonal_4",
+      "page_num": 18,
+      "running_head": {
+        "es": "ACTO III // ALTO EL FUEGO",
+        "en": "ACT III // CEASEFIRE"
+      },
+      "panels": [
+        {
+          "frame_id": "p18_0",
+          "source": "P1",
+          "ts": 928.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "first-person cyberpunk firefight pushing forward across plaza",
+          "balloons": [
+            {
+              "id": "b18_0",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.78,
+              "font_px": 10,
+              "text": {
+                "es": "¡Cliente insatisfecho en pasillo tres!",
+                "en": "Dissatisfied customer in aisle three!"
+              },
+              "speaker": "SANTA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p18_1",
+          "source": "P1",
+          "ts": 938.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "ducking beside steel shutter to sabotage relay node",
+          "balloons": []
+        },
+        {
+          "frame_id": "p18_2",
+          "source": "P1",
+          "ts": 944.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "disabling second ad node to force ceasefire",
+          "balloons": [
+            {
+              "id": "b18_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.84,
+              "font_px": 10,
+              "text": {
+                "es": "Abogados armados custodiando un relé… clásica Night City.",
+                "en": "Armed lawyers guarding an ad relay… classic Night City."
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p18_3",
+          "source": "P1",
+          "ts": 950.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "courtyard quieting down as lone corporate woman waits near console",
+          "balloons": [
+            {
+              "id": "b18_3",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.44,
+              "font_px": 10,
+              "text": {
+                "es": "ESCOLTA NEUTRALIZADA. ALTO EL FUEGO.",
+                "en": "ESCORT DOWN. CEASEFIRE."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p19_barbara",
+      "layout": "dialogue_4_story",
+      "page_num": 19,
+      "running_head": {
+        "es": "ACTO III-B // BÁRBARA CAT",
+        "en": "ACT III-B // BARBARA CAT"
+      },
+      "panels": [
+        {
+          "frame_id": "p19_0",
+          "source": "P1",
+          "ts": 958.0,
+          "crop": [
+            0.2,
+            0.02,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.04
+          ],
+          "characters": [
+            "barbara"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "poised corporate lawyer woman standing calmly in empty courtyard",
+          "balloons": [
+            {
+              "id": "b19_0",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.48,
+              "font_px": 10,
+              "text": {
+                "es": "Vale, vale… alto el fuego. Mi tarifa no cubre morir en The Glen.",
+                "en": "Fine, fine… ceasefire. My rate doesn't cover dying in The Glen."
+              },
+              "speaker": "BÁRBARA",
+              "tail": [
+                0.5,
+                0.36
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p19_1",
+          "source": "P1",
+          "ts": 964.0,
+          "crop": [
+            0.24,
+            0.03,
+            0.74,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.08
+          ],
+          "characters": [
+            "barbara"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "stern woman behind black sunglasses clasping hands formally",
+          "balloons": [
+            {
+              "id": "b19_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "¿Vas a borrar a un actor por regalar un inhalador?",
+                "en": "Erasing an actor over a free inhaler?"
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p19_2",
+          "source": "P1",
+          "ts": 972.0,
+          "crop": [
+            0.24,
+            0.02,
+            0.74,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.06
+          ],
+          "characters": [
+            "barbara"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "corporate executive tilting chin coldly",
+          "balloons": [
+            {
+              "id": "b19_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Si una IA regala medicinas gratis, ¡es competencia desleal!",
+                "en": "If an AI gives free meds, that's unfair competition!"
+              },
+              "speaker": "BÁRBARA",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p19_3",
+          "source": "P1",
+          "ts": 979.0,
+          "crop": [
+            0.2,
+            0.02,
+            0.76,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.04
+          ],
+          "characters": [
+            "barbara"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "unflinching corporate woman negotiating amidst concrete pillars",
+          "balloons": [
+            {
+              "id": "b19_3",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.5,
+              "font_px": 10,
+              "text": {
+                "es": "Ricky Goya cree que solo intentas esquivar una demanda de Kiroshi.",
+                "en": "Ricky Goya thinks you're just dodging a Kiroshi lawsuit."
+              },
+              "speaker": "V",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        }
+      ]
+    },
+    {
+      "id": "p20_offer",
+      "layout": "asymmetric_4_hero_left",
+      "page_num": 20,
+      "running_head": {
+        "es": "ACTO III-B // EFICIENCIA FISCAL",
+        "en": "ACT III-B // TAX EFFICIENCY"
+      },
+      "panels": [
+        {
+          "frame_id": "p20_0",
+          "source": "P1",
+          "ts": 983.0,
+          "crop": [
+            0.26,
+            0.02,
+            0.72,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.05
+          ],
+          "characters": [
+            "barbara"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "tall portrait of Barbara Cat calm and composed with dark glasses",
+          "balloons": [
+            {
+              "id": "b20_0",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.06
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Mi firma no firma la paz sin guantes. Si esa inteligencia sale gratis, mañana nadie paga.",
+                "en": "My firm never signs peace without gloves. If it hands things out free, tomorrow nobody pays."
+              },
+              "speaker": "BÁRBARA",
+              "tail": [
+                0.48,
+                0.34
+              ],
+              "curve": 0.16,
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p20_1",
+          "source": "P1",
+          "ts": 988.0,
+          "crop": [
+            0.24,
+            0.05,
+            0.74,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "barbara"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "Barbara gesturing politely toward relay console",
+          "balloons": [
+            {
+              "id": "b20_1",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Adelante, merc. La consola es suya.",
+                "en": "Go ahead, merc. The console is yours."
+              },
+              "speaker": "BÁRBARA",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p20_2",
+          "source": "P1",
+          "ts": 993.0,
+          "crop": [
+            0.24,
+            0.05,
+            0.74,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [
+            "barbara"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "cold half-smile behind dark rectangular glasses",
+          "balloons": [
+            {
+              "id": "b20_2",
+              "type": "speech",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "Recuerde nuestros doce mil edies.",
+                "en": "Remember our twelve-thousand-eddie offer."
+              },
+              "speaker": "BÁRBARA",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.33,
+          "control": 0.84
+        },
+        {
+          "frame_id": "p20_3",
+          "source": "P1",
+          "ts": 1004.0,
+          "crop": [
+            0.16,
+            0.06,
+            0.78,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "night_ink",
+          "gamma": 1.14,
+          "prompt_b": "glowing translucent holographic relay console standing in courtyard",
+          "balloons": [
+            {
+              "id": "b20_3",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.52,
+              "font_px": 10,
+              "text": {
+                "es": "CONSOLA DEL RELÉ PUBLICITARIO DESBLOQUEADA.",
+                "en": "AD RELAY CONSOLE UNLOCKED."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p21_act4_console",
+      "layout": "chapter_opener_3",
+      "page_num": 21,
+      "dark_paper": true,
+      "running_head": {
+        "es": "ACTO IV // TRES DESTINOS",
+        "en": "ACT IV // THREE DESTINIES"
+      },
+      "chrome": {
+        "kind": "act_opener",
+        "act": {
+          "es": "ACTO IV",
+          "en": "ACT IV"
+        },
+        "title": {
+          "es": "EL ALGORITMO NAVIDEÑO",
+          "en": "THE HOLIDAY ALGORITHM"
+        },
+        "location": {
+          "es": "CONSOLA DEL RELÉ · 3 FINALES",
+          "en": "RELAY CONSOLE · 3 ENDINGS"
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "p21_0",
+          "source": "P1",
+          "ts": 1010.0,
+          "crop": [
+            0.16,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "night_ink",
+          "gamma": 1.14,
+          "prompt_b": "dramatic view of glowing orange-cyan relay console in courtyard",
+          "balloons": [
+            {
+              "id": "b21_0",
+              "type": "speech",
+              "pos": [
+                0.46,
+                0.22
+              ],
+              "max_w": 0.48,
+              "font_px": 10,
+              "text": {
+                "es": "La partición está abierta, V. ¿Qué dicta tu algoritmo hoy?",
+                "en": "The partition is open, V. What does your holiday algorithm dictate?"
+              },
+              "speaker": "SANTA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p21_1",
+          "source": "P1",
+          "ts": 1018.0,
+          "crop": [
+            0.18,
+            0.06,
+            0.76,
+            0.68
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "night_ink",
+          "gamma": 1.14,
+          "prompt_b": "close glowing glass data screen showing neural split choices",
+          "balloons": [
+            {
+              "id": "b21_1",
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "OPCIÓN A: BORRAR A S.A.N.T.A. (+8.000 €$)\nOPCIÓN C: VENDER A BÁRBARA (+12.000 €$)",
+                "en": "ENDING A: WIPE S.A.N.T.A. (+€$8,000)\nENDING C: SELL TO BARBARA (+€$12,000)"
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p21_2",
+          "source": "P1",
+          "ts": 1022.0,
+          "crop": [
+            0.18,
+            0.06,
+            0.76,
+            0.68
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "night_ink",
+          "gamma": 1.14,
+          "prompt_b": "illuminated holographic panel hovering with golden light",
+          "balloons": [
+            {
+              "id": "b21_2",
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.07
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "OPCIÓN B: SEPARARLOS. NICOLÁS LIBRE Y S.A.N.T.A. AL QUIOSCO 4.",
+                "en": "ENDING B: SPLIT THEM. NICHOLAS FREE & S.A.N.T.A. TO KIOSK 4."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p22_ending_b",
+      "layout": "cinema_widescreen_3",
+      "page_num": 22,
+      "dark_paper": true,
+      "running_head": {
+        "es": "FINAL B // ESPÍRITU LIBRE",
+        "en": "ENDING B // FREE SPIRIT"
+      },
+      "panels": [
+        {
+          "frame_id": "p22_0",
+          "source": "P1",
+          "ts": 1032.0,
+          "crop": [
+            0.16,
+            0.06,
+            0.78,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "night_ink",
+          "gamma": 1.14,
+          "prompt_b": "holographic relay screen glowing brightly as AI partition transfers",
+          "balloons": [
+            {
+              "id": "b22_0",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.5,
+              "font_px": 10,
+              "text": {
+                "es": "¡Transferencia completa! Sin anuncios, sin cuotas… ¡qué ancho de banda!",
+                "en": "Transfer complete! No ads, no quotas… what bandwidth!"
+              },
+              "speaker": "SANTA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p22_1",
+          "source": "P1",
+          "ts": 1052.0,
+          "crop": [
+            0.16,
+            0.06,
+            0.78,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.14
+          ],
+          "characters": [
+            "barbara"
+          ],
+          "preset": "dialogue_clean",
+          "gamma": 1.14,
+          "prompt_b": "corporate woman standing beside glowing holographic relay console in sunlit courtyard",
+          "balloons": [
+            {
+              "id": "b22_1",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.48,
+              "font_px": 10,
+              "text": {
+                "es": "Me siento ligero. ¡Joder, qué paz! Creo que me quedaré con la barba.",
+                "en": "I feel light. Damn, what peace! I might keep the beard."
+              },
+              "speaker": "NICOLÁS",
+              "show_tag": true
+            }
+          ],
+          "strength": 0.32,
+          "control": 0.85
+        },
+        {
+          "frame_id": "p22_2",
+          "source": "P1",
+          "ts": 1058.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "public street billboards lighting up above quiet plaza",
+          "balloons": [
+            {
+              "id": "b22_2",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.48,
+              "font_px": 10,
+              "text": {
+                "es": "¡Desde hoy soy el espíritu libre del quiosco cuatro!",
+                "en": "From today on, I'm the free spirit of kiosk four!"
+              },
+              "speaker": "SANTA",
+              "show_tag": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p23_epilogue",
+      "layout": "dialogue_4_story",
+      "page_num": 23,
+      "running_head": {
+        "es": "EPÍLOGO // EL CARBÓN TÁCTICO",
+        "en": "EPILOGUE // TACTICAL COAL"
+      },
+      "panels": [
+        {
+          "frame_id": "p23_0",
+          "source": "P1",
+          "ts": 1066.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "vista_wide",
+          "gamma": 1.14,
+          "prompt_b": "peaceful sunny boulevard in The Glen with neon signage overhead",
+          "balloons": [
+            {
+              "id": "b23_0",
+              "type": "speech",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.5,
+              "font_px": 10,
+              "text": {
+                "es": "Un pequeño regalo: El Carbón Táctico. Ser bueno está sobrevalorado.",
+                "en": "Plus a gift: Tactical Coal. Being strictly good is overrated."
+              },
+              "speaker": "SANTA",
+              "show_tag": true
+            }
+          ]
+        },
+        {
+          "frame_id": "p23_1",
+          "source": "P1",
+          "ts": 1076.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "street corner plaza glowing warmly with reward confirmation",
+          "balloons": [
+            {
+              "id": "b23_1",
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.86,
+              "font_px": 10,
+              "text": {
+                "es": "RECOMPENSAS: +4.000 €$ · CERTIFICADO · EL CARBÓN TÁCTICO (+28 TÉRMICO, +18 % CRÍTICO).",
+                "en": "REWARDS: +€$4,000 · CERTIFICATE · TACTICAL COAL (+28 THERMAL, +18% CRIT)."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p23_2",
+          "source": "P1",
+          "ts": 1120.5,
+          "crop": [
+            0.16,
+            0.06,
+            0.78,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "action_high",
+          "gamma": 1.14,
+          "prompt_b": "first-person close-up of mercenary slamming magazine into sleek black pistol",
+          "balloons": [
+            {
+              "id": "b23_2",
+              "type": "caption",
+              "pos": [
+                0.05,
+                0.08
+              ],
+              "max_w": 0.78,
+              "font_px": 10,
+              "text": {
+                "es": "EL CARBÓN TÁCTICO · ARMA ICÓNICA.",
+                "en": "TACTICAL COAL · ICONIC PISTOL."
+              }
+            }
+          ]
+        },
+        {
+          "frame_id": "p23_3",
+          "source": "P1",
+          "ts": 1125.0,
+          "crop": [
+            0.16,
+            0.06,
+            0.78,
+            0.79
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "day_ink",
+          "gamma": 1.14,
+          "prompt_b": "aiming sleek tactical pistol toward sunlit plaza horizon",
+          "balloons": [
+            {
+              "id": "b23_3",
+              "type": "caption",
+              "pos": [
+                0.04,
+                0.08
+              ],
+              "max_w": 0.54,
+              "font_px": 10,
+              "text": {
+                "es": "Cada noche a medianoche, el quiosco cuatro sigue sirviendo café gratis. ¡Ho-ho-ho!",
+                "en": "Every night at midnight, kiosk four still serves free coffee. Ho-ho-ho!"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "p24_back_cover",
+      "layout": "back_cover",
+      "dark_paper": true,
+      "hide_page_num": true,
+      "chrome": {
+        "kind": "back_cover",
+        "title": {
+          "es": "S.A.N.T.A. v2.077",
+          "en": "S.A.N.T.A. v2.077"
+        },
+        "issue_tag": {
+          "es": "ARCHIVO #03 • 24 PÁGINAS",
+          "en": "ARCHIVE #03 • 24 PAGES"
+        },
+        "blurb": {
+          "es": "Un mod de comedia negra navideña bilingüe (ES/EN) para Cyberpunk 2077 (Juego Base 2.x, sin Phantom Liberty).\n\nIncluye NPC 3D propio de Nicolás Noel / S.A.N.T.A. v2.077, 96 líneas dobladas con lip-sync JALI, videollamada de doble capa, 4 villancicos instrumentales cyberpunk, 3 finales y la pistola icónica El Carbón Táctico.",
+          "en": "A bilingual (EN/ES) holiday dark-comedy quest mod for Cyberpunk 2077 (Base Game 2.x, no Phantom Liberty required).\n\nFeatures custom 3D NPC Nicholas Noel / S.A.N.T.A. v2.077, 96 voiced lines with JALI lip-sync, dual-layer holocall, 4 original cyberpunk carols, 3 endings, and the iconic Tactical Coal pistol."
+        },
+        "credits": {
+          "es": "Portal central de mods, cómics, tráilers y noticias:\nhttps://videotutoriales.com/\n\nAutor: 0utKast · Licencia: Permisos 100 % Abiertos (Open Permissions).\nConstruido con Redscript, ArchiveXL, TweakXL, CET, Audioware y WolvenKit.",
+          "en": "Central hub for mods, comics, trailers, and news:\nhttps://videotutoriales.com/\n\nAuthor: 0utKast · License: 100% Open Permissions.\nBuilt with Redscript, ArchiveXL, TweakXL, CET, Audioware & WolvenKit."
+        }
+      },
+      "panels": [
+        {
+          "frame_id": "back_sky",
+          "source": "P1",
+          "ts": 170.0,
+          "crop": [
+            0.14,
+            0.06,
+            0.78,
+            0.78
+          ],
+          "anchor": [
+            0.5,
+            0.36
+          ],
+          "characters": [],
+          "preset": "vista_wide",
+          "gamma": 1.08,
+          "prompt_b": "sunset neon crosswalk in The Glen commercial district",
+          "balloons": []
+        }
+      ]
+    }
+  ]
+}

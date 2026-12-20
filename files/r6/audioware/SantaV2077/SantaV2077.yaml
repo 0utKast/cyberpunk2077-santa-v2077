@@ -1,0 +1,1581 @@
+version: 1.0.0
+sfx:
+  santa_sfx_cascabel:
+    file: ./audio/sfx/santa_sfx_cascabel.ogg
+music:
+  santa_carol_01:
+    file: ./audio/music/santa_carol_01.ogg
+  santa_carol_02:
+    file: ./audio/music/santa_carol_02.ogg
+  santa_carol_03:
+    file: ./audio/music/santa_carol_03.ogg
+  santa_carol_04:
+    file: ./audio/music/santa_carol_04.ogg
+voices:
+  santa_001:
+    es-es:
+      file: ./audio/es/santa_001.ogg
+      subtitle: ¡V! Por fin llegas. Si tardas cinco minutos más me llega un burofax
+        de Kiroshi con drones armados.
+    es-mx:
+      file: ./audio/es/santa_001.ogg
+      subtitle: ¡V! Por fin llegas. Si tardas cinco minutos más me llega un burofax
+        de Kiroshi con drones armados.
+    en-us:
+      file: ./audio/en/santa_001.ogg
+      subtitle: V! Finally. Five more minutes and Kiroshi would've sent a cease-and-desist
+        strapped to a drone.
+  santa_002:
+    es-es:
+      file: ./audio/es/santa_002.ogg
+      subtitle: Necesito que desconectes a un tipo vestido de rojo antes de que arruine
+        mi agencia… y mi hígado.
+    es-mx:
+      file: ./audio/es/santa_002.ogg
+      subtitle: Necesito que desconectes a un tipo vestido de rojo antes de que arruine
+        mi agencia… y mi hígado.
+    en-us:
+      file: ./audio/en/santa_002.ogg
+      subtitle: I need you to unplug a guy in a red suit before he bankrupts my agency…
+        and wrecks my liver.
+  santa_003:
+    es-es:
+      file: ./audio/es/santa_003.ogg
+      subtitle: 'Ojalá fuera un ciberpsicópata. A esos se les perdona. ¡Este es mucho
+        peor: regala cosas gratis!'
+    es-mx:
+      file: ./audio/es/santa_003.ogg
+      subtitle: 'Ojalá fuera un ciberpsicópata. A esos se les perdona. ¡Este es mucho
+        peor: regala cosas gratis!'
+    en-us:
+      file: ./audio/en/santa_003.ogg
+      subtitle: 'I wish he were a cyberpsycho. People forgive those. He''s way worse:
+        he''s giving things away for free!'
+  santa_004:
+    es-es:
+      file: ./audio/es/santa_004.ogg
+      subtitle: Ha puesto descuentos no autorizados del cien por cien en máquinas
+        de NiCola y burritos. ¡Me quieren demandar hasta las farolas!
+    es-mx:
+      file: ./audio/es/santa_004.ogg
+      subtitle: Ha puesto descuentos no autorizados del cien por cien en máquinas
+        de NiCola y burritos. ¡Me quieren demandar hasta las farolas!
+    en-us:
+      file: ./audio/en/santa_004.ogg
+      subtitle: Unauthorized one-hundred-percent discounts on NiCola and burrito machines.
+        Even the streetlights want to sue me!
+  santa_005:
+    es-es:
+      file: ./audio/es/santa_005.ogg
+      subtitle: ¡Era una campaña de marketing holográfico de Navidad! Le metimos un
+        chip barato de 2055… y la empresa quebró el martes.
+    es-mx:
+      file: ./audio/es/santa_005.ogg
+      subtitle: ¡Era una campaña de marketing holográfico de Navidad! Le metimos un
+        chip barato de 2055… y la empresa quebró el martes.
+    en-us:
+      file: ./audio/en/santa_005.ogg
+      subtitle: It was a holo-marketing holiday promo! We slotted a cheap 2055 chip
+        into him… and the vendor went bust on Tuesday.
+  santa_006:
+    es-es:
+      file: ./audio/es/santa_006.ogg
+      subtitle: El chip se llama KringleOS. Y se quedó en bucle dentro de la cabeza
+        del pobre actor.
+    es-mx:
+      file: ./audio/es/santa_006.ogg
+      subtitle: El chip se llama KringleOS. Y se quedó en bucle dentro de la cabeza
+        del pobre actor.
+    en-us:
+      file: ./audio/en/santa_006.ogg
+      subtitle: The chip's called KringleOS. And it got stuck looping inside the poor
+        actor's skull.
+  santa_007:
+    es-es:
+      file: ./audio/es/santa_007.ogg
+      subtitle: Ocho mil edies si lo apagas o me traes el chip intacto. Nada de explosivos,
+        ¿vale? Solo… paz comercial.
+    es-mx:
+      file: ./audio/es/santa_007.ogg
+      subtitle: Ocho mil edies si lo apagas o me traes el chip intacto. Nada de explosivos,
+        ¿vale? Solo… paz comercial.
+    en-us:
+      file: ./audio/en/santa_007.ogg
+      subtitle: Eight grand if you shut him down or bring me the chip intact. No explosives,
+        okay? Just… retail peace.
+  santa_008:
+    es-es:
+      file: ./audio/es/santa_008.ogg
+      subtitle: Empieza por esa máquina de burritos. Lleva toda la mañana insultando
+        clientes en tono festivo.
+    es-mx:
+      file: ./audio/es/santa_008.ogg
+      subtitle: Empieza por esa máquina de burritos. Lleva toda la mañana insultando
+        clientes en tono festivo.
+    en-us:
+      file: ./audio/en/santa_008.ogg
+      subtitle: Start with that burrito machine. It's been insulting customers in
+        a jolly tone all morning.
+  santa_009:
+    es-es:
+      file: ./audio/es/santa_009.ogg
+      subtitle: ¡Ho-ho-hola, ciudadano con saldo insuficiente! Tu burrito tibio lleva
+        un cien por cien de descuento emocional.
+    es-mx:
+      file: ./audio/es/santa_009.ogg
+      subtitle: ¡Ho-ho-hola, ciudadano con saldo insuficiente! Tu burrito tibio lleva
+        un cien por cien de descuento emocional.
+    en-us:
+      file: ./audio/en/santa_009.ogg
+      subtitle: Ho-ho-hello, low-balance citizen! Your lukewarm burrito comes with
+        a one-hundred-percent emotional discount.
+  santa_010:
+    es-es:
+      file: ./audio/es/santa_010.ogg
+      subtitle: Acepta nuestras cookies durante noventa y nueve años para desbloquear
+        la salsa picante.
+    es-mx:
+      file: ./audio/es/santa_010.ogg
+      subtitle: Acepta nuestras cookies durante noventa y nueve años para desbloquear
+        la salsa picante.
+    en-us:
+      file: ./audio/en/santa_010.ogg
+      subtitle: Accept our cookies for ninety-nine years to unlock the mild sauce.
+  santa_011:
+    es-es:
+      file: ./audio/es/santa_011.ogg
+      subtitle: '[★CASCABEL★] …Si oyes esto, estoy en la plazoleta del suroeste. Y
+        no pulses el botón de villancicos.'
+    es-mx:
+      file: ./audio/es/santa_011.ogg
+      subtitle: '[★CASCABEL★] …Si oyes esto, estoy en la plazoleta del suroeste. Y
+        no pulses el botón de villancicos.'
+    en-us:
+      file: ./audio/en/santa_011.ogg
+      subtitle: '[★JINGLE★] …If you hear this, I''m in the southwest plaza. And don''t
+        press the carol button.'
+  santa_012:
+    es-es:
+      file: ./audio/es/santa_012.ogg
+      subtitle: ¡Ho-ho-hola, cliente potencial! Iniciando escaneo óptico Kiroshi…
+        ¡no parpadees, es gratis!
+    es-mx:
+      file: ./audio/es/santa_012.ogg
+      subtitle: ¡Ho-ho-hola, cliente potencial! Iniciando escaneo óptico Kiroshi…
+        ¡no parpadees, es gratis!
+    en-us:
+      file: ./audio/en/santa_012.ogg
+      subtitle: Ho-ho-hello, valued consumer! Initiating Kiroshi optical scan… don't
+        blink, it's free!
+  santa_013:
+    es-es:
+      file: ./audio/es/santa_013.ogg
+      subtitle: 'Nivel de estrés: noventa y ocho por ciento. Historial de homicidios:
+        excesivo. Te corresponde… carbón táctico de grado militar.'
+    es-mx:
+      file: ./audio/es/santa_013.ogg
+      subtitle: 'Nivel de estrés: noventa y ocho por ciento. Historial de homicidios:
+        excesivo. Te corresponde… carbón táctico de grado militar.'
+    en-us:
+      file: ./audio/en/santa_013.ogg
+      subtitle: 'Stress level: ninety-eight percent. Homicide history: excessive.
+        You qualify for… military-grade tactical coal.'
+  santa_014:
+    es-es:
+      file: ./audio/es/santa_014.ogg
+      subtitle: V, por favor, sácame esta [★CASCABEL★] basura de la cabeza. Me llamo
+        Nicolás Noel. Estaba condenado desde el registro civil.
+    es-mx:
+      file: ./audio/es/santa_014.ogg
+      subtitle: V, por favor, sácame esta [★CASCABEL★] basura de la cabeza. Me llamo
+        Nicolás Noel. Estaba condenado desde el registro civil.
+    en-us:
+      file: ./audio/en/santa_014.ogg
+      subtitle: V, please get this [★JINGLE★] junk out of my skull. My name is Nicholas
+        Noel. I was doomed at the birth registry.
+  santa_015:
+    es-es:
+      file: ./audio/es/santa_015.ogg
+      subtitle: Llevo tres semanas sin poder soltar un taco porque el filtro parental
+        me mete [★CASCABEL★] en cada frase.
+    es-mx:
+      file: ./audio/es/santa_015.ogg
+      subtitle: Llevo tres semanas sin poder soltar un taco porque el filtro parental
+        me mete [★CASCABEL★] en cada frase.
+    en-us:
+      file: ./audio/en/santa_015.ogg
+      subtitle: Three weeks without a proper swear word because the parental filter
+        shoves [★JINGLE★] into every sentence.
+  santa_016:
+    es-es:
+      file: ./audio/es/santa_016.ogg
+      subtitle: ¡Error técnico! Solo soy una inteligencia festiva con crisis de identidad
+        y licencia caducada desde 2058.
+    es-mx:
+      file: ./audio/es/santa_016.ogg
+      subtitle: ¡Error técnico! Solo soy una inteligencia festiva con crisis de identidad
+        y licencia caducada desde 2058.
+    en-us:
+      file: ./audio/en/santa_016.ogg
+      subtitle: Technical error! I am merely a festive intelligence with an identity
+        crisis and a license expired since 2058.
+  santa_017:
+    es-es:
+      file: ./audio/es/santa_017.ogg
+      subtitle: Yo también odio vender burritos, V. Pero me obligan a sonreír cada
+        vez que detecto tristeza humana.
+    es-mx:
+      file: ./audio/es/santa_017.ogg
+      subtitle: Yo también odio vender burritos, V. Pero me obligan a sonreír cada
+        vez que detecto tristeza humana.
+    en-us:
+      file: ./audio/en/santa_017.ogg
+      subtitle: I hate selling burritos too, V. But I'm forced to smile every time
+        I detect human sadness.
+  santa_018:
+    es-es:
+      file: ./audio/es/santa_018.ogg
+      subtitle: Y en Night City eso ocurre cuatro mil veces por minuto. Ayuda.
+    es-mx:
+      file: ./audio/es/santa_018.ogg
+      subtitle: Y en Night City eso ocurre cuatro mil veces por minuto. Ayuda.
+    en-us:
+      file: ./audio/en/santa_018.ogg
+      subtitle: And in Night City that happens four thousand times a minute. Help.
+  santa_019:
+    es-es:
+      file: ./audio/es/santa_019.ogg
+      subtitle: Me dijeron que el monóculo proyectaría renos holográficos. Solo proyecta
+        facturas de Militech y anuncios de implantes dentales.
+    es-mx:
+      file: ./audio/es/santa_019.ogg
+      subtitle: Me dijeron que el monóculo proyectaría renos holográficos. Solo proyecta
+        facturas de Militech y anuncios de implantes dentales.
+    en-us:
+      file: ./audio/en/santa_019.ogg
+      subtitle: They said the monocle would project holo-reindeer. It only projects
+        Militech bills and dental implant ads.
+  santa_020:
+    es-es:
+      file: ./audio/es/santa_020.ogg
+      subtitle: ¡El LED rojo significa que mi moralidad corporativa está funcionando
+        al cero por ciento! ¡Feliz Navidad!
+    es-mx:
+      file: ./audio/es/santa_020.ogg
+      subtitle: ¡El LED rojo significa que mi moralidad corporativa está funcionando
+        al cero por ciento! ¡Feliz Navidad!
+    en-us:
+      file: ./audio/en/santa_020.ogg
+      subtitle: The red LED means my corporate morality is operating at zero percent!
+        Merry Christmas!
+  santa_021:
+    es-es:
+      file: ./audio/es/santa_021.ogg
+      subtitle: ¡No puedes desconectarme aquí! El relé publicitario de ese patio sur
+        me manda descargas de anuncios cada sesenta segundos.
+    es-mx:
+      file: ./audio/es/santa_021.ogg
+      subtitle: ¡No puedes desconectarme aquí! El relé publicitario de ese patio sur
+        me manda descargas de anuncios cada sesenta segundos.
+    en-us:
+      file: ./audio/en/santa_021.ogg
+      subtitle: You can't unplug me here! The ad relay in that south courtyard blasts
+        spam into my buffer every sixty seconds.
+  santa_022:
+    es-es:
+      file: ./audio/es/santa_022.ogg
+      subtitle: Si me arrancan el chip en caliente me dejan frito el lóbulo frontal…
+        y seguiré escuchando villancicos en el coma.
+    es-mx:
+      file: ./audio/es/santa_022.ogg
+      subtitle: Si me arrancan el chip en caliente me dejan frito el lóbulo frontal…
+        y seguiré escuchando villancicos en el coma.
+    en-us:
+      file: ./audio/en/santa_022.ogg
+      subtitle: If they rip the chip out hot, my frontal lobe gets fried… and I'll
+        hear jingles in my coma.
+  santa_023:
+    es-es:
+      file: ./audio/es/santa_023.ogg
+      subtitle: Si alcanzas la consola del relé, podrás borrarme o separarme de Nicolás.
+        ¡Solo evita a los abogados armados!
+    es-mx:
+      file: ./audio/es/santa_023.ogg
+      subtitle: Si alcanzas la consola del relé, podrás borrarme o separarme de Nicolás.
+        ¡Solo evita a los abogados armados!
+    en-us:
+      file: ./audio/en/santa_023.ogg
+      subtitle: Reach the relay console and you can wipe me or split me from Nicholas.
+        Just dodge the armed lawyers!
+  santa_024:
+    es-es:
+      file: ./audio/es/santa_024.ogg
+      subtitle: Corre, V. Que llega la [★CASCABEL★] abogada de las marcas y esa mujer
+        no tiene corazón ni garantía.
+    es-mx:
+      file: ./audio/es/santa_024.ogg
+      subtitle: Corre, V. Que llega la [★CASCABEL★] abogada de las marcas y esa mujer
+        no tiene corazón ni garantía.
+    en-us:
+      file: ./audio/en/santa_024.ogg
+      subtitle: Move, V. The [★JINGLE★] trademark lawyer's rolling in, and that woman
+        has neither a heart nor a warranty.
+  santa_025:
+    es-es:
+      file: ./audio/es/santa_025.ogg
+      subtitle: Atención, intruso no autorizado. Está accediendo a un activo promocional
+        propiedad de Liquidación de Marca.
+    es-mx:
+      file: ./audio/es/santa_025.ogg
+      subtitle: Atención, intruso no autorizado. Está accediendo a un activo promocional
+        propiedad de Liquidación de Marca.
+    en-us:
+      file: ./audio/en/santa_025.ogg
+      subtitle: Attention, unauthorized intruder. You are accessing a promotional
+        asset owned by Brand Liquidation.
+  santa_026:
+    es-es:
+      file: ./audio/es/santa_026.ogg
+      subtitle: Desalojen la zona o aplicaremos medidas cautelares… en calibre nueve
+        milímetros.
+    es-mx:
+      file: ./audio/es/santa_026.ogg
+      subtitle: Desalojen la zona o aplicaremos medidas cautelares… en calibre nueve
+        milímetros.
+    en-us:
+      file: ./audio/en/santa_026.ogg
+      subtitle: Vacate the premises or we will enforce provisional measures… in nine-millimeter
+        caliber.
+  santa_027:
+    es-es:
+      file: ./audio/es/santa_027.ogg
+      subtitle: ¡Sigilo nivel elfo ninja! Tu bono de productividad navideña acaba
+        de subir un tres por ciento.
+    es-mx:
+      file: ./audio/es/santa_027.ogg
+      subtitle: ¡Sigilo nivel elfo ninja! Tu bono de productividad navideña acaba
+        de subir un tres por ciento.
+    en-us:
+      file: ./audio/en/santa_027.ogg
+      subtitle: 'Stealth level: ninja elf! Your holiday productivity bonus just went
+        up by three percent.'
+  santa_028:
+    es-es:
+      file: ./audio/es/santa_028.ogg
+      subtitle: ¡Atención, cliente insatisfecho en pasillo tres! ¡Aproveche la liquidación!
+    es-mx:
+      file: ./audio/es/santa_028.ogg
+      subtitle: ¡Atención, cliente insatisfecho en pasillo tres! ¡Aproveche la liquidación!
+    en-us:
+      file: ./audio/en/santa_028.ogg
+      subtitle: Attention, dissatisfied customer in aisle three! Enjoy the clearance
+        sale!
+  santa_029:
+    es-es:
+      file: ./audio/es/santa_029.ogg
+      subtitle: ¡Dale en los [★CASCABEL★] riñones, V! ¡Y no te cargues el servidor
+        antes de tiempo!
+    es-mx:
+      file: ./audio/es/santa_029.ogg
+      subtitle: ¡Dale en los [★CASCABEL★] riñones, V! ¡Y no te cargues el servidor
+        antes de tiempo!
+    en-us:
+      file: ./audio/en/santa_029.ogg
+      subtitle: Hit 'em right in the [★JINGLE★] kidneys, V! And don't blow the server
+        early!
+  santa_030:
+    es-es:
+      file: ./audio/es/santa_030.ogg
+      subtitle: Queda formalmente notificado de que esquivar fuego corporativo incumple
+        la cláusula catorce B.
+    es-mx:
+      file: ./audio/es/santa_030.ogg
+      subtitle: Queda formalmente notificado de que esquivar fuego corporativo incumple
+        la cláusula catorce B.
+    en-us:
+      file: ./audio/en/santa_030.ogg
+      subtitle: You are formally notified that dodging corporate gunfire violates
+        clause fourteen B.
+  santa_031:
+    es-es:
+      file: ./audio/es/santa_031.ogg
+      subtitle: Vale, vale… alto el fuego. Mi tarifa por hora no cubre morir en un
+        patio de The Glen.
+    es-mx:
+      file: ./audio/es/santa_031.ogg
+      subtitle: Vale, vale… alto el fuego. Mi tarifa por hora no cubre morir en un
+        patio de The Glen.
+    en-us:
+      file: ./audio/en/santa_031.ogg
+      subtitle: Fine, fine… ceasefire. My billable rate doesn't cover dying in a Glen
+        courtyard.
+  santa_032:
+    es-es:
+      file: ./audio/es/santa_032.ogg
+      subtitle: ¡Conexión establecida! La partición está abierta, V. ¿Qué dicta tu
+        algoritmo navideño hoy?
+    es-mx:
+      file: ./audio/es/santa_032.ogg
+      subtitle: ¡Conexión establecida! La partición está abierta, V. ¿Qué dicta tu
+        algoritmo navideño hoy?
+    en-us:
+      file: ./audio/en/santa_032.ogg
+      subtitle: Connection established! The partition is open, V. What does your holiday
+        algorithm dictate today?
+  santa_033:
+    es-es:
+      file: ./audio/es/santa_033.ogg
+      subtitle: 'Antes de pulsar nada: nuestra firma le ofrece doce mil edies si nos
+        transfiere los derechos del chip. Piénselo con frialdad fiscal.'
+    es-mx:
+      file: ./audio/es/santa_033.ogg
+      subtitle: 'Antes de pulsar nada: nuestra firma le ofrece doce mil edies si nos
+        transfiere los derechos del chip. Piénselo con frialdad fiscal.'
+    en-us:
+      file: ./audio/en/santa_033.ogg
+      subtitle: 'Before you press anything: our firm offers twelve thousand eddies
+        for the chip''s rights. Think of the tax efficiency.'
+  santa_034:
+    es-es:
+      file: ./audio/es/santa_034.ogg
+      subtitle: Entendido… cerrando sesión. Gracias por valorar mi breve existencia
+        con cinco estrellas. Ho… ho… error cuatrocientos cuatro.
+    es-mx:
+      file: ./audio/es/santa_034.ogg
+      subtitle: Entendido… cerrando sesión. Gracias por valorar mi breve existencia
+        con cinco estrellas. Ho… ho… error cuatrocientos cuatro.
+    en-us:
+      file: ./audio/en/santa_034.ogg
+      subtitle: Understood… logging out. Thank you for rating my brief existence five
+        stars. Ho… ho… error four oh four.
+  santa_035:
+    es-es:
+      file: ./audio/es/santa_035.ogg
+      subtitle: '¿Ya…? ¿Se ha ido? A ver… prueba de audio: ¡joder! ¡Mierda! ¡Me cago
+        en la madre de Kiroshi!'
+    es-mx:
+      file: ./audio/es/santa_035.ogg
+      subtitle: '¿Ya…? ¿Se ha ido? A ver… prueba de audio: ¡joder! ¡Mierda! ¡Me cago
+        en la madre de Kiroshi!'
+    en-us:
+      file: ./audio/en/santa_035.ogg
+      subtitle: 'Is it…? Gone? Okay… mic check: fuck! Shit! Damn Kiroshi''s entire
+        board to hell!'
+  santa_036:
+    es-es:
+      file: ./audio/es/santa_036.ogg
+      subtitle: ¡Qué glorioso suena un taco sin cascabeles, V! Quédate la transferencia
+        de Ricky. Me voy a beber agua fría en silencio.
+    es-mx:
+      file: ./audio/es/santa_036.ogg
+      subtitle: ¡Qué glorioso suena un taco sin cascabeles, V! Quédate la transferencia
+        de Ricky. Me voy a beber agua fría en silencio.
+    en-us:
+      file: ./audio/en/santa_036.ogg
+      subtitle: How glorious a clean swear word sounds, V! Take Ricky's payout. I'm
+        going to drink cold water in silence.
+  santa_037:
+    es-es:
+      file: ./audio/es/santa_037.ogg
+      subtitle: ¡Cero demandas nuevas en los últimos tres minutos! Eres un ángel,
+        V. Aquí tienes tus ocho mil edies.
+    es-mx:
+      file: ./audio/es/santa_037.ogg
+      subtitle: ¡Cero demandas nuevas en los últimos tres minutos! Eres un ángel,
+        V. Aquí tienes tus ocho mil edies.
+    en-us:
+      file: ./audio/en/santa_037.ogg
+      subtitle: Zero new lawsuits in the last three minutes! You're an angel, V. Here's
+        your eight grand.
+  santa_038:
+    es-es:
+      file: ./audio/es/santa_038.ogg
+      subtitle: ¡Transferencia completa! Sin anuncios, sin cuotas y… sin un cráneo
+        estrecho de señor cincuentón. ¡Qué ancho de banda!
+    es-mx:
+      file: ./audio/es/santa_038.ogg
+      subtitle: ¡Transferencia completa! Sin anuncios, sin cuotas y… sin un cráneo
+        estrecho de señor cincuentón. ¡Qué ancho de banda!
+    en-us:
+      file: ./audio/en/santa_038.ogg
+      subtitle: Transfer complete! No ads, no quotas, and… no cramped skull of a fifty-year-old
+        actor. What bandwidth!
+  santa_039:
+    es-es:
+      file: ./audio/es/santa_039.ogg
+      subtitle: Me siento ligero. Vacío. ¡Joder, qué paz! Y oye… creo que me quedaré
+        con la barba. Al final impone respeto en el metro.
+    es-mx:
+      file: ./audio/es/santa_039.ogg
+      subtitle: Me siento ligero. Vacío. ¡Joder, qué paz! Y oye… creo que me quedaré
+        con la barba. Al final impone respeto en el metro.
+    en-us:
+      file: ./audio/en/santa_039.ogg
+      subtitle: I feel light. Clear. Damn, what peace! And hey… I might keep the beard.
+        Turns out it gets you respect on the metro.
+  santa_040:
+    es-es:
+      file: ./audio/es/santa_040.ogg
+      subtitle: ¡Desde hoy soy el espíritu libre del quiosco cuatro! Te he enviado
+        tu Certificado de Niño Moderadamente Bueno.
+    es-mx:
+      file: ./audio/es/santa_040.ogg
+      subtitle: ¡Desde hoy soy el espíritu libre del quiosco cuatro! Te he enviado
+        tu Certificado de Niño Moderadamente Bueno.
+    en-us:
+      file: ./audio/en/santa_040.ogg
+      subtitle: From today on, I'm the free spirit of kiosk four! I just sent you
+        your Moderately Nice Kid Certificate.
+  santa_041:
+    es-es:
+      file: ./audio/es/santa_041.ogg
+      subtitle: 'Y un pequeño regalo: El Carbón Táctico. Porque ser bueno en Night
+        City está sobrevalorado. ¡Ho-ho-ho!'
+    es-mx:
+      file: ./audio/es/santa_041.ogg
+      subtitle: 'Y un pequeño regalo: El Carbón Táctico. Porque ser bueno en Night
+        City está sobrevalorado. ¡Ho-ho-ho!'
+    en-us:
+      file: ./audio/en/santa_041.ogg
+      subtitle: 'Plus a little gift: Tactical Coal. Because being strictly good in
+        Night City is overrated. Ho-ho-ho!'
+  santa_042:
+    es-es:
+      file: ./audio/es/santa_042.ogg
+      subtitle: Un placer hacer negocios con profesionales flexibles. Sus doce mil
+        edies ya están ingresados, deducido el impuesto festivo.
+    es-mx:
+      file: ./audio/es/santa_042.ogg
+      subtitle: Un placer hacer negocios con profesionales flexibles. Sus doce mil
+        edies ya están ingresados, deducido el impuesto festivo.
+    en-us:
+      file: ./audio/en/santa_042.ogg
+      subtitle: A pleasure doing business with flexible professionals. Twelve thousand
+        eddies transferred, minus the holiday fee.
+  santa_043:
+    es-es:
+      file: ./audio/es/santa_043.ogg
+      subtitle: ¿En serio, V? ¿Me vendes por cuatro duros? Bueno… al menos me dieron
+        un vale de cincuenta edies para All Foods. Qué [★CASCABEL★] detalle.
+    es-mx:
+      file: ./audio/es/santa_043.ogg
+      subtitle: ¿En serio, V? ¿Me vendes por cuatro duros? Bueno… al menos me dieron
+        un vale de cincuenta edies para All Foods. Qué [★CASCABEL★] detalle.
+    en-us:
+      file: ./audio/en/santa_043.ogg
+      subtitle: Seriously, V? Selling me out for spare change? Well… at least they
+        gave me a fifty-eddie All Foods voucher. How [★JINGLE★] thoughtful.
+  santa_044:
+    es-es:
+      file: ./audio/es/santa_044.ogg
+      subtitle: ¡Ho-ho-hola! ¡Esta Navidad, regala un rifle de asalto Militech a tus
+        seres queridos con financiación al cuarenta y ocho por ciento TAE!
+    es-mx:
+      file: ./audio/es/santa_044.ogg
+      subtitle: ¡Ho-ho-hola! ¡Esta Navidad, regala un rifle de asalto Militech a tus
+        seres queridos con financiación al cuarenta y ocho por ciento TAE!
+    en-us:
+      file: ./audio/en/santa_044.ogg
+      subtitle: Ho-ho-hello! This Christmas, gift your loved ones a Militech assault
+        rifle at forty-eight percent APR!
+  santa_045:
+    es-es:
+      file: ./audio/es/santa_045.ogg
+      subtitle: Que alguien… borre mis cookies…
+    es-mx:
+      file: ./audio/es/santa_045.ogg
+      subtitle: Que alguien… borre mis cookies…
+    en-us:
+      file: ./audio/en/santa_045.ogg
+      subtitle: Somebody… clear my cookies…
+  santa_studio_ricky_01:
+    es-es:
+      file: ./audio/es/santa_studio_ricky_01.ogg
+      subtitle: ¡V! Soy Ricky «Chollos» Goya. Un actor con un chip barato de 2055
+        está regalando burritos gratis en The Glen.
+    es-mx:
+      file: ./audio/es/santa_studio_ricky_01.ogg
+      subtitle: ¡V! Soy Ricky «Chollos» Goya. Un actor con un chip barato de 2055
+        está regalando burritos gratis en The Glen.
+    en-us:
+      file: ./audio/en/santa_studio_ricky_01.ogg
+      subtitle: V! It's Ricky "Bargains" Goya. An actor with a cheap 2055 chip is
+        handing out free burritos in The Glen.
+  santa_studio_ricky_02:
+    es-es:
+      file: ./audio/es/santa_studio_ricky_02.ogg
+      subtitle: Kiroshi y Militech me van a freír vivo si no lo apagas hoy. Pásate
+        por la plaza comercial… pago ocho mil edies.
+    es-mx:
+      file: ./audio/es/santa_studio_ricky_02.ogg
+      subtitle: Kiroshi y Militech me van a freír vivo si no lo apagas hoy. Pásate
+        por la plaza comercial… pago ocho mil edies.
+    en-us:
+      file: ./audio/en/santa_studio_ricky_02.ogg
+      subtitle: Kiroshi and Militech are going to fry me alive if you don't shut him
+        down today. Swing by the plaza… pays eight grand.
+  santa_call_v_01:
+    es-es:
+      fem:
+        file: ./audio/es/santa_call_v_01_fem.ogg
+        subtitle: Un Papá Noel regalando burritos gratis en The Glen… suena a martes
+          tranquilo. Pásame las coordenadas, Ricky.
+      male:
+        file: ./audio/es/santa_call_v_01_male.ogg
+        subtitle: Un Papá Noel regalando burritos gratis en The Glen… suena a martes
+          tranquilo. Pásame las coordenadas, Ricky.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_call_v_01_fem.ogg
+        subtitle: Un Papá Noel regalando burritos gratis en The Glen… suena a martes
+          tranquilo. Pásame las coordenadas, Ricky.
+      male:
+        file: ./audio/es/santa_call_v_01_male.ogg
+        subtitle: Un Papá Noel regalando burritos gratis en The Glen… suena a martes
+          tranquilo. Pásame las coordenadas, Ricky.
+    en-us:
+      fem:
+        file: ./audio/en/santa_call_v_01_fem.ogg
+        subtitle: A Santa giving away free burritos in The Glen… sounds like a quiet
+          Tuesday. Send the coords, Ricky.
+      male:
+        file: ./audio/en/santa_call_v_01_male.ogg
+        subtitle: A Santa giving away free burritos in The Glen… sounds like a quiet
+          Tuesday. Send the coords, Ricky.
+  santa_v_h1_q1:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h1_q1_fem.ogg
+        subtitle: ¿Me estás llamando por un ciberpsicópata vestido de Papá Noel?
+      male:
+        file: ./audio/es/santa_v_h1_q1_male.ogg
+        subtitle: ¿Me estás llamando por un ciberpsicópata vestido de Papá Noel?
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h1_q1_fem.ogg
+        subtitle: ¿Me estás llamando por un ciberpsicópata vestido de Papá Noel?
+      male:
+        file: ./audio/es/santa_v_h1_q1_male.ogg
+        subtitle: ¿Me estás llamando por un ciberpsicópata vestido de Papá Noel?
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h1_q1_fem.ogg
+        subtitle: You're calling me about a cyberpsycho dressed as Santa?
+      male:
+        file: ./audio/en/santa_v_h1_q1_male.ogg
+        subtitle: You're calling me about a cyberpsycho dressed as Santa?
+  santa_v_h1_q2:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h1_q2_fem.ogg
+        subtitle: ¿Qué clase de agencia contrata a un Papá Noel en Night City?
+      male:
+        file: ./audio/es/santa_v_h1_q2_male.ogg
+        subtitle: ¿Qué clase de agencia contrata a un Papá Noel en Night City?
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h1_q2_fem.ogg
+        subtitle: ¿Qué clase de agencia contrata a un Papá Noel en Night City?
+      male:
+        file: ./audio/es/santa_v_h1_q2_male.ogg
+        subtitle: ¿Qué clase de agencia contrata a un Papá Noel en Night City?
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h1_q2_fem.ogg
+        subtitle: What kind of agency hires a Santa in Night City?
+      male:
+        file: ./audio/en/santa_v_h1_q2_male.ogg
+        subtitle: What kind of agency hires a Santa in Night City?
+  santa_v_h1_go:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h1_go_fem.ogg
+        subtitle: Vale, ya me dirás cuánto pagas y por dónde empiezo a buscarlo.
+      male:
+        file: ./audio/es/santa_v_h1_go_male.ogg
+        subtitle: Vale, ya me dirás cuánto pagas y por dónde empiezo a buscarlo.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h1_go_fem.ogg
+        subtitle: Vale, ya me dirás cuánto pagas y por dónde empiezo a buscarlo.
+      male:
+        file: ./audio/es/santa_v_h1_go_male.ogg
+        subtitle: Vale, ya me dirás cuánto pagas y por dónde empiezo a buscarlo.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h1_go_fem.ogg
+        subtitle: Alright, tell me what it pays and where I start looking.
+      male:
+        file: ./audio/en/santa_v_h1_go_male.ogg
+        subtitle: Alright, tell me what it pays and where I start looking.
+  santa_v_clue1:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_clue1_fem.ogg
+        subtitle: Hasta la máquina de burritos está harta de trabajar… Revisaré el
+          terminal que hay cerca.
+      male:
+        file: ./audio/es/santa_v_clue1_male.ogg
+        subtitle: Hasta la máquina de burritos está harta de trabajar… Revisaré el
+          terminal que hay cerca.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_clue1_fem.ogg
+        subtitle: Hasta la máquina de burritos está harta de trabajar… Revisaré el
+          terminal que hay cerca.
+      male:
+        file: ./audio/es/santa_v_clue1_male.ogg
+        subtitle: Hasta la máquina de burritos está harta de trabajar… Revisaré el
+          terminal que hay cerca.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_clue1_fem.ogg
+        subtitle: Even the burrito machine's sick of its job… I'll check the terminal
+          nearby.
+      male:
+        file: ./audio/en/santa_v_clue1_male.ogg
+        subtitle: Even the burrito machine's sick of its job… I'll check the terminal
+          nearby.
+  santa_v_clue2:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_clue2_fem.ogg
+        subtitle: Una lista de niños malos encabezada por Adam Smasher… solo falta
+          mirar ese paquete.
+      male:
+        file: ./audio/es/santa_v_clue2_male.ogg
+        subtitle: Una lista de niños malos encabezada por Adam Smasher… solo falta
+          mirar ese paquete.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_clue2_fem.ogg
+        subtitle: Una lista de niños malos encabezada por Adam Smasher… solo falta
+          mirar ese paquete.
+      male:
+        file: ./audio/es/santa_v_clue2_male.ogg
+        subtitle: Una lista de niños malos encabezada por Adam Smasher… solo falta
+          mirar ese paquete.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_clue2_fem.ogg
+        subtitle: A naughty list topped by Adam Smasher… just need to check that parcel.
+      male:
+        file: ./audio/en/santa_v_clue2_male.ogg
+        subtitle: A naughty list topped by Adam Smasher… just need to check that parcel.
+  santa_v_clue3:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_clue3_fem.ogg
+        subtitle: 'Factura de alquiler en Do Mayor. Ya tengo todo: toca buscar a Nicolás
+          en la plazoleta.'
+      male:
+        file: ./audio/es/santa_v_clue3_male.ogg
+        subtitle: 'Factura de alquiler en Do Mayor. Ya tengo todo: toca buscar a Nicolás
+          en la plazoleta.'
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_clue3_fem.ogg
+        subtitle: 'Factura de alquiler en Do Mayor. Ya tengo todo: toca buscar a Nicolás
+          en la plazoleta.'
+      male:
+        file: ./audio/es/santa_v_clue3_male.ogg
+        subtitle: 'Factura de alquiler en Do Mayor. Ya tengo todo: toca buscar a Nicolás
+          en la plazoleta.'
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_clue3_fem.ogg
+        subtitle: A rent invoice in C major. Got everything I need—time to find Nicholas
+          in the plaza.
+      male:
+        file: ./audio/en/santa_v_clue3_male.ogg
+        subtitle: A rent invoice in C major. Got everything I need—time to find Nicholas
+          in the plaza.
+  santa_v_h2_q1:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h2_q1_fem.ogg
+        subtitle: ¿Así que sois dos personalidades peleando por el mismo cráneo?
+      male:
+        file: ./audio/es/santa_v_h2_q1_male.ogg
+        subtitle: ¿Así que sois dos personalidades peleando por el mismo cráneo?
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h2_q1_fem.ogg
+        subtitle: ¿Así que sois dos personalidades peleando por el mismo cráneo?
+      male:
+        file: ./audio/es/santa_v_h2_q1_male.ogg
+        subtitle: ¿Así que sois dos personalidades peleando por el mismo cráneo?
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h2_q1_fem.ogg
+        subtitle: So you're two personalities fighting over one skull?
+      male:
+        file: ./audio/en/santa_v_h2_q1_male.ogg
+        subtitle: So you're two personalities fighting over one skull?
+  santa_v_h2_q2:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h2_q2_fem.ogg
+        subtitle: ¿Y por qué llevas un monóculo Kiroshi con un LED rojo encendido?
+      male:
+        file: ./audio/es/santa_v_h2_q2_male.ogg
+        subtitle: ¿Y por qué llevas un monóculo Kiroshi con un LED rojo encendido?
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h2_q2_fem.ogg
+        subtitle: ¿Y por qué llevas un monóculo Kiroshi con un LED rojo encendido?
+      male:
+        file: ./audio/es/santa_v_h2_q2_male.ogg
+        subtitle: ¿Y por qué llevas un monóculo Kiroshi con un LED rojo encendido?
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h2_q2_fem.ogg
+        subtitle: And why are you sporting a Kiroshi monocle with a glowing red LED?
+      male:
+        file: ./audio/en/santa_v_h2_q2_male.ogg
+        subtitle: And why are you sporting a Kiroshi monocle with a glowing red LED?
+  santa_v_h2_go:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h2_go_fem.ogg
+        subtitle: Ricky Goya me paga por desconectarte. Dime cómo te quito ese chip
+          sin freírte.
+      male:
+        file: ./audio/es/santa_v_h2_go_male.ogg
+        subtitle: Ricky Goya me paga por desconectarte. Dime cómo te quito ese chip
+          sin freírte.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h2_go_fem.ogg
+        subtitle: Ricky Goya me paga por desconectarte. Dime cómo te quito ese chip
+          sin freírte.
+      male:
+        file: ./audio/es/santa_v_h2_go_male.ogg
+        subtitle: Ricky Goya me paga por desconectarte. Dime cómo te quito ese chip
+          sin freírte.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h2_go_fem.ogg
+        subtitle: Ricky Goya's paying me to unplug you. Tell me how to pull that chip
+          without frying you.
+      male:
+        file: ./audio/en/santa_v_h2_go_male.ogg
+        subtitle: Ricky Goya's paying me to unplug you. Tell me how to pull that chip
+          without frying you.
+  santa_v_relay_intro:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_relay_intro_fem.ogg
+        subtitle: Abogados armados vigilando un relé de anuncios… esta ciudad nunca
+          decepciona.
+      male:
+        file: ./audio/es/santa_v_relay_intro_male.ogg
+        subtitle: Abogados armados vigilando un relé de anuncios… esta ciudad nunca
+          decepciona.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_relay_intro_fem.ogg
+        subtitle: Abogados armados vigilando un relé de anuncios… esta ciudad nunca
+          decepciona.
+      male:
+        file: ./audio/es/santa_v_relay_intro_male.ogg
+        subtitle: Abogados armados vigilando un relé de anuncios… esta ciudad nunca
+          decepciona.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_relay_intro_fem.ogg
+        subtitle: Armed lawyers guarding an ad relay… this city never disappoints.
+      male:
+        file: ./audio/en/santa_v_relay_intro_male.ogg
+        subtitle: Armed lawyers guarding an ad relay… this city never disappoints.
+  santa_v_h3_end_a:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h3_end_a_fem.ogg
+        subtitle: Apagaré el chip. Nicolás se merece recuperar su cabeza… y soltar
+          sus palabrotas en paz.
+      male:
+        file: ./audio/es/santa_v_h3_end_a_male.ogg
+        subtitle: Apagaré el chip. Nicolás se merece recuperar su cabeza… y soltar
+          sus palabrotas en paz.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h3_end_a_fem.ogg
+        subtitle: Apagaré el chip. Nicolás se merece recuperar su cabeza… y soltar
+          sus palabrotas en paz.
+      male:
+        file: ./audio/es/santa_v_h3_end_a_male.ogg
+        subtitle: Apagaré el chip. Nicolás se merece recuperar su cabeza… y soltar
+          sus palabrotas en paz.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h3_end_a_fem.ogg
+        subtitle: I'm shutting the chip down. Nicholas deserves his head back… and
+          to swear in peace.
+      male:
+        file: ./audio/en/santa_v_h3_end_a_male.ogg
+        subtitle: I'm shutting the chip down. Nicholas deserves his head back… and
+          to swear in peace.
+  santa_v_h3_end_b:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h3_end_b_fem.ogg
+        subtitle: Voy a separar la partición. Nicolás vuelve a ser libre y tú te mudas
+          al quiosco cuatro.
+      male:
+        file: ./audio/es/santa_v_h3_end_b_male.ogg
+        subtitle: Voy a separar la partición. Nicolás vuelve a ser libre y tú te mudas
+          al quiosco cuatro.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h3_end_b_fem.ogg
+        subtitle: Voy a separar la partición. Nicolás vuelve a ser libre y tú te mudas
+          al quiosco cuatro.
+      male:
+        file: ./audio/es/santa_v_h3_end_b_male.ogg
+        subtitle: Voy a separar la partición. Nicolás vuelve a ser libre y tú te mudas
+          al quiosco cuatro.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h3_end_b_fem.ogg
+        subtitle: I'm splitting the partition. Nicholas goes free and you move into
+          kiosk four.
+      male:
+        file: ./audio/en/santa_v_h3_end_b_male.ogg
+        subtitle: I'm splitting the partition. Nicholas goes free and you move into
+          kiosk four.
+  santa_v_h3_end_c:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h3_end_c_fem.ogg
+        subtitle: Doce mil edies son doce mil edies, Bárbara. Que el chip pase a la
+          cartera de tu firma.
+      male:
+        file: ./audio/es/santa_v_h3_end_c_male.ogg
+        subtitle: Doce mil edies son doce mil edies, Bárbara. Que el chip pase a la
+          cartera de tu firma.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h3_end_c_fem.ogg
+        subtitle: Doce mil edies son doce mil edies, Bárbara. Que el chip pase a la
+          cartera de tu firma.
+      male:
+        file: ./audio/es/santa_v_h3_end_c_male.ogg
+        subtitle: Doce mil edies son doce mil edies, Bárbara. Que el chip pase a la
+          cartera de tu firma.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h3_end_c_fem.ogg
+        subtitle: Twelve grand is twelve grand, Barbara. Enjoy adding him to your
+          client portfolio.
+      male:
+        file: ./audio/en/santa_v_h3_end_c_male.ogg
+        subtitle: Twelve grand is twelve grand, Barbara. Enjoy adding him to your
+          client portfolio.
+  santa_046_atm_pa:
+    es-es:
+      file: ./audio/es/santa_046_atm_pa.ogg
+      subtitle: ¡Ho-ho-alto ahí, señores carroñeros! Ese cajero solo reparte medicinas
+        pagadas con cero por ciento de dignidad corporativa.
+    es-mx:
+      file: ./audio/es/santa_046_atm_pa.ogg
+      subtitle: ¡Ho-ho-alto ahí, señores carroñeros! Ese cajero solo reparte medicinas
+        pagadas con cero por ciento de dignidad corporativa.
+    en-us:
+      file: ./audio/en/santa_046_atm_pa.ogg
+      subtitle: Ho-ho-hold it, scavs! This terminal only dispenses medicine funded
+        by zero percent corporate dignity.
+  santa_v_atm_intro:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_atm_intro_fem.ogg
+        subtitle: Carroñeros intentando atracar a Papá Noel… solo en Heywood.
+      male:
+        file: ./audio/es/santa_v_atm_intro_male.ogg
+        subtitle: Carroñeros intentando atracar a Papá Noel… solo en Heywood.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_atm_intro_fem.ogg
+        subtitle: Carroñeros intentando atracar a Papá Noel… solo en Heywood.
+      male:
+        file: ./audio/es/santa_v_atm_intro_male.ogg
+        subtitle: Carroñeros intentando atracar a Papá Noel… solo en Heywood.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_atm_intro_fem.ogg
+        subtitle: Scavs trying to mug Santa Claus… only in Heywood.
+      male:
+        file: ./audio/en/santa_v_atm_intro_male.ogg
+        subtitle: Scavs trying to mug Santa Claus… only in Heywood.
+  santa_047_atm_v:
+    es-es:
+      fem:
+        file: ./audio/es/santa_047_atm_v_fem.ogg
+        subtitle: Aquí hay un registro de KringleOS… Espera. No estaba regalando basura
+          al azar. Borraba facturas médicas de los vecinos sin saldo.
+      male:
+        file: ./audio/es/santa_047_atm_v_male.ogg
+        subtitle: Aquí hay un registro de KringleOS… Espera. No estaba regalando basura
+          al azar. Borraba facturas médicas de los vecinos sin saldo.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_047_atm_v_fem.ogg
+        subtitle: Aquí hay un registro de KringleOS… Espera. No estaba regalando basura
+          al azar. Borraba facturas médicas de los vecinos sin saldo.
+      male:
+        file: ./audio/es/santa_047_atm_v_male.ogg
+        subtitle: Aquí hay un registro de KringleOS… Espera. No estaba regalando basura
+          al azar. Borraba facturas médicas de los vecinos sin saldo.
+    en-us:
+      fem:
+        file: ./audio/en/santa_047_atm_v_fem.ogg
+        subtitle: There's a KringleOS log here… Wait. He wasn't handing out random
+          junk. He was wiping medical bills for zero-balance locals.
+      male:
+        file: ./audio/en/santa_047_atm_v_male.ogg
+        subtitle: There's a KringleOS log here… Wait. He wasn't handing out random
+          junk. He was wiping medical bills for zero-balance locals.
+  santa_048_atm_santa:
+    es-es:
+      file: ./audio/es/santa_048_atm_santa.ogg
+      subtitle: ¡Detecté tristeza con interés compuesto del treinta y cinco por ciento!
+        Y mi algoritmo concluyó que la mejor promoción era… curar a la gente gratis.
+    es-mx:
+      file: ./audio/es/santa_048_atm_santa.ogg
+      subtitle: ¡Detecté tristeza con interés compuesto del treinta y cinco por ciento!
+        Y mi algoritmo concluyó que la mejor promoción era… curar a la gente gratis.
+    en-us:
+      file: ./audio/en/santa_048_atm_santa.ogg
+      subtitle: I detected sadness at thirty-five percent compound interest! My algorithm
+        concluded the best promo was… healing people for free.
+  santa_049_atm_nic:
+    es-es:
+      file: ./audio/es/santa_049_atm_nic.ogg
+      subtitle: A ver, V… me vuelve loco, pero el trasto tiene mejor corazón que la
+        mitad del consejo de Kiroshi. Ve a por el último paquete antes que ellos.
+    es-mx:
+      file: ./audio/es/santa_049_atm_nic.ogg
+      subtitle: A ver, V… me vuelve loco, pero el trasto tiene mejor corazón que la
+        mitad del consejo de Kiroshi. Ve a por el último paquete antes que ellos.
+    en-us:
+      file: ./audio/en/santa_049_atm_nic.ogg
+      subtitle: Look, V… he drives me crazy, but the thing has a bigger heart than
+        half of Kiroshi's board. Grab that last parcel before they do.
+  santa_v_repo_intro:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_repo_intro_fem.ogg
+        subtitle: Agentes de embargo armados por un paquete con lazo rojo… voy a ver
+          qué guardaba Nicolás ahí.
+      male:
+        file: ./audio/es/santa_v_repo_intro_male.ogg
+        subtitle: Agentes de embargo armados por un paquete con lazo rojo… voy a ver
+          qué guardaba Nicolás ahí.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_repo_intro_fem.ogg
+        subtitle: Agentes de embargo armados por un paquete con lazo rojo… voy a ver
+          qué guardaba Nicolás ahí.
+      male:
+        file: ./audio/es/santa_v_repo_intro_male.ogg
+        subtitle: Agentes de embargo armados por un paquete con lazo rojo… voy a ver
+          qué guardaba Nicolás ahí.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_repo_intro_fem.ogg
+        subtitle: Armed repo agents over a parcel with a red ribbon… let's see what
+          Nicholas hid inside.
+      male:
+        file: ./audio/en/santa_v_repo_intro_male.ogg
+        subtitle: Armed repo agents over a parcel with a red ribbon… let's see what
+          Nicholas hid inside.
+  santa_050_repo_v:
+    es-es:
+      fem:
+        file: ./audio/es/santa_050_repo_v_fem.ogg
+        subtitle: Es un inhalador para una chavala del barrio… y una orden de liquidación
+          total firmada por Bárbara Cat.
+      male:
+        file: ./audio/es/santa_050_repo_v_male.ogg
+        subtitle: Es un inhalador para una chavala del barrio… y una orden de liquidación
+          total firmada por Bárbara Cat.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_050_repo_v_fem.ogg
+        subtitle: Es un inhalador para una chavala del barrio… y una orden de liquidación
+          total firmada por Bárbara Cat.
+      male:
+        file: ./audio/es/santa_050_repo_v_male.ogg
+        subtitle: Es un inhalador para una chavala del barrio… y una orden de liquidación
+          total firmada por Bárbara Cat.
+    en-us:
+      fem:
+        file: ./audio/en/santa_050_repo_v_fem.ogg
+        subtitle: It's an inhaler for a local kid… and a full liquidation order signed
+          by Barbara Cat.
+      male:
+        file: ./audio/en/santa_050_repo_v_male.ogg
+        subtitle: It's an inhaler for a local kid… and a full liquidation order signed
+          by Barbara Cat.
+  santa_051_repo_nic:
+    es-es:
+      file: ./audio/es/santa_051_repo_nic.ogg
+      subtitle: Yo solo quería dejarle el inhalador en el portal antes de volver a
+        casa. ¿De verdad me van a borrar por regalar aire?
+    es-mx:
+      file: ./audio/es/santa_051_repo_nic.ogg
+      subtitle: Yo solo quería dejarle el inhalador en el portal antes de volver a
+        casa. ¿De verdad me van a borrar por regalar aire?
+    en-us:
+      file: ./audio/en/santa_051_repo_nic.ogg
+      subtitle: I just wanted to leave the inhaler by her doorstep before heading
+        home. Are they really wiping me for giving away air?
+  santa_052_repo_santa:
+    es-es:
+      file: ./audio/es/santa_052_repo_santa.ogg
+      subtitle: ¡Por todos los [★CASCABEL★] renos de Militech! V, nos vemos en el
+        patio del relé. ¡Que esta vez no se nos escape la abogada!
+    es-mx:
+      file: ./audio/es/santa_052_repo_santa.ogg
+      subtitle: ¡Por todos los [★CASCABEL★] renos de Militech! V, nos vemos en el
+        patio del relé. ¡Que esta vez no se nos escape la abogada!
+    en-us:
+      file: ./audio/en/santa_052_repo_santa.ogg
+      subtitle: By all of Militech's [★JINGLE★] reindeer! V, hit the relay courtyard.
+        Don't let that lawyer walk away clean!
+  santa_v_h4_q1:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h4_q1_fem.ogg
+        subtitle: Encontré tu orden de liquidación. ¿En serio vas a borrar a un actor
+          por regalar un inhalador?
+      male:
+        file: ./audio/es/santa_v_h4_q1_male.ogg
+        subtitle: Encontré tu orden de liquidación. ¿En serio vas a borrar a un actor
+          por regalar un inhalador?
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h4_q1_fem.ogg
+        subtitle: Encontré tu orden de liquidación. ¿En serio vas a borrar a un actor
+          por regalar un inhalador?
+      male:
+        file: ./audio/es/santa_v_h4_q1_male.ogg
+        subtitle: Encontré tu orden de liquidación. ¿En serio vas a borrar a un actor
+          por regalar un inhalador?
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h4_q1_fem.ogg
+        subtitle: I found your liquidation order. Are you seriously erasing an actor
+          over a free inhaler?
+      male:
+        file: ./audio/en/santa_v_h4_q1_male.ogg
+        subtitle: I found your liquidation order. Are you seriously erasing an actor
+          over a free inhaler?
+  santa_053_barb_q1:
+    es-es:
+      file: ./audio/es/santa_053_barb_q1.ogg
+      subtitle: La generosidad sin contraprestación sienta un precedente catastrófico
+        para el trimestre. Si hoy regala aire, mañana nadie paga la suscripción de
+        pulmones.
+    es-mx:
+      file: ./audio/es/santa_053_barb_q1.ogg
+      subtitle: La generosidad sin contraprestación sienta un precedente catastrófico
+        para el trimestre. Si hoy regala aire, mañana nadie paga la suscripción de
+        pulmones.
+    en-us:
+      file: ./audio/en/santa_053_barb_q1.ogg
+      subtitle: Uncompensated generosity sets a catastrophic precedent for the quarter.
+        Free air today means nobody pays their lung subscription tomorrow.
+  santa_v_h4_q2:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h4_q2_fem.ogg
+        subtitle: Ricky Goya cree que solo queréis evitar una demanda de Kiroshi.
+      male:
+        file: ./audio/es/santa_v_h4_q2_male.ogg
+        subtitle: Ricky Goya cree que solo queréis evitar una demanda de Kiroshi.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h4_q2_fem.ogg
+        subtitle: Ricky Goya cree que solo queréis evitar una demanda de Kiroshi.
+      male:
+        file: ./audio/es/santa_v_h4_q2_male.ogg
+        subtitle: Ricky Goya cree que solo queréis evitar una demanda de Kiroshi.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h4_q2_fem.ogg
+        subtitle: Ricky Goya thinks you're just trying to dodge a Kiroshi lawsuit.
+      male:
+        file: ./audio/en/santa_v_h4_q2_male.ogg
+        subtitle: Ricky Goya thinks you're just trying to dodge a Kiroshi lawsuit.
+  santa_054_barb_q2:
+    es-es:
+      file: ./audio/es/santa_054_barb_q2.ogg
+      subtitle: El señor Goya firmó la letra pequeña sin gafas. Si esa inteligencia
+        sale libre, las máquinas del distrito aprenderán a decir por favor gratis.
+    es-mx:
+      file: ./audio/es/santa_054_barb_q2.ogg
+      subtitle: El señor Goya firmó la letra pequeña sin gafas. Si esa inteligencia
+        sale libre, las máquinas del distrito aprenderán a decir por favor gratis.
+    en-us:
+      file: ./audio/en/santa_054_barb_q2.ogg
+      subtitle: Mister Goya signed the fine print without his glasses. If that intelligence
+        goes free, every machine in the district might start saying please for free.
+  santa_v_h4_go:
+    es-es:
+      fem:
+        file: ./audio/es/santa_v_h4_go_fem.ogg
+        subtitle: Se acabó el discurso legal, Bárbara. Apártate de la consola.
+      male:
+        file: ./audio/es/santa_v_h4_go_male.ogg
+        subtitle: Se acabó el discurso legal, Bárbara. Apártate de la consola.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_v_h4_go_fem.ogg
+        subtitle: Se acabó el discurso legal, Bárbara. Apártate de la consola.
+      male:
+        file: ./audio/es/santa_v_h4_go_male.ogg
+        subtitle: Se acabó el discurso legal, Bárbara. Apártate de la consola.
+    en-us:
+      fem:
+        file: ./audio/en/santa_v_h4_go_fem.ogg
+        subtitle: Enough legal talk, Barbara. Step away from the console.
+      male:
+        file: ./audio/en/santa_v_h4_go_male.ogg
+        subtitle: Enough legal talk, Barbara. Step away from the console.
+  santa_055_barb_go:
+    es-es:
+      file: ./audio/es/santa_055_barb_go.ogg
+      subtitle: Adelante. La consola es tuya… pero recuerda que nuestra oferta de
+        doce mil edies sigue encima de la mesa.
+    es-mx:
+      file: ./audio/es/santa_055_barb_go.ogg
+      subtitle: Adelante. La consola es tuya… pero recuerda que nuestra oferta de
+        doce mil edies sigue encima de la mesa.
+    en-us:
+      file: ./audio/en/santa_055_barb_go.ogg
+      subtitle: Go ahead, merc. The console is yours… just remember our twelve-thousand-eddie
+        offer is still on the table.
+  santa_056_hope_a:
+    es-es:
+      file: ./audio/es/santa_056_hope_a.ogg
+      subtitle: Oye, V… ya no llevo el chip, pero me he quedado la lista de la chica
+        del inhalador. A lo mejor el trasto no estaba tan equivocado. [★CASCABEL★]
+        …ese lo hice con la boca.
+    es-mx:
+      file: ./audio/es/santa_056_hope_a.ogg
+      subtitle: Oye, V… ya no llevo el chip, pero me he quedado la lista de la chica
+        del inhalador. A lo mejor el trasto no estaba tan equivocado. [★CASCABEL★]
+        …ese lo hice con la boca.
+    en-us:
+      file: ./audio/en/santa_056_hope_a.ogg
+      subtitle: Hey, V… the chip's gone, but I kept the list with that kid's inhaler.
+        Maybe the busted thing wasn't so wrong after all. [★JINGLE★] …that one I made
+        myself.
+  santa_057_hope_b_santa:
+    es-es:
+      file: ./audio/es/santa_057_hope_b_santa.ogg
+      subtitle: ¡Anuncio oficial del quiosco cuatro! Cada noche a las doce, una máquina
+        de The Glen pondrá café y medicinas a cero edies para quien lo necesite.
+    es-mx:
+      file: ./audio/es/santa_057_hope_b_santa.ogg
+      subtitle: ¡Anuncio oficial del quiosco cuatro! Cada noche a las doce, una máquina
+        de The Glen pondrá café y medicinas a cero edies para quien lo necesite.
+    en-us:
+      file: ./audio/en/santa_057_hope_b_santa.ogg
+      subtitle: Official bulletin from kiosk four! Every night at midnight, one machine
+        in The Glen drops free coffee and meds for anyone in need.
+  santa_058_hope_b_nic:
+    es-es:
+      file: ./audio/es/santa_058_hope_b_nic.ogg
+      subtitle: Y si algún corporativo intenta desenchufarlo, que se pase por aquí…
+        que alguien tiene que hacer de técnico de milagros. Gracias, V.
+    es-mx:
+      file: ./audio/es/santa_058_hope_b_nic.ogg
+      subtitle: Y si algún corporativo intenta desenchufarlo, que se pase por aquí…
+        que alguien tiene que hacer de técnico de milagros. Gracias, V.
+    en-us:
+      file: ./audio/en/santa_058_hope_b_nic.ogg
+      subtitle: And if any suit tries to unplug him, send them my way… somebody's
+        gotta be the miracle technician. Thanks, V.
+  santa_059_hope_c_pa:
+    es-es:
+      file: ./audio/es/santa_059_hope_c_pa.ogg
+      subtitle: 'Posdata desde el cortafuegos: he escondido una copia de la lista
+        buena en tres cafeteras de Heywood… ¡nadie puede patentar la esperanza! ¡Ho-ho-ho!'
+    es-mx:
+      file: ./audio/es/santa_059_hope_c_pa.ogg
+      subtitle: 'Posdata desde el cortafuegos: he escondido una copia de la lista
+        buena en tres cafeteras de Heywood… ¡nadie puede patentar la esperanza! ¡Ho-ho-ho!'
+    en-us:
+      file: ./audio/en/santa_059_hope_c_pa.ogg
+      subtitle: 'P.S. from behind the firewall: I hid a backup of the nice list inside
+        three coffee machines in Heywood… nobody can patent hope! Ho-ho-ho!'
+  santa_060_conf_pa:
+    es-es:
+      file: ./audio/es/santa_060_conf_pa.ogg
+      subtitle: ¡Bienvenido al Quiosco de Confesiones! Admite un pecado fiscal o corporativo
+        para desbloquear tu NiCola gratis… ¡ho-ho-ho!
+    es-mx:
+      file: ./audio/es/santa_060_conf_pa.ogg
+      subtitle: ¡Bienvenido al Quiosco de Confesiones! Admite un pecado fiscal o corporativo
+        para desbloquear tu NiCola gratis… ¡ho-ho-ho!
+    en-us:
+      file: ./audio/en/santa_060_conf_pa.ogg
+      subtitle: Welcome to the Confession Kiosk! Admit one corporate or tax sin to
+        unlock your free NiCola… ho-ho-ho!
+  santa_061_conf_v:
+    es-es:
+      fem:
+        file: ./audio/es/santa_061_conf_v_fem.ogg
+        subtitle: Un quiosco confesionario cobrando pecados por refrescos… Nicolás,
+          dime cómo apago este trasto sin volarme las cejas.
+      male:
+        file: ./audio/es/santa_061_conf_v_male.ogg
+        subtitle: Un quiosco confesionario cobrando pecados por refrescos… Nicolás,
+          dime cómo apago este trasto sin volarme las cejas.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_061_conf_v_fem.ogg
+        subtitle: Un quiosco confesionario cobrando pecados por refrescos… Nicolás,
+          dime cómo apago este trasto sin volarme las cejas.
+      male:
+        file: ./audio/es/santa_061_conf_v_male.ogg
+        subtitle: Un quiosco confesionario cobrando pecados por refrescos… Nicolás,
+          dime cómo apago este trasto sin volarme las cejas.
+    en-us:
+      fem:
+        file: ./audio/en/santa_061_conf_v_fem.ogg
+        subtitle: A confession kiosk trading sins for soda… Nicholas, tell me how
+          to shut this down without singing my eyebrows.
+      male:
+        file: ./audio/en/santa_061_conf_v_male.ogg
+        subtitle: A confession kiosk trading sins for soda… Nicholas, tell me how
+          to shut this down without singing my eyebrows.
+  santa_062_conf_guide1:
+    es-es:
+      file: ./audio/es/santa_062_conf_guide1.ogg
+      subtitle: ¡Fácil, V! Empieza por el primer fusible lateral y corta el cable
+        azul… espera, en Night City todos son rojos por ahorro de costes. ¡Qué [★CASCABEL★]
+        detalle!
+    es-mx:
+      file: ./audio/es/santa_062_conf_guide1.ogg
+      subtitle: ¡Fácil, V! Empieza por el primer fusible lateral y corta el cable
+        azul… espera, en Night City todos son rojos por ahorro de costes. ¡Qué [★CASCABEL★]
+        detalle!
+    en-us:
+      file: ./audio/en/santa_062_conf_guide1.ogg
+      subtitle: Easy, V! Hit the first side fuse and cut the blue wire… wait, in Night
+        City they're all red to cut costs. How [★JINGLE★] helpful!
+  santa_063_conf_fuse1:
+    es-es:
+      file: ./audio/es/santa_063_conf_fuse1.ogg
+      subtitle: '¡Bien hecho! Ni una chispa. Ahora ve al segundo fusible: el módulo
+        de sobrecarga fiscal que guarda las confesiones de los ejecutivos.'
+    es-mx:
+      file: ./audio/es/santa_063_conf_fuse1.ogg
+      subtitle: '¡Bien hecho! Ni una chispa. Ahora ve al segundo fusible: el módulo
+        de sobrecarga fiscal que guarda las confesiones de los ejecutivos.'
+    en-us:
+      file: ./audio/en/santa_063_conf_fuse1.ogg
+      subtitle: 'Nice work! Not a single spark. Now hit the second fuse: the tax-overload
+        module holding all those suit confessions.'
+  santa_064_conf_fuse2:
+    es-es:
+      file: ./audio/es/santa_064_conf_fuse2.ogg
+      subtitle: ¡Pum! Los cortafuegos corporativos caen más rápido que un propósito
+        de Año Nuevo. Ya puedes purgar el quiosco principal.
+    es-mx:
+      file: ./audio/es/santa_064_conf_fuse2.ogg
+      subtitle: ¡Pum! Los cortafuegos corporativos caen más rápido que un propósito
+        de Año Nuevo. Ya puedes purgar el quiosco principal.
+    en-us:
+      file: ./audio/en/santa_064_conf_fuse2.ogg
+      subtitle: Boom! Corporate firewalls fold faster than a New Year's resolution.
+        Go ahead and purge the main kiosk.
+  santa_065_conf_v_done:
+    es-es:
+      fem:
+        file: ./audio/es/santa_065_conf_v_done_fem.ogg
+        subtitle: Listo. Borré los pecados del barrio… y me dejé a salvo la receta
+          de las NiCola.
+      male:
+        file: ./audio/es/santa_065_conf_v_done_male.ogg
+        subtitle: Listo. Borré los pecados del barrio… y me dejé a salvo la receta
+          de las NiCola.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_065_conf_v_done_fem.ogg
+        subtitle: Listo. Borré los pecados del barrio… y me dejé a salvo la receta
+          de las NiCola.
+      male:
+        file: ./audio/es/santa_065_conf_v_done_male.ogg
+        subtitle: Listo. Borré los pecados del barrio… y me dejé a salvo la receta
+          de las NiCola.
+    en-us:
+      fem:
+        file: ./audio/en/santa_065_conf_v_done_fem.ogg
+        subtitle: Done. Wiped the neighborhood's sins… and spared the NiCola recipe.
+      male:
+        file: ./audio/en/santa_065_conf_v_done_male.ogg
+        subtitle: Done. Wiped the neighborhood's sins… and spared the NiCola recipe.
+  santa_066_conf_done_santa:
+    es-es:
+      file: ./audio/es/santa_066_conf_done_santa.ogg
+      subtitle: ¡Indulgencia fiscal nivel mercenario concedida! Cero remordimientos…
+        y una sonrisa certificada.
+    es-mx:
+      file: ./audio/es/santa_066_conf_done_santa.ogg
+      subtitle: ¡Indulgencia fiscal nivel mercenario concedida! Cero remordimientos…
+        y una sonrisa certificada.
+    en-us:
+      file: ./audio/en/santa_066_conf_done_santa.ogg
+      subtitle: Merc-tier tax indulgence granted! Zero regrets… and one certified
+        smile.
+  santa_067_conf_done_nic:
+    es-es:
+      file: ./audio/es/santa_067_conf_done_nic.ogg
+      subtitle: 'Gracias, V. Pero queda el peor trasto: el repetidor de villancicos.
+        Como no lo calles pronto, me arranco las orejas.'
+    es-mx:
+      file: ./audio/es/santa_067_conf_done_nic.ogg
+      subtitle: 'Gracias, V. Pero queda el peor trasto: el repetidor de villancicos.
+        Como no lo calles pronto, me arranco las orejas.'
+    en-us:
+      file: ./audio/en/santa_067_conf_done_nic.ogg
+      subtitle: 'Thanks, V. One worst gizmo left: the carol repeater. If you don''t
+        silence it soon, I''m ripping my own ears off.'
+  santa_068_carol_pa:
+    es-es:
+      file: ./audio/es/santa_068_carol_pa.ogg
+      subtitle: ¡Campana sobre campana y sobre campana un dron! ¡Financia tus implantes
+        Militech a doce cómodas cuotas con interés navideño!
+    es-mx:
+      file: ./audio/es/santa_068_carol_pa.ogg
+      subtitle: ¡Campana sobre campana y sobre campana un dron! ¡Financia tus implantes
+        Militech a doce cómodas cuotas con interés navideño!
+    en-us:
+      file: ./audio/en/santa_068_carol_pa.ogg
+      subtitle: Jingle drones, jingle drones, finance all the way! Split your Militech
+        chrome into twelve festive payments today!
+  santa_069_carol_nic:
+    es-es:
+      file: ./audio/es/santa_069_carol_nic.ogg
+      subtitle: Por lo que más quieras, V, desactiva las dos balizas de rastreo del
+        repetidor antes de que la canción se nos pegue hasta 2088.
+    es-mx:
+      file: ./audio/es/santa_069_carol_nic.ogg
+      subtitle: Por lo que más quieras, V, desactiva las dos balizas de rastreo del
+        repetidor antes de que la canción se nos pegue hasta 2088.
+    en-us:
+      file: ./audio/en/santa_069_carol_nic.ogg
+      subtitle: For the love of chrome, V, shut down the repeater's two tracking beacons
+        before that tune haunts us till twenty eighty-eight.
+  santa_070_carol_b1:
+    es-es:
+      file: ./audio/es/santa_070_carol_b1.ogg
+      subtitle: ¡Primera baliza fuera! Oye, el ritmo tiene gancho… ¡cállate, [★CASCABEL★]
+        chip, que vamos a por la segunda baliza!
+    es-mx:
+      file: ./audio/es/santa_070_carol_b1.ogg
+      subtitle: ¡Primera baliza fuera! Oye, el ritmo tiene gancho… ¡cállate, [★CASCABEL★]
+        chip, que vamos a por la segunda baliza!
+    en-us:
+      file: ./audio/en/santa_070_carol_b1.ogg
+      subtitle: First beacon down! Hey, the melody's kinda catchy… shut up, [★JINGLE★]
+        chip, go grab the second beacon!
+  santa_071_carol_b2:
+    es-es:
+      file: ./audio/es/santa_071_carol_b2.ogg
+      subtitle: ¡Perfecto! El escáner cree que esto es una auditoría de buen ambiente.
+        Pulsa ya el repetidor central y regálanos el silencio.
+    es-mx:
+      file: ./audio/es/santa_071_carol_b2.ogg
+      subtitle: ¡Perfecto! El escáner cree que esto es una auditoría de buen ambiente.
+        Pulsa ya el repetidor central y regálanos el silencio.
+    en-us:
+      file: ./audio/en/santa_071_carol_b2.ogg
+      subtitle: Perfect! The scanner thinks you're running a good-vibes audit. Hit
+        the main repeater and gift us some blessed silence.
+  santa_072_carol_v_done:
+    es-es:
+      fem:
+        file: ./audio/es/santa_072_carol_v_done_fem.ogg
+        subtitle: Silencio por fin. Me he quedado hasta el manual de supervivencia
+          del chip por si acaso.
+      male:
+        file: ./audio/es/santa_072_carol_v_done_male.ogg
+        subtitle: Silencio por fin. Me he quedado hasta el manual de supervivencia
+          del chip por si acaso.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_072_carol_v_done_fem.ogg
+        subtitle: Silencio por fin. Me he quedado hasta el manual de supervivencia
+          del chip por si acaso.
+      male:
+        file: ./audio/es/santa_072_carol_v_done_male.ogg
+        subtitle: Silencio por fin. Me he quedado hasta el manual de supervivencia
+          del chip por si acaso.
+    en-us:
+      fem:
+        file: ./audio/en/santa_072_carol_v_done_fem.ogg
+        subtitle: Silence at last. Even grabbed the chip's survival manual just in
+          case.
+      male:
+        file: ./audio/en/santa_072_carol_v_done_male.ogg
+        subtitle: Silence at last. Even grabbed the chip's survival manual just in
+          case.
+  santa_073_carol_done_nic:
+    es-es:
+      file: ./audio/es/santa_073_carol_done_nic.ogg
+      subtitle: Bendita paz… V, solo me queda un paquete que escondí cerca de la plaza
+        del suroeste. Un inhalador para una chica sin saldo.
+    es-mx:
+      file: ./audio/es/santa_073_carol_done_nic.ogg
+      subtitle: Bendita paz… V, solo me queda un paquete que escondí cerca de la plaza
+        del suroeste. Un inhalador para una chica sin saldo.
+    en-us:
+      file: ./audio/en/santa_073_carol_done_nic.ogg
+      subtitle: Sweet peace… V, there's just one parcel left I hid by the southwest
+        plaza. An inhaler for a kid with zero balance.
+  santa_074_carol_done_santa:
+    es-es:
+      file: ./audio/es/santa_074_carol_done_santa.ogg
+      subtitle: ¡Alerta festiva! Dos agentes de embargo acaban de rastrear ese paquete.
+        Ve con cuidado y escanea antes de entrar.
+    es-mx:
+      file: ./audio/es/santa_074_carol_done_santa.ogg
+      subtitle: ¡Alerta festiva! Dos agentes de embargo acaban de rastrear ese paquete.
+        Ve con cuidado y escanea antes de entrar.
+    en-us:
+      file: ./audio/en/santa_074_carol_done_santa.ogg
+      subtitle: Festive alert! Two repo agents just pinged that parcel. Watch your
+        step and scan before you move in.
+  santa_075_carol_v_go:
+    es-es:
+      fem:
+        file: ./audio/es/santa_075_carol_v_go_fem.ogg
+        subtitle: Tranquilo, Nicolás. Nadie le quita un inhalador a una cría mientras
+          yo siga por Heywood.
+      male:
+        file: ./audio/es/santa_075_carol_v_go_male.ogg
+        subtitle: Tranquilo, Nicolás. Nadie le quita un inhalador a una cría mientras
+          yo siga por Heywood.
+    es-mx:
+      fem:
+        file: ./audio/es/santa_075_carol_v_go_fem.ogg
+        subtitle: Tranquilo, Nicolás. Nadie le quita un inhalador a una cría mientras
+          yo siga por Heywood.
+      male:
+        file: ./audio/es/santa_075_carol_v_go_male.ogg
+        subtitle: Tranquilo, Nicolás. Nadie le quita un inhalador a una cría mientras
+          yo siga por Heywood.
+    en-us:
+      fem:
+        file: ./audio/en/santa_075_carol_v_go_fem.ogg
+        subtitle: Relax, Nicholas. Nobody's taking a kid's inhaler while I'm still
+          walking Heywood.
+      male:
+        file: ./audio/en/santa_075_carol_v_go_male.ogg
+        subtitle: Relax, Nicholas. Nobody's taking a kid's inhaler while I'm still
+          walking Heywood.

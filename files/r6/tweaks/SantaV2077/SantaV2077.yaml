@@ -1,0 +1,235 @@
+# S.A.N.T.A. v2.077 (SantaV2077) — TweakXL Definitions (Juego Base 2.x, 0 ep1)
+
+Mappins.SantaV2077QuestMappin:
+  $base: Mappins.QuestStaticMappinDefinition
+  showInWorld: true
+  showOnMap: true
+  showOnMinimap: true
+  visibilityRange: 100000.0
+  possibleVariants:
+    - Mappins.DefaultQuestVariant
+
+# ---------------------------------------------------------------------------
+# Personajes
+# ---------------------------------------------------------------------------
+
+Character.SantaV2077_NicolasNoel:
+  $base: Character.q005_arasaka_agent_male
+  entityTemplatePath: "dev_santa_cp2077\\characters\\santa_claus.ent"
+  appearanceName: default
+  displayName: LocKey#santa_npc_nicolas_name
+  fullDisplayName: LocKey#santa_npc_nicolas_name
+  affiliation: Factions.Civilian
+  reactionPreset: ReactionPresets.Civilian_Passive
+  rarity: NPCRarity.Normal
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+  enableSensesOnStart: false
+  primaryEquipment:
+    $type: gamedataNPCEquipmentGroup_Record
+    equipmentItems: []
+  secondaryEquipment:
+    $type: gamedataNPCEquipmentGroup_Record
+    equipmentItems: []
+
+Character.SantaV2077_RickyGoya:
+  $base: Character.q005_arasaka_agent_male
+  entityTemplatePath: "santa_v2077\\characters\\santa_ricky.ent"
+  appearanceName: default
+  displayName: LocKey#santa_npc_ricky_name
+  fullDisplayName: LocKey#santa_npc_ricky_name
+  affiliation: Factions.Civilian
+  reactionPreset: ReactionPresets.Civilian_Passive
+  rarity: NPCRarity.Normal
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+  enableSensesOnStart: false
+  primaryEquipment:
+    $type: gamedataNPCEquipmentGroup_Record
+    equipmentItems: []
+  secondaryEquipment:
+    $type: gamedataNPCEquipmentGroup_Record
+    equipmentItems: []
+
+Character.SantaV2077_BarbaraCat:
+  $base: Character.afterlife_merc_netrunner_w_hard
+  entityTemplatePath: "santa_v2077\\characters\\santa_barbara.ent"
+  appearanceName: default
+  displayName: LocKey#santa_npc_barbara_name
+  fullDisplayName: LocKey#santa_npc_barbara_name
+  affiliation: Factions.Civilian
+  reactionPreset: ReactionPresets.Civilian_Passive
+  rarity: NPCRarity.Normal
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+  enableSensesOnStart: false
+  primaryEquipment:
+    $type: gamedataNPCEquipmentGroup_Record
+    equipmentItems: []
+  secondaryEquipment:
+    $type: gamedataNPCEquipmentGroup_Record
+    equipmentItems: []
+
+Character.SantaV2077_AtmScav_1:
+  $base: Character.arr_scavenger_grunt2_ranged2_copperhead_ma
+  displayName: LocKey#santa_npc_scav_name
+  fullDisplayName: LocKey#santa_npc_scav_name
+  affiliation: Factions.Scavengers
+  reactionPreset: ReactionPresets.Ganger_Aggressive
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+
+Character.SantaV2077_AtmScav_2:
+  $base: Character.arr_scavenger_grunt2_ranged2_copperhead_ma
+  displayName: LocKey#santa_npc_scav_name
+  fullDisplayName: LocKey#santa_npc_scav_name
+  affiliation: Factions.Scavengers
+  reactionPreset: ReactionPresets.Ganger_Aggressive
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+
+Character.SantaV2077_RepoAgent_1:
+  $base: Character.militech_ranger2_ranged2_ajax_ma
+  displayName: LocKey#santa_npc_repo_name
+  fullDisplayName: LocKey#santa_npc_repo_name
+  affiliation: Factions.UnaffiliatedCorpo
+  reactionPreset: ReactionPresets.Corpo_Aggressive
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+
+Character.SantaV2077_RepoAgent_2:
+  $base: Character.kangtao_ranger1_ranged2_dian_ma
+  displayName: LocKey#santa_npc_repo_name
+  fullDisplayName: LocKey#santa_npc_repo_name
+  affiliation: Factions.UnaffiliatedCorpo
+  reactionPreset: ReactionPresets.Corpo_Aggressive
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+
+Character.SantaV2077_BrandGuard_1:
+  $base: Character.militech_ranger2_ranged2_ajax_ma
+  displayName: LocKey#santa_npc_guard_name
+  fullDisplayName: LocKey#santa_npc_guard_name
+  affiliation: Factions.UnaffiliatedCorpo
+  reactionPreset: ReactionPresets.Corpo_Aggressive
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+
+Character.SantaV2077_BrandGuard_2:
+  $base: Character.kangtao_ranger1_ranged2_dian_ma
+  displayName: LocKey#santa_npc_guard_name
+  fullDisplayName: LocKey#santa_npc_guard_name
+  affiliation: Factions.UnaffiliatedCorpo
+  reactionPreset: ReactionPresets.Corpo_Aggressive
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+
+Character.SantaV2077_BrandGuard_3:
+  $base: Character.arasaka_security1_ranged1_shingen_ma
+  displayName: LocKey#santa_npc_guard_name
+  fullDisplayName: LocKey#santa_npc_guard_name
+  affiliation: Factions.UnaffiliatedCorpo
+  reactionPreset: ReactionPresets.Corpo_Aggressive
+  voiceTag: ""
+  forceCanHaveGenericTalk: false
+  skipDisplayArchetype: true
+  isCrowd: false
+
+# ---------------------------------------------------------------------------
+# Shards y Recompensa Icónica («El Carbón Táctico»)
+# ---------------------------------------------------------------------------
+
+Items.SantaV2077_Shard_LiquidationOrder:
+  $base: Items.q001_netrunner_software_shard
+  displayName: LocKey#santa_shard_liq_name
+  localizedDescription: LocKey#santa_shard_liq_desc
+  quality: Quality.Rare
+  tags:
+    - !append-once Quest
+
+Items.SantaV2077_Shard_NaughtyList:
+  $base: Items.q001_netrunner_software_shard
+  displayName: LocKey#santa_shard_naughty_name
+  localizedDescription: LocKey#santa_shard_naughty_desc
+  quality: Quality.Rare
+  tags:
+    - !append-once Quest
+
+Items.SantaV2077_Shard_RentCarol:
+  $base: Items.q001_netrunner_software_shard
+  displayName: LocKey#santa_shard_rent_name
+  localizedDescription: LocKey#santa_shard_rent_desc
+  quality: Quality.Common
+  tags:
+    - !append-once Quest
+
+Items.SantaV2077_Shard_NiceCert:
+  $base: Items.q001_netrunner_software_shard
+  displayName: LocKey#santa_shard_cert_name
+  localizedDescription: LocKey#santa_shard_cert_desc
+  quality: Quality.Legendary
+  tags:
+    - !append-once Quest
+
+Items.SantaV2077_Shard_SurvivalManual:
+  $base: Items.q001_netrunner_software_shard
+  displayName: LocKey#santa_shard_survival_name
+  localizedDescription: LocKey#santa_shard_survival_desc
+  quality: Quality.Uncommon
+  tags:
+    - !append-once Quest
+
+Items.SantaV2077_Shard_RewardSummary:
+  $base: Items.q001_netrunner_software_shard
+  displayName: LocKey#santa_shard_rewards_name
+  localizedDescription: LocKey#santa_shard_rewards_desc
+  quality: Quality.Rare
+  tags:
+    - !append-once Quest
+
+Items.SantaV2077_TacticalCoal:
+  $base: Items.Preset_Unity_Default
+  displayName: LocKey#santa_item_coal_name
+  localizedDescription: LocKey#santa_item_coal_desc
+  quality: Quality.Legendary
+  tags:
+    - !append-once Iconic
+  statModifiers:
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.IsItemIconic
+      value: 1.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ThermalDamage
+      value: 28.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.CritChance
+      value: 18.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.ReloadTime
+      value: 0.85

@@ -1,0 +1,32 @@
+{
+  "slug": "santa_v2077",
+  "archive_name": "SantaV2077",
+  "name_en": "S.A.N.T.A. v2.077",
+  "name_es": "S.A.N.T.A. v2.077",
+  "author": "0utKast",
+  "version": "1.0.0",
+  "game": "cyberpunk2077",
+  "requires_phantom_liberty": false,
+  "license": "Open Permissions (Free to modify, reuse assets, translate, and redistribute with credit)",
+  "features": {
+    "tweaks": true,
+    "redscript": true,
+    "cet": true,
+    "archive": true,
+    "audioware": true
+  },
+  "frameworks_required": [
+    "RED4ext",
+    "ArchiveXL",
+    "TweakXL",
+    "Codeware",
+    "redscript",
+    "Cyber Engine Tweaks",
+    "Audioware"
+  ],
+  "nexus": {
+    "mod_id": null,
+    "mod_uid": null,
+    "file_id": null
+  }
+}

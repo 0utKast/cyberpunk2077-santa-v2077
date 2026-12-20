@@ -1,0 +1,51 @@
+[center][size=6][b]S.A.N.T.A. v2.077[/b][/size]
+[size=4][i]Dark-Comedy Holiday Quest Mod · Fully Voiced EN & ES · 4 Original Cyberpunk Carols · 3 Endings · 24-Page Graphic Novel[/i][/size]
+[b]Central Hub / Portal Central:[/b] [url=https://videotutoriales.com/]https://videotutoriales.com/[/url] · [b]GitHub & Releases:[/b] [url=https://github.com/0utKast/cyberpunk2077-santa-v2077]cyberpunk2077-santa-v2077[/url][/center]
+
+[line]
+
+[size=5][b]Compatibility & Requirements[/b][/size]
+[list]
+[*][b]Game Version:[/b] Cyberpunk 2077 [b]2.x Base Game[/b] (Zero [i]Phantom Liberty[/i] / [font=Courier New]ep1[/font] dependencies)[/*]
+[*][b]Languages:[/b] Automatic [b]English & Spanish[/b] switching tied to your in-game language settings ([b]247 audio files[/b] included)[/*]
+[*][b]Required Core Frameworks (install separately; zero DLLs bundled):[/b] [url=https://github.com/WopsS/RED4ext]RED4ext[/url], [url=https://github.com/psiberx/cp2077-archive-xl]ArchiveXL[/url], [url=https://github.com/psiberx/cp2077-tweak-xl]TweakXL[/url], [url=https://github.com/psiberx/cp2077-codeware]Codeware[/url], [url=https://github.com/jac3km4/redscript]redscript[/url], [url=https://github.com/maximegmd/CyberEngineTweaks]Cyber Engine Tweaks[/url], and [url=https://github.com/cyb3rpsych0s1s/audioware]Audioware[/url][/*]
+[/list]
+
+[size=5][b]Premise — Dark Cyberpunk Comedy[/b][/size]
+Down on his luck in The Glen, street actor [b]Nicholas Noel[/b] took a cheap November gig from the now-bankrupt agency [i]HappySoft[/i] and received a discontinued 2055 holiday marketing biochip: [b]KringleOS v2.077[/b]. The servers got stuck in a loop, the company vanished, and now Nicholas wanders Night City with a glowing red temple LED and a cyan Kiroshi monocle — hacking vending machines, ATMs, and loudspeakers to hand out [i]unauthorized 100% discounts[/i] while a parental filter censors every swear word with sleigh bells.
+
+Desperate ad fixer [b]Ricky "Bargains" Goya[/b] reaches out via holocall and begs V to unplug the old man in red before Kiroshi and Militech sue his agency into orbit. Along the way you will tackle possessed machines, scavengers, repo agents, a Confession Kiosk, a relentless Carol Repeater, and razor-tongued IP lawyer [b]Barbara Cat[/b].
+
+[size=5][b]Key Features (v1.0.0)[/b][/size]
+[list]
+[*][b]7 Hand-Picked Pedestrian Locations:[/b] Fresh scenes across The Glen and Heywood — zero reused mod spots and clean sightlines.[/*]
+[*][b]Dual-Layer Live Holocall Intro:[/b] Custom [font=Courier New].bk2[/font] video holocall with Ricky "Bargains" Goya synced to EN/ES audio.[/*]
+[*][b]Custom 3D NPCs:[/b] Dedicated Nicholas Noel / S.A.N.T.A. v2.077 model (red coat, white fur trim, full beard, cyan Kiroshi monocle, red temple LED) plus unique appearances for Ricky Goya and Barbara Cat.[/*]
+[*][b]247 Original Audio Files via Audioware:[/b] [b]121 EN + 121 ES[/b] studio voice lines, [b]1 sleigh-bell censor SFX[/b], and [b]4 original cyberpunk Christmas carols[/b] that play automatically from the possessed Burrito machine until you shut down the Carol Repeater.[/*]
+[*][b]6 Collectible Shards:[/b] Liquidation Order, Night City Naughty List 2077, Rent Invoice in C Major, Moderately Nice Kid Certificate, Survival Manual, and Reward Summary.[/*]
+[*][b]3 Unique Endings & Real Rewards:[/b]
+  [list]
+  [*][b]Ending A — Unplug the Miracle:[/b] 8,000 eddies and clean peace for Nicholas.[/*]
+  [*][b]Ending B — Free Spirit on the Net:[/b] Separate the partition to free both Nicholas and S.A.N.T.A. inside Kiosk 4 + 4,000 eddies + Moderately Nice Kid Certificate + Legendary Iconic pistol [b]"Tactical Coal"[/b] (+28 Thermal Damage, +18% Crit Chance, 15% faster reload).[/*]
+  [*][b]Ending C — Asset Liquidation:[/b] 12,000 eddies — sell the chip rights to Barbara Cat.[/*]
+  [/list][/*]
+[*][b]Optional CET Utility Panel:[/b] Inspect quest progress or teleport straight to each act checkpoint for scouting or testing.[/*]
+[/list]
+
+[size=5][b]Free 24-Page Full-Color Companion Graphic Novel (EN & ES)[/b][/size]
+Available under [b]Optional Files[/b] (manual download, no mod manager required) and on [url=https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/tag/v1.0.0]GitHub Releases[/url] in both [b]PDF[/b] and [b]CBZ[/b] formats for English and Spanish readers.
+
+[size=5][b]Installation[/b][/size]
+[list=1]
+[*]Install all 7 required open-source frameworks listed above.[/*]
+[*]Install [font=Courier New]SantaV2077_v1.0.0.zip[/font] via Vortex / Mod Organizer 2, or extract it into your Cyberpunk 2077 root directory.[/*]
+[*]Load any free-roam save (Act 2+ / post-prologue) and wait for Ricky "Bargains" Goya's holocall to start the quest.[/*]
+[/list]
+
+[size=5][b]Audio & AI Transparency[/b][/size]
+Zero CD Projekt RED vanilla voice audio is extracted, sampled, or cloned. All character voices and the 4 cyberpunk Christmas carols are 100% original synthetic productions created with ElevenLabs and mastered with FFmpeg.
+
+[size=5][b]Open Permissions & Credits[/b][/size]
+Released under [b]MIT License & 100% Open Permissions[/b]: you are free to study, modify, reuse assets, translate, and redistribute this project with attribution to [b]0utKast[/b] and the open-source authors of WolvenKit, RED4ext, ArchiveXL, TweakXL, Codeware, redscript, Cyber Engine Tweaks, and Audioware.
+
+[center][b]More mods, comics, and guides:[/b] [url=https://videotutoriales.com/]https://videotutoriales.com/[/url][/center]

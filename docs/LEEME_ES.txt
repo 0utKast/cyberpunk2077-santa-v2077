@@ -1,0 +1,54 @@
+S.A.N.T.A. v2.077 (v1.0.0)
+===========================
+Autor: 0utKast
+Portal central: https://videotutoriales.com/
+Repositorio GitHub y Releases: https://github.com/0utKast/cyberpunk2077-santa-v2077
+Compatibilidad: Cyberpunk 2077 2.x — 100 % compatible con el juego base (NO requiere Phantom Liberty / ep1)
+Idiomas: Español e Inglés completos (242 líneas de voz + 4 villancicos ciberpunk originales + 1 SFX de cascabel = 247 audios)
+Licencia: MIT y Permisos 100 % Abiertos (libre modificación, reutilización, traducción y redistribución con crédito)
+
+PREMISA
+-------
+En The Glen, el actor callejero Nicolás Noel aceptó en noviembre un encargo basura de la agencia quebrada FelizSoft: le implantaron un biochip promocional de 2055 descatalogado (KringleOS v2.077). La empresa desapareció, el relé de anuncios quedó en bucle y ahora Nicolás deambula con un LED rojo en la sien y un monóculo Kiroshi cian, hackeando máquinas expendedoras, cajeros y altavoces para repartir descuentos no autorizados del 100 % mientras un filtro parental censura cada taco con cascabeles.
+
+El fixer desesperado Ricky «Chollos» Goya llama a V por videollamada para desconectar al «viejo de rojo» antes de que Kiroshi y Militech hundan su agencia en demandas. La misión recorre 7 ubicaciones de The Glen y Heywood entre máquinas poseídas, carroñeros, agentes de embargo y la implacable abogada de marcas Bárbara Cat, culminando en 3 finales distintos.
+
+CARACTERÍSTICAS PRINCIPALES
+---------------------------
+- Misión de comedia negra ciberpunk en 7 escenarios peatonales de The Glen y Heywood.
+- Videollamada inicial a doble capa con Ricky «Chollos» Goya (vídeo .bk2 sincronizado con audio ES/EN).
+- Modelo 3D personalizado de Nicolás Noel / S.A.N.T.A. v2.077 (abrigo rojo, barba blanca, monóculo Kiroshi cian y LED rojo en la sien), además de aspectos propios para Ricky Goya y Bárbara Cat.
+- 247 archivos de audio originales vía Audioware: 121 líneas ES + 121 EN, 4 villancicos ciberpunk originales de ElevenLabs (suenan automáticamente desde la máquina de burritos hasta desactivar el repetidor) y 1 SFX de cascabel censor.
+- Cambio automático de idioma ES/EN vinculado directamente a los ajustes de Cyberpunk 2077.
+- 6 shards coleccionables llenos de humor corporativo (Orden de Liquidación, Lista de Niños Malos 2077, Factura de Alquiler en Do Mayor, Certificado de Niño Moderadamente Bueno, Manual de Supervivencia y Ficha de Recompensas).
+- 3 finales únicos con recompensas reales:
+  * Final A («Desenchufar el Milagro»): 8.000 edies — liberas a Nicolás de golpe.
+  * Final B («Espíritu Libre en la Red»): salvas a ambos (S.A.N.T.A. queda libre en el quiosco cuatro) + 4.000 edies + Certificado de Niño Moderadamente Bueno + pistola legendaria icónica «El Carbón Táctico» (+28 daño térmico, +18 % prob. crítico, -15 % tiempo de recarga).
+  * Final C («Liquidación de Activos»): 12.000 edies — vendes los derechos a Bárbara Cat.
+- Novela gráfica opcional de 24 páginas a todo color (PDF y CBZ en ES e EN) en GitHub Releases y archivos opcionales de Nexus.
+- Panel CET opcional para teletransporte de pruebas y control de etapas.
+
+FRAMEWORKS BASE REQUERIDOS (INSTALAR POR SEPARADO — SIN DLLS EMPAQUETADAS)
+--------------------------------------------------------------------------
+1. RED4ext              — https://github.com/WopsS/RED4ext
+2. ArchiveXL            — https://github.com/psiberx/cp2077-archive-xl
+3. TweakXL              — https://github.com/psiberx/cp2077-tweak-xl
+4. Codeware             — https://github.com/psiberx/cp2077-codeware
+5. redscript            — https://github.com/jac3km4/redscript
+6. Cyber Engine Tweaks  — https://github.com/maximegmd/CyberEngineTweaks
+7. Audioware            — https://github.com/cyb3rpsych0s1s/audioware
+
+INSTALACIÓN
+-----------
+1. Instala los 7 frameworks base open-source indicados arriba.
+2. Extrae SantaV2077_v1.0.0.zip directamente en la carpeta raíz de Cyberpunk 2077 (o instálalo con Vortex / Mod Organizer 2).
+3. Carga una partida en modo libre (Acto 2+ / SceneTier == 1) y espera la videollamada de Ricky «Chollos» Goya.
+
+TRANSPARENCIA DE AUDIO E IA
+---------------------------
+No se ha extraído, muestreado ni clonado ningún audio original de CD Projekt RED. Todas las voces y los 4 villancicos ciberpunk son producciones sintéticas 100 % originales creadas con ElevenLabs y masterizadas con FFmpeg.
+
+PERMISOS Y CRÉDITOS
+-------------------
+Permisos 100 % Abiertos: eres libre de estudiar, modificar, reutilizar activos, traducir y redistribuir este mod sin pedir permiso, acreditando siempre a 0utKast y a los autores de las herramientas open-source (WolvenKit, ecosistema RED4ext, ArchiveXL, TweakXL, Codeware, redscript, CET y Audioware).
+Portal central: https://videotutoriales.com/

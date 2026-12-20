@@ -1,0 +1,158 @@
+{
+  "nicolas_es": {
+    "role": "nicolas",
+    "lang": "es",
+    "voice_name": "CP2077_SantaV2077_NicolasNoel_ES",
+    "voice_description": "Hombre adulto de unos cincuenta y cuatro años en español neutro peninsular, actor callejero teatral con voz rica, cálida y ligeramente rasgada; capaz de sonar con enorme carisma y chispa cómica, oscilando entre un locutor publicitario navideño hiperentusiasta y un tipo cansado con humor ácido de comedia negra urbana. Dicción limpia y natural de estudio, cero tono robótico ni aniñado.",
+    "candidates": [
+      {
+        "index": 1,
+        "generated_voice_id": "9CgTt4bY3bB4gfwcUCxe",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\ES\\01_NicolasNoel_ES_cand1.wav",
+        "duration_secs": 16.589583333333334
+      },
+      {
+        "index": 2,
+        "generated_voice_id": "ESe5yuoN1CCt5pVJlbaH",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\ES\\01_NicolasNoel_ES_cand2.wav",
+        "duration_secs": 18.75775
+      },
+      {
+        "index": 3,
+        "generated_voice_id": "ZEkVKRrxWmLs0Pbi39Cz",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\ES\\01_NicolasNoel_ES_cand3.wav",
+        "duration_secs": 16.511208333333332
+      }
+    ]
+  },
+  "ricky_es": {
+    "role": "ricky",
+    "lang": "es",
+    "voice_name": "CP2077_SantaV2077_RickyGoya_ES",
+    "voice_description": "Hombre de unos cuarenta años en español neutro peninsular, agente publicitario de tercera al borde del colapso nervioso; voz media ágil, expresiva y acelerada, humor nervioso de comedia negra urbana, sudando frío por demandas millonarias de megacorporaciones. Dicción nítida y viva, sin tono de locutor plano.",
+    "candidates": [
+      {
+        "index": 1,
+        "generated_voice_id": "1QzNKL9gXiD5U2TUKdnM",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\ES\\02_RickyGoya_ES_cand1.wav",
+        "duration_secs": 10.372416666666666
+      },
+      {
+        "index": 2,
+        "generated_voice_id": "bbMFD9elDJgsuLMcdUr9",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\ES\\02_RickyGoya_ES_cand2.wav",
+        "duration_secs": 11.547916666666667
+      },
+      {
+        "index": 3,
+        "generated_voice_id": "v6jButoNECFOKIQU0a4p",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\ES\\02_RickyGoya_ES_cand3.wav",
+        "duration_secs": 11.391208333333333
+      }
+    ]
+  },
+  "barbara_es": {
+    "role": "barbara",
+    "lang": "es",
+    "voice_name": "CP2077_SantaV2077_BarbaraCat_ES",
+    "voice_description": "Mujer de unos treinta y ocho años en español neutro peninsular, abogada corporativa de élite especializada en propiedad intelectual; contralto serena, gélida, impecable y deliciosamente pasivo-agresiva. Habla con la frialdad cortante de un despacho de lujo y nunca pierde la calma ni siquiera en pleno tiroteo.",
+    "candidates": [
+      {
+        "index": 1,
+        "generated_voice_id": "jeEu28XFpL1QHbTwFUJ5",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\ES\\03_BarbaraCat_ES_cand1.wav",
+        "duration_secs": 12.514458333333334
+      },
+      {
+        "index": 2,
+        "generated_voice_id": "v9psn6YA1OjTveJq9eHg",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\ES\\03_BarbaraCat_ES_cand2.wav",
+        "duration_secs": 15.309583333333334
+      },
+      {
+        "index": 3,
+        "generated_voice_id": "WRHk5oCLDcbGskRCmknh",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\ES\\03_BarbaraCat_ES_cand3.wav",
+        "duration_secs": 13.794458333333333
+      }
+    ]
+  },
+  "nicolas_en": {
+    "role": "nicolas",
+    "lang": "en",
+    "voice_name": "CP2077_SantaV2077_NicolasNoel_EN",
+    "voice_description": "Man in his mid-fifties with a neutral American accent, a seasoned theatrical street actor with a rich, warm, slightly raspy baritone; great comedic timing able to pivot from hyper-enthusiastic holiday mall announcer to exhausted cynical survivor of dark cyberpunk comedy. Clean studio diction, never cartoonish or robotic.",
+    "candidates": [
+      {
+        "index": 1,
+        "generated_voice_id": "vWJ6xLnJSukWwEskmyFW",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\EN\\01_NicolasNoel_EN_cand1.wav",
+        "duration_secs": 19.959375
+      },
+      {
+        "index": 2,
+        "generated_voice_id": "fGq0An5sij9FP7fMZGh2",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\EN\\01_NicolasNoel_EN_cand2.wav",
+        "duration_secs": 22.127541666666666
+      },
+      {
+        "index": 3,
+        "generated_voice_id": "ySglpFslN43AAxzIEEcX",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\EN\\01_NicolasNoel_EN_cand3.wav",
+        "duration_secs": 22.28425
+      }
+    ]
+  },
+  "ricky_en": {
+    "role": "ricky",
+    "lang": "en",
+    "voice_name": "CP2077_SantaV2077_RickyGoya_EN",
+    "voice_description": "Man around forty years old with a neutral American accent, a frantic low-tier advertising agent on the verge of a nervous breakdown; fast, expressive mid-range voice drenched in dark urban comedy panic over megacorp lawsuits. Crisp, energetic, natural speech, never flat announcer delivery.",
+    "candidates": [
+      {
+        "index": 1,
+        "generated_voice_id": "Uksk8K3iDMV8OP8ExVxT",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\EN\\02_RickyGoya_EN_cand1.wav",
+        "duration_secs": 9.79775
+      },
+      {
+        "index": 2,
+        "generated_voice_id": "ZdUlwUzecWWpbNSRX03A",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\EN\\02_RickyGoya_EN_cand2.wav",
+        "duration_secs": 12.514458333333334
+      },
+      {
+        "index": 3,
+        "generated_voice_id": "oLKPdLfCiSKQQRLlWGdr",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\EN\\02_RickyGoya_EN_cand3.wav",
+        "duration_secs": 10.999375
+      }
+    ]
+  },
+  "barbara_en": {
+    "role": "barbara",
+    "lang": "en",
+    "voice_name": "CP2077_SantaV2077_BarbaraCat_EN",
+    "voice_description": "Woman in her late thirties with a crisp neutral American accent, an elite corporate intellectual-property attorney; cool, immaculate, deadpan alto dripping with polite passive-aggressive menace. Speaks like a boardroom executive who never raises her voice even under heavy gunfire.",
+    "candidates": [
+      {
+        "index": 1,
+        "generated_voice_id": "9ZCaBClS3EAxBaQlKCFY",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\EN\\03_BarbaraCat_EN_cand1.wav",
+        "duration_secs": 14.996083333333333
+      },
+      {
+        "index": 2,
+        "generated_voice_id": "4ve7kcsdqgkIeqKklpea",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\EN\\03_BarbaraCat_EN_cand2.wav",
+        "duration_secs": 13.481
+      },
+      {
+        "index": 3,
+        "generated_voice_id": "WSGGmr7bR3jo9e210rmG",
+        "wav": "C:\\Users\\educa\\Desktop\\Audicion_Voces_SANTA_v2077\\EN\\03_BarbaraCat_EN_cand3.wav",
+        "duration_secs": 15.962625
+      }
+    ]
+  }
+}
