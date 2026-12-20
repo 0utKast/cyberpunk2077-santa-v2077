@@ -3,6 +3,7 @@
 ### *Dark-Comedy Holiday Quest Mod · Custom 3D NPC · 7 Locations · 3 Unique Endings* — **247 Original Audio Files (`121 EN + 121 ES` + `4` Cyberpunk Carols + `1` Censor SFX)** · **24-Page Bilingual Graphic Novel (`PDF & CBZ`)** · **100% Base Game `2.x` (`0 ep1`)**
 
 [![License: MIT & Open Permissions](https://img.shields.io/badge/License-MIT%20%28100%25%20Open%20Permissions%29-brightgreen.svg)](LICENSE)
+[![Nexus Mods #41793](https://img.shields.io/badge/Nexus%20Mods-%2341793-da8e35.svg)](https://www.nexusmods.com/cyberpunk2077/mods/41793)
 [![Release v1.0.0](https://img.shields.io/badge/Release-v1.0.0%20Complete%20Edition-00c8ff.svg)](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/tag/v1.0.0)
 [![YouTube 4K Official Trailer](https://img.shields.io/badge/YouTube-Official%204K%20Trailer-ff0000.svg)](https://youtu.be/KDrxvDVvqzY)
 [![Cyberpunk 2077 2.x](https://img.shields.io/badge/Cyberpunk%202077-2.x%20Base%20Game%20%280%20ep1%29-00f0ff.svg)](#installation--language-switching)
@@ -16,6 +17,7 @@
 
 > **Central Hub & Direct Downloads / Portal Central y Descarga Directa (`v1.0.0`):**
 > - **Central Hub / Portal Central:** [videotutoriales.com](https://videotutoriales.com/)
+> - **Nexus Mods Page (`cyberpunk2077/mods/41793`):** [nexusmods.com/cyberpunk2077/mods/41793](https://www.nexusmods.com/cyberpunk2077/mods/41793)
 > - **Watch Official 4K Mod Trailer (`2:10`):** [youtu.be/KDrxvDVvqzY](https://youtu.be/KDrxvDVvqzY)
 > - **Mod Package (`SantaV2077_v1.0.0.zip`, `72.6 MB`):** [GitHub Release `v1.0.0`](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/download/v1.0.0/SantaV2077_v1.0.0.zip) — *Unified Bilingual Edition (EN & ES Voice-Over + 4 Original Cyberpunk Carols Included)*
 > - **Free 24-Page Full-Color Graphic Novel (All Languages & Formats):**
