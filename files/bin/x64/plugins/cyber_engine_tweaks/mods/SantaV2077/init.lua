@@ -1,4 +1,4 @@
--- SantaV2077 v1.0.0 - Panel CET de Control + Estudio de Videollamada (Ricky Goya)
+-- SantaV2077 v1.1.0 - Panel CET de Control + Arsenal Navideño + Estudio de Videollamada (Ricky Goya)
 
 local SantaPanel = {
     overlayOpen = false,
@@ -139,6 +139,10 @@ registerForEvent("onDraw", function()
         end
         if ImGui.Button("Ver Ficha Recompensas (Final B)") then
             callSys("SantaV2077.SantaSystem", "Ficha visual de recompensas (Final B).", function(s) s:ShowRewardCard(2) end)
+        end
+        ImGui.SameLine()
+        if ImGui.Button("Reclamar Arsenal Navideno v1.1.0 (3 armas)") then
+            callSys("SantaV2077.SantaSystem", "Entregando arsenal navideno v1.1.0...", function(s) s:GrantHolidayArsenalv110() end)
         end
         ImGui.SameLine()
         if ImGui.Button("Silenciar/Activar Villancicos") then

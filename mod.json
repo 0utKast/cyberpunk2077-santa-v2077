@@ -4,7 +4,7 @@
   "name_en": "S.A.N.T.A. v2.077",
   "name_es": "S.A.N.T.A. v2.077",
   "author": "0utKast",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "game": "cyberpunk2077",
   "requires_phantom_liberty": false,
   "license": "Open Permissions (Free to modify, reuse assets, translate, and redistribute with credit)",
@@ -28,6 +28,6 @@
     "mod_id": 41793,
     "mod_uid": "14315126039361",
     "file_id": "8649183",
-    "file_uid": "14315126191085"
+    "file_uid": "14315126191163"
   }
 }

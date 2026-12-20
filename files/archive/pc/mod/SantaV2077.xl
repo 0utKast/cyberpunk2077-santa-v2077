@@ -1,6 +1,8 @@
 # S.A.N.T.A. v2.077 (SantaV2077) — ArchiveXL manifest
 journal:
   - santa_v2077\journal\santa_v2077.journal
+factories:
+  - santa_v2077\factories\santa_items.csv
 localization:
   onscreens:
     en-us: santa_v2077\localization\en-us.json

@@ -205,14 +205,62 @@ Items.SantaV2077_Shard_RewardSummary:
   tags:
     - !append-once Quest
 
+Items.SantaV2077_TacticalCoal_Base1:
+  $base: Items.w_handgun__constitutional_unity__base1
+  appearanceResourceName: santa_coal_base1_app
+  appearanceName: default
+
+Items.SantaV2077_TacticalCoal_Mag:
+  $base: Items.w_handgun__constitutional_unity__mag_std
+  appearanceResourceName: santa_coal_mag_app
+  appearanceName: default
+
+Items.SantaV2077_TacticalCoal_MagEmpty:
+  $base: Items.w_handgun__constitutional_unity__mag_stdr
+  appearanceResourceName: santa_coal_mag_empty_app
+  appearanceName: default
+
+Items.SantaV2077_CandyCane_Base1:
+  $base: Items.w_submachinegun__militech_saratoga__base1
+  appearanceResourceName: santa_candycane_base1_app
+  appearanceName: default
+
+Items.SantaV2077_CandyCane_Mag:
+  $base: Items.w_submachinegun__militech_saratoga__mag_std
+  appearanceResourceName: santa_candycane_mag_app
+  appearanceName: default
+
+Items.SantaV2077_CandyCane_MagEmpty:
+  $base: Items.w_submachinegun__militech_saratoga__mag_stdr
+  appearanceResourceName: santa_candycane_mag_empty_app
+  appearanceName: default
+
+Items.SantaV2077_TreeLMG_Rcv1:
+  $base: Items.w_lmg__constitutional_defender__rcv1
+  appearanceResourceName: santa_treelmg_rcv1_app
+  appearanceName: default
+
+Items.SantaV2077_TreeLMG_Base1:
+  $base: Items.w_lmg__constitutional_defender__base1
+  appearanceResourceName: santa_treelmg_base1_app
+  appearanceName: default
+
+Items.SantaV2077_TreeLMG_MagEmpty:
+  $base: Items.w_lmg__constitutional_defender__mag_stdr
+  appearanceResourceName: santa_treelmg_mag_empty_app
+  appearanceName: default
+
 Items.SantaV2077_TacticalCoal:
   $base: Items.Preset_Unity_Default
   displayName: LocKey#santa_item_coal_name
   localizedDescription: LocKey#santa_item_coal_desc
+  appearanceResourceName: santa_coal_app
+  appearanceName: default
   quality: Quality.Legendary
   tags:
-    - !append-once Iconic
+    - !append-once IconicWeapon
   statModifiers:
+    - !append-once Quality.IconicItem
     - !append-once
       $type: gamedataConstantStatModifier_Record
       modifierType: Additive
@@ -233,3 +281,131 @@ Items.SantaV2077_TacticalCoal:
       modifierType: Multiplier
       statType: BaseStats.ReloadTime
       value: 0.85
+  statModifierGroups:
+    - !remove Items.QualityRandomization
+    - !remove Items.ItemPlusRandomizer_MaxQuality
+    - !remove Items.ItemPlusRandomizer_Below_MaxQuality
+    - !append-once Items.IconicQualityRandomization
+  slotPartListPreset:
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Receiver
+      itemPartPreset: Items.w_handgun__constitutional_unity__rcv1
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Barrel
+      itemPartPreset: Items.SantaV2077_TacticalCoal_Base1
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Magazine
+      itemPartPreset: Items.SantaV2077_TacticalCoal_Mag
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.MagazineEmpty
+      itemPartPreset: Items.SantaV2077_TacticalCoal_MagEmpty
+
+Items.SantaV2077_CandyCaneSMG:
+  $base: Items.Preset_Saratoga_Default
+  displayName: LocKey#santa_item_candycane_name
+  localizedDescription: LocKey#santa_item_candycane_desc
+  appearanceResourceName: santa_candycane_app
+  appearanceName: default
+  quality: Quality.Legendary
+  tags:
+    - !append-once IconicWeapon
+  statModifiers:
+    - !append-once Quality.IconicItem
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.IsItemIconic
+      value: 1.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ThermalDamage
+      value: 24.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.CritChance
+      value: 20.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.CycleTime
+      value: 0.85
+  statModifierGroups:
+    - !remove Items.QualityRandomization
+    - !remove Items.ItemPlusRandomizer_MaxQuality
+    - !remove Items.ItemPlusRandomizer_Below_MaxQuality
+    - !append-once Items.IconicQualityRandomization
+  slotPartListPreset:
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Receiver
+      itemPartPreset: Items.w_submachinegun__militech_saratoga__rcv1
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Barrel
+      itemPartPreset: Items.SantaV2077_CandyCane_Base1
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Magazine
+      itemPartPreset: Items.SantaV2077_CandyCane_Mag
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.MagazineEmpty
+      itemPartPreset: Items.SantaV2077_CandyCane_MagEmpty
+
+Items.SantaV2077_TreeLMG:
+  $base: Items.Preset_Defender_Default
+  displayName: LocKey#santa_item_treelmg_name
+  localizedDescription: LocKey#santa_item_treelmg_desc
+  appearanceResourceName: santa_treelmg_app
+  appearanceName: default
+  quality: Quality.Legendary
+  tags:
+    - !append-once IconicWeapon
+  statModifiers:
+    - !append-once Quality.IconicItem
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.IsItemIconic
+      value: 1.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ThermalDamage
+      value: 22.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.ElectricDamage
+      value: 18.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Additive
+      statType: BaseStats.MagazineCapacity
+      value: 30.0
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.RecoilKickMin
+      value: 0.80
+    - !append-once
+      $type: gamedataConstantStatModifier_Record
+      modifierType: Multiplier
+      statType: BaseStats.RecoilKickMax
+      value: 0.80
+  statModifierGroups:
+    - !remove Items.QualityRandomization
+    - !remove Items.ItemPlusRandomizer_MaxQuality
+    - !remove Items.ItemPlusRandomizer_Below_MaxQuality
+    - !append-once Items.IconicQualityRandomization
+  slotPartListPreset:
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Receiver
+      itemPartPreset: Items.SantaV2077_TreeLMG_Rcv1
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Barrel
+      itemPartPreset: Items.SantaV2077_TreeLMG_Base1
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.Magazine
+      itemPartPreset: Items.w_lmg__constitutional_defender__mag_std
+    - $type: gamedataSlotItemPartPreset_Record
+      slot: AttachmentSlots.MagazineEmpty
+      itemPartPreset: Items.SantaV2077_TreeLMG_MagEmpty

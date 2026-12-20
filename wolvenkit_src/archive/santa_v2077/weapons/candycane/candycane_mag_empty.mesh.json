@@ -1,0 +1,1559 @@
+{
+  "Header": {
+    "WolvenKitVersion": "9.1.1",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2310,
+    "ExportedDateTime": "2026-12-20T13:39:00.9323701Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "santa_v2077\\weapons\\candycane\\candycane_mag_empty.mesh"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 62000,
+    "RootChunk": {
+      "$type": "CMesh",
+      "appearances": [
+        {
+          "HandleId": "0",
+          "Data": {
+            "$type": "meshMeshAppearance",
+            "chunkMaterials": [
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "ml_w_smg__militech_saratoga__mag_std_01_masksset"
+              },
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "ml_w_smg__militech_saratoga__mag_std_01_masksset_tpp"
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "default"
+            },
+            "tags": []
+          }
+        },
+        {
+          "HandleId": "1",
+          "Data": {
+            "$type": "meshMeshAppearance",
+            "chunkMaterials": [
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "raffenshiv"
+              },
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "raffenshiv_tpp_1"
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "raffenshiv"
+            },
+            "tags": []
+          }
+        },
+        {
+          "HandleId": "2",
+          "Data": {
+            "$type": "meshMeshAppearance",
+            "chunkMaterials": [
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "training"
+              },
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "training_tpp"
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "training"
+            },
+            "tags": []
+          }
+        },
+        {
+          "HandleId": "3",
+          "Data": {
+            "$type": "meshMeshAppearance",
+            "chunkMaterials": [
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "military2"
+              },
+              {
+                "$type": "CName",
+                "$storage": "string",
+                "$value": "military2_tpp"
+              }
+            ],
+            "name": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "military2"
+            },
+            "tags": []
+          }
+        }
+      ],
+      "boneNames": [
+        {
+          "$type": "CName",
+          "$storage": "string",
+          "$value": "mag_stdr"
+        }
+      ],
+      "boneRigMatrices": [
+        {
+          "$type": "Matrix",
+          "W": {
+            "$type": "Vector4",
+            "W": 1,
+            "X": 4.22278544e-24,
+            "Y": 2.08859366e-17,
+            "Z": -7.53761716e-18
+          },
+          "X": {
+            "$type": "Vector4",
+            "W": 0,
+            "X": -1,
+            "Y": -6.84575014e-07,
+            "Z": -2.09631025e-07
+          },
+          "Y": {
+            "$type": "Vector4",
+            "W": 0,
+            "X": 2.44929344e-16,
+            "Y": -0.292800128,
+            "Z": 0.956173658
+          },
+          "Z": {
+            "$type": "Vector4",
+            "W": 0,
+            "X": -7.15952638e-07,
+            "Y": 0.956173658,
+            "Z": 0.292800128
+          }
+        }
+      ],
+      "boneVertexEpsilons": [
+        0.190035284
+      ],
+      "boundingBox": {
+        "$type": "Box",
+        "Max": {
+          "$type": "Vector4",
+          "W": 1,
+          "X": 0.0178191736,
+          "Y": 0.0861133337,
+          "Z": 0.021243846
+        },
+        "Min": {
+          "$type": "Vector4",
+          "W": 1,
+          "X": -0.0178191736,
+          "Y": -0.0298506916,
+          "Z": -0.186712354
+        }
+      },
+      "castGlobalShadowsCachedInCook": 1,
+      "castLocalShadowsCachedInCook": 1,
+      "castsRayTracedShadowsFromOriginalGeometry": 1,
+      "consoleBias": 0,
+      "constrainAutoHideDistanceToTerrainHeightMap": 0,
+      "cookingPlatform": "PLATFORM_PC",
+      "externalMaterials": [],
+      "floatTrackNames": [],
+      "forceLoadAllAppearances": 0,
+      "geometryHash": "11376524911488567777",
+      "inplaceResources": [],
+      "isPlayerShadowMesh": 0,
+      "isShadowMesh": 0,
+      "localMaterialBuffer": {
+        "$type": "meshMeshMaterialBuffer",
+        "materials": [
+          {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\multilayered.mt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:Multilayer_Setup",
+                "MultilayerSetup": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:Multilayer_Mask",
+                "MultilayerMask": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_masksset.mlmask"
+                  },
+                  "Flags": "Default"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\multilayered.mt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:Multilayer_Setup",
+                "MultilayerSetup": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:Multilayer_Mask",
+                "MultilayerMask": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_maskssettpp.mlmask"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:ITexture",
+                "GlobalNormal": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\tpp\\w_smg__militech_saratoga__mag_stdr_01_n01.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\multilayered.mt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:Multilayer_Setup",
+                "MultilayerSetup": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:Multilayer_Mask",
+                "MultilayerMask": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_masksset.mlmask"
+                  },
+                  "Flags": "Default"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\multilayered.mt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:Multilayer_Setup",
+                "MultilayerSetup": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:Multilayer_Mask",
+                "MultilayerMask": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_maskssettpp.mlmask"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:ITexture",
+                "GlobalNormal": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\tpp\\w_smg__militech_saratoga__mag_stdr_01_n01.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\multilayered.mt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:Multilayer_Setup",
+                "MultilayerSetup": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:Multilayer_Mask",
+                "MultilayerMask": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_masksset.mlmask"
+                  },
+                  "Flags": "Default"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\multilayered.mt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:Multilayer_Setup",
+                "MultilayerSetup": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:Multilayer_Mask",
+                "MultilayerMask": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_maskssettpp.mlmask"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:ITexture",
+                "GlobalNormal": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\tpp\\w_smg__militech_saratoga__mag_stdr_01_n01.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\multilayered.mt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:Multilayer_Setup",
+                "MultilayerSetup": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:Multilayer_Mask",
+                "MultilayerMask": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_masksset.mlmask"
+                  },
+                  "Flags": "Default"
+                }
+              }
+            ]
+          },
+          {
+            "$type": "CMaterialInstance",
+            "audioTag": {
+              "$type": "CName",
+              "$storage": "string",
+              "$value": "None"
+            },
+            "baseMaterial": {
+              "DepotPath": {
+                "$type": "ResourcePath",
+                "$storage": "string",
+                "$value": "engine\\materials\\multilayered.mt"
+              },
+              "Flags": "Default"
+            },
+            "cookingPlatform": "PLATFORM_None",
+            "enableMask": 0,
+            "metadata": null,
+            "resourceVersion": 4,
+            "values": [
+              {
+                "$type": "rRef:Multilayer_Setup",
+                "MultilayerSetup": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:Multilayer_Mask",
+                "MultilayerMask": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_maskssettpp.mlmask"
+                  },
+                  "Flags": "Default"
+                }
+              },
+              {
+                "$type": "rRef:ITexture",
+                "GlobalNormal": {
+                  "DepotPath": {
+                    "$type": "ResourcePath",
+                    "$storage": "string",
+                    "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\tpp\\w_smg__militech_saratoga__mag_stdr_01_n01.xbm"
+                  },
+                  "Flags": "Default"
+                }
+              }
+            ]
+          }
+        ],
+        "rawData": {
+          "BufferId": "0",
+          "Flags": 7471104,
+          "Type": "WolvenKit.RED4.Archive.Buffer.CR2WList, WolvenKit.RED4, Version=9.1.1.0, Culture=neutral, PublicKeyToken=null",
+          "Data": {
+            "Files": [
+              {
+                "Version": 195,
+                "BuildVersion": 0,
+                "RootChunk": {
+                  "$type": "CMaterialInstance",
+                  "audioTag": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "baseMaterial": {
+                    "DepotPath": {
+                      "$type": "ResourcePath",
+                      "$storage": "string",
+                      "$value": "engine\\materials\\multilayered.mt"
+                    },
+                    "Flags": "Default"
+                  },
+                  "cookingPlatform": "PLATFORM_None",
+                  "enableMask": 0,
+                  "metadata": null,
+                  "resourceVersion": 4,
+                  "values": [
+                    {
+                      "$type": "rRef:Multilayer_Setup",
+                      "MultilayerSetup": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:Multilayer_Mask",
+                      "MultilayerMask": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_masksset.mlmask"
+                        },
+                        "Flags": "Default"
+                      }
+                    }
+                  ]
+                },
+                "EmbeddedFiles": []
+              },
+              {
+                "Version": 195,
+                "BuildVersion": 0,
+                "RootChunk": {
+                  "$type": "CMaterialInstance",
+                  "audioTag": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "baseMaterial": {
+                    "DepotPath": {
+                      "$type": "ResourcePath",
+                      "$storage": "string",
+                      "$value": "engine\\materials\\multilayered.mt"
+                    },
+                    "Flags": "Default"
+                  },
+                  "cookingPlatform": "PLATFORM_None",
+                  "enableMask": 0,
+                  "metadata": null,
+                  "resourceVersion": 4,
+                  "values": [
+                    {
+                      "$type": "rRef:Multilayer_Setup",
+                      "MultilayerSetup": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:Multilayer_Mask",
+                      "MultilayerMask": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_maskssettpp.mlmask"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:ITexture",
+                      "GlobalNormal": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\tpp\\w_smg__militech_saratoga__mag_stdr_01_n01.xbm"
+                        },
+                        "Flags": "Default"
+                      }
+                    }
+                  ]
+                },
+                "EmbeddedFiles": []
+              },
+              {
+                "Version": 195,
+                "BuildVersion": 0,
+                "RootChunk": {
+                  "$type": "CMaterialInstance",
+                  "audioTag": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "baseMaterial": {
+                    "DepotPath": {
+                      "$type": "ResourcePath",
+                      "$storage": "string",
+                      "$value": "engine\\materials\\multilayered.mt"
+                    },
+                    "Flags": "Default"
+                  },
+                  "cookingPlatform": "PLATFORM_None",
+                  "enableMask": 0,
+                  "metadata": null,
+                  "resourceVersion": 4,
+                  "values": [
+                    {
+                      "$type": "rRef:Multilayer_Setup",
+                      "MultilayerSetup": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:Multilayer_Mask",
+                      "MultilayerMask": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_masksset.mlmask"
+                        },
+                        "Flags": "Default"
+                      }
+                    }
+                  ]
+                },
+                "EmbeddedFiles": []
+              },
+              {
+                "Version": 195,
+                "BuildVersion": 0,
+                "RootChunk": {
+                  "$type": "CMaterialInstance",
+                  "audioTag": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "baseMaterial": {
+                    "DepotPath": {
+                      "$type": "ResourcePath",
+                      "$storage": "string",
+                      "$value": "engine\\materials\\multilayered.mt"
+                    },
+                    "Flags": "Default"
+                  },
+                  "cookingPlatform": "PLATFORM_None",
+                  "enableMask": 0,
+                  "metadata": null,
+                  "resourceVersion": 4,
+                  "values": [
+                    {
+                      "$type": "rRef:Multilayer_Setup",
+                      "MultilayerSetup": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:Multilayer_Mask",
+                      "MultilayerMask": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_maskssettpp.mlmask"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:ITexture",
+                      "GlobalNormal": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\tpp\\w_smg__militech_saratoga__mag_stdr_01_n01.xbm"
+                        },
+                        "Flags": "Default"
+                      }
+                    }
+                  ]
+                },
+                "EmbeddedFiles": []
+              },
+              {
+                "Version": 195,
+                "BuildVersion": 0,
+                "RootChunk": {
+                  "$type": "CMaterialInstance",
+                  "audioTag": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "baseMaterial": {
+                    "DepotPath": {
+                      "$type": "ResourcePath",
+                      "$storage": "string",
+                      "$value": "engine\\materials\\multilayered.mt"
+                    },
+                    "Flags": "Default"
+                  },
+                  "cookingPlatform": "PLATFORM_None",
+                  "enableMask": 0,
+                  "metadata": null,
+                  "resourceVersion": 4,
+                  "values": [
+                    {
+                      "$type": "rRef:Multilayer_Setup",
+                      "MultilayerSetup": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:Multilayer_Mask",
+                      "MultilayerMask": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_masksset.mlmask"
+                        },
+                        "Flags": "Default"
+                      }
+                    }
+                  ]
+                },
+                "EmbeddedFiles": []
+              },
+              {
+                "Version": 195,
+                "BuildVersion": 0,
+                "RootChunk": {
+                  "$type": "CMaterialInstance",
+                  "audioTag": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "baseMaterial": {
+                    "DepotPath": {
+                      "$type": "ResourcePath",
+                      "$storage": "string",
+                      "$value": "engine\\materials\\multilayered.mt"
+                    },
+                    "Flags": "Default"
+                  },
+                  "cookingPlatform": "PLATFORM_None",
+                  "enableMask": 0,
+                  "metadata": null,
+                  "resourceVersion": 4,
+                  "values": [
+                    {
+                      "$type": "rRef:Multilayer_Setup",
+                      "MultilayerSetup": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:Multilayer_Mask",
+                      "MultilayerMask": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_maskssettpp.mlmask"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:ITexture",
+                      "GlobalNormal": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\tpp\\w_smg__militech_saratoga__mag_stdr_01_n01.xbm"
+                        },
+                        "Flags": "Default"
+                      }
+                    }
+                  ]
+                },
+                "EmbeddedFiles": []
+              },
+              {
+                "Version": 195,
+                "BuildVersion": 0,
+                "RootChunk": {
+                  "$type": "CMaterialInstance",
+                  "audioTag": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "baseMaterial": {
+                    "DepotPath": {
+                      "$type": "ResourcePath",
+                      "$storage": "string",
+                      "$value": "engine\\materials\\multilayered.mt"
+                    },
+                    "Flags": "Default"
+                  },
+                  "cookingPlatform": "PLATFORM_None",
+                  "enableMask": 0,
+                  "metadata": null,
+                  "resourceVersion": 4,
+                  "values": [
+                    {
+                      "$type": "rRef:Multilayer_Setup",
+                      "MultilayerSetup": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:Multilayer_Mask",
+                      "MultilayerMask": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_masksset.mlmask"
+                        },
+                        "Flags": "Default"
+                      }
+                    }
+                  ]
+                },
+                "EmbeddedFiles": []
+              },
+              {
+                "Version": 195,
+                "BuildVersion": 0,
+                "RootChunk": {
+                  "$type": "CMaterialInstance",
+                  "audioTag": {
+                    "$type": "CName",
+                    "$storage": "string",
+                    "$value": "None"
+                  },
+                  "baseMaterial": {
+                    "DepotPath": {
+                      "$type": "ResourcePath",
+                      "$storage": "string",
+                      "$value": "engine\\materials\\multilayered.mt"
+                    },
+                    "Flags": "Default"
+                  },
+                  "cookingPlatform": "PLATFORM_None",
+                  "enableMask": 0,
+                  "metadata": null,
+                  "resourceVersion": 4,
+                  "values": [
+                    {
+                      "$type": "rRef:Multilayer_Setup",
+                      "MultilayerSetup": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "santa_v2077\\weapons\\candycane\\candycane_mag.mlsetup"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:Multilayer_Mask",
+                      "MultilayerMask": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\ml_w_smg__militech_saratoga__mag_std_01_default_maskssettpp.mlmask"
+                        },
+                        "Flags": "Default"
+                      }
+                    },
+                    {
+                      "$type": "rRef:ITexture",
+                      "GlobalNormal": {
+                        "DepotPath": {
+                          "$type": "ResourcePath",
+                          "$storage": "string",
+                          "$value": "base\\weapons\\firearms\\smg\\militech_saratoga\\entities\\meshes\\textures\\tpp\\w_smg__militech_saratoga__mag_stdr_01_n01.xbm"
+                        },
+                        "Flags": "Default"
+                      }
+                    }
+                  ]
+                },
+                "EmbeddedFiles": []
+              }
+            ]
+          }
+        },
+        "rawDataHeaders": [
+          {
+            "$type": "meshLocalMaterialHeader",
+            "offset": 0,
+            "size": 784
+          },
+          {
+            "$type": "meshLocalMaterialHeader",
+            "offset": 784,
+            "size": 967
+          },
+          {
+            "$type": "meshLocalMaterialHeader",
+            "offset": 1751,
+            "size": 787
+          },
+          {
+            "$type": "meshLocalMaterialHeader",
+            "offset": 2538,
+            "size": 970
+          },
+          {
+            "$type": "meshLocalMaterialHeader",
+            "offset": 3508,
+            "size": 785
+          },
+          {
+            "$type": "meshLocalMaterialHeader",
+            "offset": 4293,
+            "size": 968
+          },
+          {
+            "$type": "meshLocalMaterialHeader",
+            "offset": 5261,
+            "size": 786
+          },
+          {
+            "$type": "meshLocalMaterialHeader",
+            "offset": 6047,
+            "size": 969
+          }
+        ]
+      },
+      "localMaterialInstances": [],
+      "lodBoneMask": [
+        3
+      ],
+      "lodLevelInfo": [
+        0,
+        1.20000005
+      ],
+      "materialEntries": [
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 0,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "ml_w_smg__militech_saratoga__mag_std_01_masksset"
+          }
+        },
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 1,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "ml_w_smg__militech_saratoga__mag_std_01_masksset_tpp"
+          }
+        },
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 2,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "raffenshiv"
+          }
+        },
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 3,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "raffenshiv_tpp_1"
+          }
+        },
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 4,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "training"
+          }
+        },
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 5,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "training_tpp"
+          }
+        },
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 6,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "military2"
+          }
+        },
+        {
+          "$type": "CMeshMaterialEntry",
+          "index": 7,
+          "isLocalInstance": 1,
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "military2_tpp"
+          }
+        }
+      ],
+      "objectType": "ROT_Weapon",
+      "parameters": [],
+      "preloadExternalMaterials": [],
+      "preloadLocalMaterialInstances": [],
+      "renderResourceBlob": {
+        "HandleId": "4",
+        "Data": {
+          "$type": "rendRenderMeshBlob",
+          "header": {
+            "$type": "rendRenderMeshBlobHeader",
+            "bonePositions": [
+              {
+                "$type": "Vector4",
+                "W": 1,
+                "X": 1.6940657e-23,
+                "Y": 1.3322676e-17,
+                "Z": -1.77635663e-17
+              }
+            ],
+            "customData": [],
+            "customDataElemStride": 0,
+            "dataProcessing": 1,
+            "indexBufferOffset": 51200,
+            "indexBufferSize": 10800,
+            "opacityMicromaps": [],
+            "quantizationOffset": {
+              "$type": "Vector4",
+              "W": 1,
+              "X": 0,
+              "Y": 0.0281313211,
+              "Z": -0.082734257
+            },
+            "quantizationScale": {
+              "$type": "Vector4",
+              "W": 0,
+              "X": 0.0178191736,
+              "Y": 0.0579820126,
+              "Z": 0.103978097
+            },
+            "renderChunkInfos": [
+              {
+                "$type": "rendChunk",
+                "baseRenderMask": 0,
+                "chunkIndices": {
+                  "$type": "rendIndexBufferChunk",
+                  "pe": "IBCT_IndexUShort",
+                  "teOffset": 0
+                },
+                "chunkVertices": {
+                  "$type": "rendVertexBufferChunk",
+                  "byteOffsets": {
+                    "Elements": [
+                      0,
+                      19472,
+                      24352,
+                      34096,
+                      0
+                    ]
+                  },
+                  "vertexLayout": {
+                    "$type": "GpuWrapApiVertexLayoutDesc",
+                    "elements": {
+                      "Elements": [
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Short4N",
+                          "usage": "PS_Position",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4",
+                          "usage": "PS_SkinIndices",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4N",
+                          "usage": "PS_SkinWeights",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 1,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Normal",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Tangent",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Color",
+                          "usage": "PS_Color",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 2
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_UInt4",
+                          "usage": "PS_InstanceSkinningData",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_Invalid",
+                          "type": "PT_Invalid",
+                          "usage": "PS_Invalid",
+                          "usageIndex": 0
+                        }
+                      ]
+                    },
+                    "hash": 3830958184,
+                    "slotMask": 143,
+                    "slotStrides": {
+                      "Elements": [
+                        16,
+                        4,
+                        8,
+                        8,
+                        0,
+                        0,
+                        0,
+                        64
+                      ]
+                    }
+                  }
+                },
+                "lodMask": 1,
+                "materialId": [],
+                "mergedRenderMask": 0,
+                "numIndices": 4932,
+                "numVertices": 1217,
+                "renderMask": "MCF_RenderInScene",
+                "vertexFactory": 3
+              },
+              {
+                "$type": "rendChunk",
+                "baseRenderMask": 0,
+                "chunkIndices": {
+                  "$type": "rendIndexBufferChunk",
+                  "pe": "IBCT_IndexUShort",
+                  "teOffset": 9864
+                },
+                "chunkVertices": {
+                  "$type": "rendVertexBufferChunk",
+                  "byteOffsets": {
+                    "Elements": [
+                      43840,
+                      46912,
+                      47680,
+                      49216,
+                      0
+                    ]
+                  },
+                  "vertexLayout": {
+                    "$type": "GpuWrapApiVertexLayoutDesc",
+                    "elements": {
+                      "Elements": [
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Short4N",
+                          "usage": "PS_Position",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4",
+                          "usage": "PS_SkinIndices",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_UByte4N",
+                          "usage": "PS_SkinWeights",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 1,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Normal",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 2,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Dec4",
+                          "usage": "PS_Tangent",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Color",
+                          "usage": "PS_Color",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 3,
+                          "streamType": "ST_PerVertex",
+                          "type": "PT_Float16_2",
+                          "usage": "PS_TexCoord",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 1
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_Float4",
+                          "usage": "PS_InstanceTransform",
+                          "usageIndex": 2
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 7,
+                          "streamType": "ST_PerInstance",
+                          "type": "PT_UInt4",
+                          "usage": "PS_InstanceSkinningData",
+                          "usageIndex": 0
+                        },
+                        {
+                          "$type": "GpuWrapApiVertexPackingPackingElement",
+                          "streamIndex": 0,
+                          "streamType": "ST_Invalid",
+                          "type": "PT_Invalid",
+                          "usage": "PS_Invalid",
+                          "usageIndex": 0
+                        }
+                      ]
+                    },
+                    "hash": 3830958184,
+                    "slotMask": 143,
+                    "slotStrides": {
+                      "Elements": [
+                        16,
+                        4,
+                        8,
+                        8,
+                        0,
+                        0,
+                        0,
+                        64
+                      ]
+                    }
+                  }
+                },
+                "lodMask": 2,
+                "materialId": [],
+                "mergedRenderMask": 0,
+                "numIndices": 468,
+                "numVertices": 192,
+                "renderMask": "MCF_RenderInScene",
+                "vertexFactory": 3
+              }
+            ],
+            "renderChunks": [],
+            "renderLODs": [
+              0,
+              1.20000005
+            ],
+            "speedTreeWind": [],
+            "topology": [
+              {
+                "$type": "rendTopologyData",
+                "data": [],
+                "dataStride": 0,
+                "metadata": [],
+                "metadataStride": 0
+              },
+              {
+                "$type": "rendTopologyData",
+                "data": [],
+                "dataStride": 0,
+                "metadata": [],
+                "metadataStride": 0
+              }
+            ],
+            "topologyData": [],
+            "topologyDataStride": 0,
+            "topologyMetadata": [],
+            "topologyMetadataStride": 0,
+            "version": 20,
+            "vertexBufferSize": 50752
+          },
+          "renderBuffer": {
+            "BufferId": "1",
+            "Flags": 7471104,
+            "Bytes": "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az+6M3M/yTObPwM0mz/IM3M/AzSgP64znT+iM6I/njNsP58zaD92M6A/EDSiPwM0oj8YNKg/djNuPxE0cj8WNGw/GDSoPyw0bj+vM20/yTNoPy00cj+jM6I/yTOdPxY0bT8DNJ0/1TOdP/ozcj/7M3I/1jPTP30wUD98MFI8QTXYPG812DxANVI8azXcPxEw0j8RMNw/fDDdP6Ax6D/zMek/KzXgPzQ16j9WNd8/WzVQPw0w4DxhMuk8NjXpPEUy4Tw9NT4/MzXyPFs1Pj9eNfI8MzXqPF814jxrNWw89zLQPHIyZTxzMmo82jHZPCMy2zzdMWc8IzLdPI4x5DyeMW08kTHePDUy4jzlMfI8KjLXPKgy5jz4MfA88THrPMIx6TwbMtU8gDJePNYyWjz8NE08EjVkPKUyYjzDMlI8KDVQPBs1Wz3KOHM9fDggPXg4ID05N3E/azdwPzw3ID1mNyA9SzhzPUw4ID2+N3A/ZjhzPWQ4cD99OB89xjhaPeI4Hj3dOIw9+jhwP+M4jD3jOHE/+jhwP5k3ID2SN3A/xzcgPWE4ID0uN3E/FTcgPRU3cD8uNyc9+DZrP/c2bz23OGM9xDhvPdE4Yz3cOFo9+jgePfU4dz3qOIM93Th3PdE4gz31OHc9tziDPcU4cD9POG896zhiPfQ4iz3LOBY9eDgVPcY4Fz0/NxY9ZDcWPb43Fj1LOBU93DgUPfM4Fj2SNxY9YTgXPS03FD0RNxw9+jYNPcY4DT13OA49QzcOPWM3Dj2+Nw09SzgMPdw4DD3xOA49kjcOPWE4Dj0tNw49IzdQPOAmVDxTJUw8ACVZPFImWTwiLmk8DCpZPE4naTw+Lmc8yS5YPG8uYzxDL1U8ti5CPCYwSzyBMD08RzBFPK0wPTzHMDY8XTBQPAMuUDxHJ088SC5NPHguOTwCMDY8ETAzPBswZzz2KGI85ydbPFEmXjzIJnA/yzh6P8s4ej99OHo/Rjd6P2s3ej/HN3o/UDh6P+I4ej/4OHo/mjd6P2Y4ej80N3o/Ijd4P/42gz/LOIM/fTiCP0s3gz9rN4M/xzeDP1A4gz/hOIM/9ziCP5o3gj9mOII/NDeCPyc3gD/+NiU8YzYiPE81FDyeNSc8dTYWPGw2GDyONhw8rTYpPIc2NjwWNz88+zY8PCo3RDwKN0Q8NjdLPBQ3LjxZNiw8TTUvPGs2MTx2NkY84TZKPOw2UDz2NhU8ezUaPFo1LDxHNSI8PzUgPD81HTxHNQAAAAAAAAAAAAAAAIMUbWYBbooBAPz3X/9ZagEA/Pdf/6GLA4MUbWb+YXoBgxRtZv9legGDFG1m6gkaAYMUbWYTuvoBgxRtZgBqegGDFG1m/mF6Af+dn2nxZXoB/52faf1legGDFG1mKxqrAv+dn2kCZnoB/52faeVligH/nZ9pE2aKAf+dn2kCZnoB/11QVgJmegH/XVBWeFJaAv9dUFb0ZXoB/11QVgBmegGZqNJXCbLqAZiMElkAYnoBAPz3X//NCgIA/Pdf/32aAQD891//YXoBXIxjW+aBqgEA/Pdf/1lqAQD891//aXoBW7hTWR8ySgEA/Pdf/22KAU705W701LkFUWQXce44egYA/Pdf/3GKAVtAnGbiQVoBAPz3X/9legFcbIxkGo66AQD891//YXoBTgQKUQrXuQUA/Pdf/3GKAVGY2E4QM2oGAPz3X/9legEA/Pdf/2F6AQD891//ZXoBAPz3X/9pegE5uMRmVfHZAjm4xGZW7ckCYXyTWu+ZygE6SNZSqo6qAwD891//TVoBOrAZbVWVqgM6sBltVp26A1vktnHcJCoHAPz3X/9xigE5RCtZqfbZAjlEK1mp+ukCYXxcZQ+eygEA/Pdf/2F6ATpI1lKqkqoDWxQ5TiMjKgcA/Pdf/3maAWGI81kMRloBWUimcN/kqQZhcPxl8klaAVmwSU8f46kGAPz3X/9pegEA/Pdf/3GKAQD891//aXoBAPz3X/9xigEA/Pdf/73JAAD891//XWoBAPz3X//pOACZhGJZ8X2aAZiAwln3RVoBAPz3X/8RGgGj8HxT8K7HA1fo2U8VF3kF5xC+VKyGdgK1hU9WZ9LlAU2CT1bGrZUB8JkEQ0ImbxINlgRD2DFfEiVZxkMH820SR/SpUf6+KQVJqOlQBjcKBmxkGU00N/sJAPz3X/+pmwP/nZ9p/GV6Af+dn2kbZooB/11QVq9d2gGw+FFidxV5AaMwYmNmGckB/11QVrtdugFjgOZx0hh5BmaINnLP1HgGZog2ctC0WAZiiNZx1CR5BgD891//aYoBmIwyWfOJqgEA/Pdf/wEKAf9dUFa2XcoB/11QVuVligEA/Pdf/1FqAQD891//ISoBAPz3X/9NagFigDNavLn7A2Nwk1r3bYoBYoAzWsaJiwNieINa9IWqAQD891//aXoBAPz3X/9pigEA/Pdf/8kKAv/9938H+v8f//33f+j5/x///fd/9vn/H//993/k+f8f//33f+z5/x///fd/+Pn/HwDy53/y+S8g/6nnfx72TyH/hed/D/bfIQD2538B+h8g9SGZf1HOnxv+add/WdZPIvMdmX9I0p8b/3XXf0niHyL/lXV+/YeoIP+VdX75F1kh/5V1fvoPSSH/lXV++SdpIf+VdX7+d5gg/5V1fv4HCCD/lXV+/vfnH/+VdX79Xycf//33f/r5/x///fd/7fn/H//9938K+v8f//33fx76/x///fd/5/n/H//9938r9v8f+xPHXgCOugGov5NaBoqqAf17V18AhqoBmGszWgiSugH///df/4GaAf//91//dZoBs/8LZQJSagGz/wtlAF56AbP/C2UGOkoBs/8LZf1tigH///df/xUaAf//91//ERoB///3X/8lKgH///df/xkqAWF/7WYHSloB///3X/8xOgFPdw1qJdYqAv//91//HSoB/52faQhmegH/nZ9pCGZ6Af+dn2n8ZXoB/52faf5legFPdnBW92F6AaR9gFbwbYoBWn6AVv9legGvdXBW8G2KAU4/slgLiqoBWn6AVv9legFca/JYCoqqAU92cFb3YXoBQnwkZ1SBeQJEAORfsCmaAf9dUFbdYYoBAPz3X/8dKgEA/Pdf//0JAT+oxGdNjakCAPz3X/8JGgFBDJZtDllJBAD891//PUoBAPz3X/8NGgH//fd/jYD9H//99386tPsf//33f3+5/x///fd//OD+H/+VdX6hbPIY/5V1fhx81Rz//fd/SOb/H/+VdX77XVAW/5V1foOZoBb/XVBWGWaKAfMdmX9KEAwdAPz3X//NCgL+add/CYxZIAD2538BmAgg/6nnfwPkKCD//fd/Dcj5H/17V18izl8mqL+TWhfHfS3///df//lfH7P/C2Ufuf4Vs/8LZSSt/hQS+tJ4/ZNIIP//91//XfsC///3X/9VjgxPdw1qUmN1Cv+dn2n6U+gb/52fafzHpyJafoBWjBK2PaR9gFZASdY8XGvyWEFDGzX///df/+mfGxBGw3n72zghEEbDeVdAJBYA/Pdf/5GpAP//91//rT8XAPz3X/9pigEA/Pdf/1lqAQD891//KToBG6g3alwh6gIA9Adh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pbNJT9/gqcb///df/2l6wf//91//cYrB///3X/9pesH///df/3GKwf//91//vcnA///3X/9dasH///df/1FqwWWHYlkMdprB///3X/8RGsFmg8JZClJqwVvzfFPzTMjEexdtZuu5+sGn69lP6RR5xbf3qVEAvSnFtavpUPg0CsaSZxlNyjT7yf//91//qZvD2VrGQ8IgndFlq9JX9rXqwXsXbWYBXnrBm4PmcSwbecaYizZyL9d4xpyL1nEqJ3nGmIs2ci63WMb///df/2mKwWaPMln/XXrBZo8SWQBqisH///df/wEKwVszYmOlUjnCTvtRYo4uqcH///df/1Fqwf//91//TWrB///3X/9VasGcgzNa/22KwZtzk1oHborBnHuDWgqGqsGcgzNa/2mKwf//91//aYrB///3X/9pesH///df/2mKwbx/JGeqgnnCugPkX04qmsH///df/x0qwf//91///QnBv6vEZ7GOqcL///df/wkawf//91//PUrBvQ+WbfBaScT///df/w0awf//91//WWrB///3X/9ZasH///df/3GKwf//91//PUrB///3X/9JWsH///df/zVKwf//91//cYrBbk+tZgpuNf5uT61mAopl/m5PrWYYNuX9aZ/yWOcl1f2y++NaAJ51/mmXYln8oYX+svvjWvVZJf7///df/+nV/v//91//jWX+///3X/819f3az9pj+41l/trTimMBhlX+bk+tZu/Vtf5uT61m+6WF/sIGH2kObjX+wy6/Zibuxf7/nZ9p/5V1/sQCL2n2kWX+xArPaPilhf7/nZ9ptp0l/rL741r0VRX+svvjWgzm1f7///df/w32/tnz+mEZroX+9l1QVimWVf72XVBWqqUV/vZdUFYtllX+9l1QVo6ttf1D6eBWIV4V/kPlIFedQYb+bk+tZgxmNf5uT61mGTLl/dJyfm3raYT8wk5Ob+v5k/v/nZ9p/JV1/v+dn2lZovX9/9kvWghyaf/CXu9hGUrH/9Qy/2MXunb//9kvWv5xaf9uT61m9r2l/m5PrWbs5cX+///3X/9B9f3/ld129kVS9v+V3XYBRlL2bk+tZvyhhf4ZU/1PFVtJ+v+2bVDQaor7C591RsL2AfE1W2ZHDAeD8nhnGUtWg3X1eNOZS1bvRveSzg5SoMI6/BA6f1J8Niv8XXO3SD5HFPReuxtOPxvo+PEt1EOCLnHuuXCFSS2G8Op0ICVPBVKB8f9lekFna83m/2V6QZx/rOX/ZXpBSzOi2P9lekGTUxPa/2V6Qf7Tt9//ZXpB+/Mo4f9lekHg1p7o/2V6QW1uX+n/ZXpB2BNF3P9lekHaz4rj/2F6QdUOQdcBZnpBpcbg1kiwl0/66inFuXCFSUCDOsl0ICVP7frJxAFmekH+3/ff/2V6Qf6bd9//ZXpB/tO33/9lekH+49ff/2V6Qf7799//ZXpB/ico4P9lekH+r5ff/2V6Qf1/mOD/ZXpB+yvn3v9lekH+v6ff/2V6QfvfGOH/ZXpB/ktY4P9lekH6B0nh/2V6QfdLmeH/ZXpB/md44FhAyU4ep1nGV1TpTh3rmcZz9CZMN+PYxrgQZUptR6jJ6RTFR54HSM1zISNI2UsY1PiRckjwS5na/2V6Qf//99//ZXpB/vv33/9hekH+//ff/2V6Qf7/999uT61mFjrl/f9y2nkpIRLxGQ9aeeYoc/ILZ3JvKD2K+zUjU3DpOFn6eCdGdKj8Vvd4k9Z0qIB19ZKSC3tomaHwEAKce49F0e9cN8RxvhTY+F5/KHfASBT0UO4QbjzdOvveGMJrnmXs+Wx8A2jLKQz7/5V1fp14Atn/lXV+Zmgz2v+VdX6noB3n/5V1fmJ8rOX/lXV+AExY4P+VdX4ECMfe/5V1fikRMdf/lXV+o32A1v+VdX4kzIrj/5V1fiUcVdz/kXV+QhH/6AGWdX7TlY/pVAD1bAuubfb/lXV+A+AY4f+VdX4BgJjg/5V1fgBMWOD/lXV+AZi44P+VdX4ALDjg/5V1fgAQGOD/lXV+AOzn3/+VdX4EBEnh/5V1fgDQx9//lXV+ArDY4P+VdX4CSBff/5V1fgDAp9//lXV+BdSG3v+VdX4AwKffWJD2cOGcqsdXpAZx4VQ6x3RI5G3CIEvKo9Diaptke82+dEJrgURLz2utAGkmgFnV6R0gZRH8l9f/lXV+AFRo4P+VdX4AVGjgVAD1bPN4msYBlnV+AXi44P+RdX4AWGjg/5V1fgBUaOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAEAAAAAALMAAgACALMAtAAAALYAswACALQAbgBuALQAwgBuAG0AAgACAG0AAQDCAGgAbgDAAGgAwgBtAG4AawBrAG4AaABoAMAAagBqAMAAwQBqAGkAaABoAGkAawBqAMEAZgBmAMEAvwC9AGYAvwBnAGoAZgBpAGoAZwC+AGYAvQAmAb4AvQBmAL4AZQBnAGYAZQAdAb4AJgEdAWUAvgAmAQ0BHQEdAdYAZQAdAQ0B1gBnAGUA1wDWANcAZQANAdoA1gAOAdoADQHaANsA1gAOAdwA2gATAdwADgHZANoA3ADbANoA2QATAeoA3AAUAeoAEwHcAOsA2QDqAOsA3ADrABwB2QDZABwBEQERAdsA2QDrABsBHAEKAdsAEQEKAQkB2wDpABsB6wDrAOoA6QAbAekACAHbAAkB2ADWANsA2AAkAdgACQHYANcA1gAgAdgAJAHXANgAIAEkAdQAIAHXACAB1ADTANQAJAHTAEYA1ADXANQARgC4AEYA0wC3AEYAuABGAEkA1wBIAEYAtwBnANcASQBIAEcARgBGAEcASQBIALcAYwBjAEcASABjALcAuwC7ALoAYwBjALoAvAC6AHYBvAC8AHYBQAE+AbwAQAFjALwAZABkAEcAYwA/AbwAPgFkALwAPwE+ATwBPwFkAD8BWwBkAFsARwBbAD8BPAE7ATwBPgFHAFsAWQA8ATsBLQEtATsBPQFbADwBWABYADwBLQFYAFkAWwBZAEkARwA9ASwBLQEtASwBWABrASwBPQEsAWsBEAAQAGsBNQE0ARAANQEQABMALAESABAANAE0ATgBEgASADgBUABQAE8AEgASABEAEAASAE8AEQAQABEAEwBPAFEAEQARAFEAFAARABQAEwAUAFEAVQBVAFEAVAATABQAFQAUAGAAFQBVAGAAFABhABMAFQBgAGEAFQAsARMAqwCrABMAYQBYACwBqwBYAKsAWgBaAKsAYQBaAFkAWABZAFoAXgBeAEkAWQBaAGEAXQBeAFoAXQBdAGEAYgBiAGEAYABJAF4ArQBnAEkArQBeAF0AXACtAF4AXACyAGcArQCtAFwAsgCyAGkAZwCpAGkAsgCyAFwAqQCpAGsAaQBcAF0AXwBdAGIAXwBcAF8AqQBfAGIArACsAGIAYACpAF8AsABfAKwAsACqAGsAqQCpALAArgCpAK4AqgCwAKwArwCwAK8ArgCuAK8AsQCuALEAqgCqAGwAawCqALEAbABrAGwAbQBtAGwAAQBsALEAAQCxAK8AAQCvAKwAAQABAKwARQBFAKwAYAAEAAEARQADAAEABAAAAAEAAwAAAAMACwALALYAAAALALUAtgALAAMACAADAAQACAAJALUACwAIAAkACwAJALkAtQAIAAQABwBXALkACQAMAAgABwAzAbkAVwBwAbkAMwE6AXABMwF1AXABOgEzATkBOgEyATkBMwEzAVcAMgE5ATIBLwEvATIBMQEyAVcAVgAJAFYAVwAyAQ8AMQFWAA8AMgEuAS8BMQEPAC4BMQEwAS8BLgEwAS4BNgE2AS4BNwEuAU4ANwEKAFYACQBWAAoADwAKAAkACAAKAAgADAAPAAoADAANAC4BDwANAE4ALgEMAA0ADwANAA4ATgAOAA0ADABOAA4ATQAOAAwABQAFAE0ADgAFAAwABwBMAE0ABQAEAAUABwAFAEoATAAGAAUABAAGAEoABQAGAAQARAAGAEQASgBKAEQASwBEAFIASwBEAAQARQAYAFIARABFABsARAAbABgARAAWAFIAGABTAFIAFgBTABYAVABUABYAVQAdAFUAFgAYABcAFgAXAB0AFgA0ABcAGAAbADQAGAAtABcANAA0ABsALQAeABcALQAXAB4AHQAdADgAVQAsAB4ALQAtABsAGQAtABkALABVADgAIgA4AB0AMgAyACIAOABgAFUAIgAyAB0AHwAdAB4AHwAyAB8AMQAeAD0AHwA9AB4ALAAfAD0AMwAxAB8AMwAsAEAAPQA9AEAAMwBAACwAKgAzAEAAQQBBADEAMwAqAEEAQAAxACEAMgAhACIAMgBBACgAMQAoAEEAKgAqACwALgAxACgAPgA+ACEAMQAsABkALgAoACsAPgAqACkAKAAoACkAKwA8ACoALgAZADwALgApACoAPAAcADwAGQA5ACkAPAA8ABwAOQAZABoAHAAbABoAGQBFABoAGwAcABoALwA5ABwALwBFADAAGgAvABoAMABFACQAMAAwACQALwBFAGAAJAAvACcAOQAvACQAJwBDACkAOQApAEMAKwA5ACcAOgBDADkAOgA6AEIAQwArAEMAQgAnAD8AOgA/AEIAOgBCADUAKwA1AEIAPwAlAD8AJwAkACUAJwA/ACUANQArADUANwA+ACsANwAjAD4ANwA1ACMANwAhAD4AIwA1ACUANgA2ACMANQAmACUAJAAlACYANgBgACYAJAA2ACYAOwBgADsAJgA2ACAAIwAgACEAIwA7ACAANgBgACAAOwAiACEAIABgACIAIABxAHAAbwBvAHAAcgByAIkAbwBzAHAAcQB0AHAAcwBvAMMAcQDDAMUAcQBxAMUAcwDEAMMAbwDGAHMAxQCKAMQAbwBvAIkAigDQAMQAigB1AHQAcwB1AHMAxgB4AHQAdQB1AHYAeADGAHcAdQB3AHYAdQDHAHcAxgB3AHoAdgDRAHcAxwB8AHoAdwB8AHcA0QB5AHoAfAB8ANEAeQB7AHoAeQB5ANEA1QAeAXsAeQDVAB4BeQAjAXsAHgEfAR4B1QD1ACMBHgEfAfUAHgH4ACMB9QAQAfUAHwH1APYA+AAPAfUAEAH3APYA9QD3APUADwH2APcA+wD8APcADwH7APcA/AAZAfwADwH8AOcA+wDmAPwAGQHmAOcA/AAFAeYAGQHnAOYA5QDoAOYABQHlAOYA6AAGAegABQHoAP8A5QAXAegABgH/AOgAFwF/AH4AfQB9AIEAfwB9AH4AgAB+ANIAgACAAMkAfQB9AMkAywCAANIAyADIAMkAgAAhAcgA0gDKAMkAyAAiAcgAIQEiAcoAyAAlAcoAIgH0ACIBIQEiAQwBJQHyACIB9ADyAAwBIgHxAPIA9ADyAAsBDAHzAPIA8QDzAAsB8gDxAPkA8wDzAPoACwHzAPkA+gD6ABIBCwHwAPoA+QDuABIB+gDuAPoA8AASAe4ABAHtAO4A8AAEAe4A7wDvAO4A7QAEAe8AAwHtAAIB7wACAQMB7wAYAQMBAgGCAIEAfQDLAIIAfQDMAIIAywDNAIIAzACDAIEAggCDAIIAzQCEAIEAgwCJAYMAzQBPAYQAgwBPAYMAiQFSAYQATwGJAYcBTwFPAVABUgFRAVABTwFPAYcBUQFRAYwBUAFRAYcBhgGGAYwBUQGGAYcBiAGMAYYB2AGGAYgB2QHYAYYB2QHZAYgB3wHYAdkBqgHfAcQB2QGqAdkBqQHZAcQBqQGqAakBqAHEAcMBqQGoAakBqwGpAcMBqwGrAbABqAGxAasBwwGxAbABqwHDAcsBsQGwAbEBpgGxAcsBpQGmAbEBpQG7AaUBywGmAaUBpAGnAaUBuwGkAaUBpwGnAbsBugG5AaQBpwGnAboBuQG5AboB0QGHAIYAhQCHAFMBhgCFAIYAiACIAIkAhQCKAIkAiACIANAAigDOANAAiACGAM4AiADPAM4AhgCGAIoBzwBUAYoBhgCGAFMBVAFUAYIBigFTAUEBVAFBAYIBVAFDAUEBUwFBAYEBggFDAUIBQQFEAYEBQQFBAUIBRAFEAYMBgQFEAUIBRQFFAYMBRAFFAUIBRgGDAUUBhAFFAUYBRwGEAUUBRwFHAUYBSQFJAUgBRwFHAUoBhAFHAUgBSgGEAUoBhQFIAUwBSgGFAUoBiwFKAUwBTQGLAUoBTQFNAUwBSwFLAYsBTQFLAUwBTgGPAYsBSwFLAU4B1gFLAdYBjwHWAU4B2gGPAdYB1wHWAdoBrAHWAawB1wGsAdoBrgHXAawByQGuAa0BrAHJAawByAGsAa0BrwHIAawBrwGyAa8BrQGvAbMByAGzAa8BsgHIAbMB0gGyAZ8BswHSAbMBnQGzAZ8BnQHSAZ0BvAGcAZ0BnwG8AZ0BngGeAZ0BnAGeAb0BvAG2AZ4BnAG9AZ4B0AHQAZ4BtgGNAIwAiwCLAIwAjgCPAI0AiwCMAKcAjgCQAI0AjwCOAKcApQCnAKYApQClAKYAqACUAJAAjwCSAJAAlACRAJIAlACTAJIAkQCXAJMAkQCVAJMAlwCXAJYAlQCVAJYAmACYAJYAnACYAJwAJwEnASgBmACcAJoAJwEpASgBJwGZAJoAnAAoASkBKgGbAJoAmQAqASkBKwGdAJsAmQD+ACoBKwGeAJsAnQCfAJ4AnQCgAJ4AnwD9ACoB/gDkAP0A/gDiAP0A5ADhAOIA5ADjAOIA4QCjAKIAoQChAKIApACkAKIAaQFpAaIAagFpAWoBVwFXAWoBVgFXAVYBVQFVAVYBWAFVAVgBWQFZAVgBWgFZAVoBXQFdAVoBXAFdAVwBWwFbAVwBXgFbAV4BYgFiAV4BXwFfAWABYgFhAWABXwFgAWEBZgFmAWEB4gFhAeMB4gFjAWYB4gHiAeMB5AFjAWQBZgHnAeQB4wFlAWQBYwFlAWcBZAFoAWcBZQHoAeQB5wHoAecBtQG1AecBtAG0AZoBtQGZAZoBtAGaAZkBmAGYAZkBmwHfAN4A3QAVAd8A3QAWAd8AFQHdAN4A4ADeAAAB4AAIAQAB3gAIAekAAAHgAAABAQHgAAEBBwEHAQEBGgEBAQAB7ADsAAAB6QAaAQEB7ADpAOoA7AAaAewAFAEUAewA6gBuAW0BbAFsAW0BbwF/AW4BbAGAAW4BfwF/AX4BgAGAAX4BfAF7AXwBfgF9AXwBewF4AX0BewF5AX0BeAF5AXgBdwF3AXgBegF3AXoB4AHgAXoB4QHhAeUB4AHmAeUB4QFzAXIBcQFxAXIBdAGNAXIBcwGOAXIBjQHbAY4BjQHeAY4B2wHbAdwB3gHdAdwB2wGSAZEBkAHBAcABkgGSAcABwgHBAZIBxgHGAZIBkAHKAZIBwgGRAZIBygHGAZABxQHKAdUBkQHFAZABxwGQAZMBxwGQAZEBkwHHAZMBzAGRAdUBogGRAaIBkwHVAdQBogGTAaABzAGTAaIBoAHMAaABzQGiAdQBoQGiAaEBoAG/AaEB1AGgAaMBzQGgAaEBowHNAaMB0wG3AaEBvwGhAbcBowG3Ab8BlAG4AdMBowGjAbcBuAG+AdMBuAG4AZcBvgG3AZcBuAGUAZcBtwGUAZUBlwGWAZUBlAGWAc4BlQHPAc4BlgHrAeoB6QHqAfoB6QHpAQwC6wHpAQ4CDAL7AQ4C6QH6AfsB6QENAgwCDgIOAvsBGQIZAhgCDgIOAhgCDQIaAhgCGQKRAhgCGgIZAu8BGgIZAvsB7wEaAu8B7QGRAg8CGAIYAg8CDQIWAg8CkQIWAhUCDwLsAe0B7wHuAe0B7AH7AfwB7wHvAfwB7AH8AfsB+gEkAu4B7AH8ASMC7AH8AfoBIwLsASMCJAIqAu4BJAIkAjICKgIqAjICkgIkAjECMgIjAjECJAIjAh4CMQIjAvoBHgIxAh4CKwL6AR0CHgIeAh0CKwIrAh0CLAIdAjQCLALqAR0C+gEmAjQCHQLqASYCHQImAiICNAI0AiICMAIiAi8CMAIEAiYC6gEiAiYC9AH0ASYCBALqAfkBBAIEAvkB9AEhAi8CIgL0ASECIgIhAjMCLwL1ASEC9AElAjMCIQL1ASUCIQIlAiACMwIzAiACLgIgAi0CLgIgAiUC8gEfAi0CIALyAR8CIAIfAjUCLQLyASUCAgICAiUC9QECAgEC8gH1AQECAgLyAQEC8QH2AfUB9AH0AfkB9gEDAgEC9QH2AQMC9QEDAmECAQJhAvEBAQL2ARcCAwL2AfkBFwJeAmECAwIDAhcCXgJeAm4CYQJqAm4CXgJuAl0CYQJdAvEBYQJpAl0CbgJpAmgCXQJfAmoCXgJeAhcCXwJrAmoCXwJrAl8CbwJdAmgCXAJdAlwC8QFoAnACXAJvAl8CYgJfAhcCYgJZAm8CYgJnAm8CWQJZAmYCZwJiAhcC9wEXAvkB9wFZAmIC+AH4AWIC9wFYAmYCWQJZAvgBWAJmAlgCbALrAfcB+QH4AfcB6wHrAfkB6gFYAvgBVgJWAvgBGwL4AesBGwJWAmACWAJsAlgCYAL+AWACVgIbAv4BVgJaAmwCYAJtAmwCWgJaApQCbQJbApQCWgJaAlcCWwJaAmAC/wH/AVcCWgL/AWAC/gH9AVcC/wH/Af4B/QEcAlcC/QH9ARUCHAL9Af4BAAIAAv4BGwIRAhUC/QEAAhEC/QEPAhUCEQIQAhECAAIRAhACDwIAAhsCEAIQAhsCEwIbAusBEwIPAhACEgITAhICEAINAg8CEgIUAhMC6wEUAhICEwISAgsCDQIUAgsCEgIUAusBCwILAgwCDQLrAQwCCwLyAfEB8AHwAR8C8gHwAfEB8wHxAVwC8wHwAScCHwInAjUCHwInAigCNQI1AigCNgIFAicC8AHwAfMBBQIoAicCCAIIAicCBQIIAikCKAIJAikCCAIIAgYCCQIFAgYCCAIJAgYCCgIFAvMBBwIHAgYCBQIGAmUCCgLzAWMCBwJjAgYCBwJcAmMC8wFcAnACYwJkAgYCYwJkAmUCBgJwAmQCYwJlAmQCcgJxAmQCcAJyAmQCcQI5AjgCNwI3AjgCOgI3Aj4COQJUAjkCPgJKAj4CNwJVAlQCPgJVAj4CUwJTAj4CUgJKAkkCPgJSAj4CPAI+AkkCOwI7AjwCPgI9AjwCOwJJAksCOwI9AjsCPwI/AjsCQAI7AksCQAI/AkACQQJLAkICQAJBAkACQgJMAkICSwJDAkECQgJMAkMCQgJEAkECQwJNAkMCTAJFAkQCQwJNAkUCQwJGAkQCRQJOAkUCTQJFAkcCRgJOAkgCRQJIAkcCRQJPAkgCTgJHAkgCkwJQAkgCTwKTAkgCUQJRAkgCUAJ1AnQCcwJ1AosCdAKMAosCdQJ0AncCcwJ1ApACjAKPApACdQKOAo8CdQKOAnUCjQKNAnUChAJ1AoMChAJzAoMCdQKDAnMChQJzAncCdgKFAnMCdgJ2AncCeAJ4AnkCdgJ2AnoChQJ2AnkCegKFAnoChgJ7AnoCeQJ6AnwChgJ8AnoCewKGAnwChwJ9AnwCewJ8An4ChwJ+AnwCfQKHAn4CiAJ9An8CfgJ+AoACiAJ+An8CgAKIAoACiQKAAooCiQKBAooCgAJ/AoECgAKCAoECfwKXApYClQKVApYCmAKYAqUClQKlAqQClQKlAqMCpAKjAqICpAKjAp8CogKfAqACogKhAqACnwKbApoCmQKbAp0CmgKeAp0CmwKZApoCnAKcAswCmQKZAswCzQLMAs4CzQLNAs4CzwKoAqcCpgKoArACpwKxArACqAKmAqcCqQKmAqkCqgKqAqkCqwKrAsYCqgKqAsYCxALGAsUCxALEAsUCxwLHAsUC8wLzAsUC9ALzAvQC2wLbAvQC3ALcAtkC2wLbAtkC1wLZAtgC1wLXAtgC2gLYAuEC2gLaAuEC4gKuAq0CrAKsAq0CrwKuAr0CrQK8Ar0CrgK8ArsCvQK6ArsCvAK6ArkCuwK2ArkCugK2ArcCuQK4ArcCtgK0ArMCsgKyArMCtQK0AsMCswLCAsMCtALCAsECwwK+AsECwgK+Ar8CwQLAAr8CvgLvAr8CwALwAr8C7wLxAvAC7wLyAvAC8QLmAvIC8QLkAvIC5gLjAuQC5gLlAuQC4wLKAskCyALIAskCywLVAsoCyALWAtUCyALUAtUC1gLSAtQC1gLQAtQC0gLSAtEC0ALQAtEC0wLfAt4C3QLdAt4C4ALeAu4C4ALgAu4C7QLuAuwC7QLtAuwC6wLsAukC6wLrAukC5wLpAugC5wLnAugC6gL3AvYC9QL3AlQD9gJRA1QD9wJSA1ED9wJUA1MD9gJSA/cCWANYA/cC9QL1AlkDWAP2AlMDVQP2AlUD9QJaA1kD9QJVA1oD9QJaA1cDWQNVA1cDWgNZA1cDVgNGA1UDUwNXA08DVgNVA08DVwNWA08DTQNHA1UDRgNVA0cDTwNPA04DTQNHA04DTwNNA04DUANOA0oDUANHA0wDTgNMA0oDTgNHA0YDRQNHA0UDTANFA0YDSAOrA0UDSAOpA0UDqwNFA6kDTAOrA6oDqQNJA0oDTANMA6kDSQNLA0oDSQOpA6oDrAOpA6wDSQOuA0sDSQNJA6wDrgOvA0sDrgOvA64DrQOtA64DsAOuA6wDsAOtA7ADtgOqA7QDrAOsA7QDsAOzA7QDqgO2A7ADtwOwA7QDtwO2A7cDuQO3A7QDugO5A7cDugO0A7MDZgNmA7MDtQO6A7QDZANkA7kDugO0A2YDZAO4A7kDZANmA7UDZQNmA2UDZANkA2UDuANlA7UDsgO4A2UDsQOyA7EDZQP6AvkC+AL5AvoCeQN5A/oCeAN5A3gDdwN3A3gDegOVA/kCeQN3A5UDeQOYA5UDdwOYA3cDnAN3A3oDfAOcA3cDfAN8A3oDfQOcA3wDmwN9A3YDfAObA3wDdQN8A3YDdQN1A50DmwN2A3QDdQNzA50DdQN1A3QDcwN0A2sDcwNzA5kDnQNzA2sDbgNuA5kDcwNrA2wDbgNsA5kDbgNtA2wDawNtA28DbANyA5kDbANsA28DcgOaA5kDcgNvA3ADcgNyA3ADmgNxA3ADbwOaA3ADkwNxA3sDcANwA5QDkwNwA3sDaANoA5QDcAO8A2gDewO7A5QDaANqA2gDvAO7A2gDaQNnA2gDagNpA2gDZwP4AvkC+wJjA/sC+QL5ApUDYwP7Ag4D+AL4Ag4DDANjA5UDlgMOAw0DDAMMAw0DDwP7Ai4DDgMOAy4DDQMNAy4DMQM1Aw0DMQMtAy4D+wItA/sCYwMvAy4DLQMNAxEDDwMRAw0DNQMPAxEDEgM0AxEDNQMSAxEDCwMKAxEDNAMLAxEDCgM0AzYDCgMLAwoDCQMKAzYDCAMJAwoDCAMJAwgDAQM2AzIDCAMBAwgDAwMIAzIDAwMAAwEDAwMyAwADAwMCAwEDAAMCAwADBQMAAzIDBwMFAwADBwMHAzIDMwMEAwUDBwMzAwQDBwMGAwUDBAMrAwQDMwMEAxADBgMsAwQDKwP9AhADBAMsA/0CBAP9AlwDEAP9AiwDWwP+AlwD/QL9AlsD/wL+Av0C/AL8Av0C/wIVAxQDEwMUAxUDNwM3AxUDXwM3AzgDFAM5AzgDNwNiAzgDOQNhA2IDOQNgA2EDOQMXA2ADOQMXAzkDFgMYAxcDFgMbAxoDGQOXAxsDGQMZA5YDlwOhAxsDlwNjA5YDGQOhA4QDGwOEAxoDGwOiA4QDoQOoA4QDogMZAxwDYwMZAxoDHANjAxwDLQMcAy8DLQMwAy8DHAMcAxoDMAMwAxoDOgM7AzoDGgM7AxoDhAM8AzoDOwM8AzsDQwNDAzsDRANdAzsDhANEAzsDXQNdA4QDqANCA0MDRANdA0IDRANBA0MDQgNdA6gDXgNeA0IDXQNeA6gDpwOnA6MDXgOjA0IDXgOlA6MDpwNCAz0DQQM9A0IDowOlA6QDowNBAz0DQAM9Az4DQAOjA6QDpgOmAz0DowOkAz4DpgM/Az4DPQOmAz4DPwM/Az0DpgMfAx4DHQMdAx4DIAMdAyoDHwMpAyoDHQMpAyQDKgMhAyQDKQMhAyIDJAMjAyIDIQMjAycDIgMiAycDJQMnAyYDJQMlAyYDKAMoAyYDiQOJAyYDigOKA48DiQOQA48DigOQA4sDjwONA4sDkAONA4wDiwOLA4wDjgOMA5EDjgOOA5EDkgORA4YDkgOSA4YDhwOHA4YDhQOFA4YDiAOAA38DfgOAA54DfwN/A54DvQOAA58DngOeA58DoAOfA8ADoAPAA78DoAO/A74DoAO+A4MDoAOgA4MDgQODA4IDgQPDA8IDwQPBA8IDxAMCBMIDwwPCAxQExAPEAxQEFgQSBBYEFAQQBBYEEgQVBBQEwgMUBBUEEgQSBBEEEAQQBBEEEwQSBBUEGAQVBB0EGAQdBBUEwgMXBBIEGAQRBBIEFwQYBB0EGwQbBBcEGAQcBB0EwgMdBBwEGwQZBBwEwgMbBBwEHgQcBBkEHgQeBBcEGwQeBAUEFwQeBBkEBQTCA/QDGQT0A8IDAgQZBAoEBQQKBBkEBwQZBPQDBwQFBAoEBAQXBAUEAwQFBAQEAwQKBAgEBAQHBAgECgQEBAgECwQJBAgEBwQEBAsEBgQDBAQEBgQGBAsEDAQJBAcEAQQMBPcDBgT2A/cDDAQDBAYEGgQaBAYE9wP3A/YD9QP1A/YD+AP3A/UDIQQlBCEE9QMmBCEEJQQiBCEEJgQgBCEEIgT3Aw4EGgQhBA4E9wMNBCEEIAQNBA4EIQQgBCQEDQQNBCQEIwQjBA8EDQQPBA4EDQQPBBMEDgQOBBMEEQQOBB8EGgQOBBEEHwQfBAMEGgQfBBEEFwQXBAMEHwTHA8YDxQPHA+MDxgPGA/wDxQPFA/wD/QP+A8UD/QPzA/wDxgP7A/wD8wPzA/kD+wP6A/kD8wPzAwIE+gP0AwIE8wPGA8sD8wPjA8sDxgPLA/QD8wPdA8sD4wPjA8cD3QPJA/QDywPIA8sD3QPIA8kDywPfA/QDyQPUA/QD3wPfA8kD3gPeA9QD3wPeA8kDygPKA8kDyAMHBPQD1APeA8oD6APIA+sDygPoA8oD6wPcA+sDyAPcA8gD2wPbA8gD3QPcA9kD6wPcA9sD2QPdA8wD2wPdA8cDzAPHA80DzAPNA8cDxQPbA8wD7APvA9sD7APZA9sD7wPOA+wDzAPMA80DzgPsA+ED7wPhA+wDzgPvA/AD2QPvA+ED8APgA/AD4QPhA84D4APZA/AD2APgA9gD8APZA9gD1wPrA9kD1wPrA9cD6APXA9gD2gPgA84D4gPOA80D4gPtA9gD4APtA9oD2APiA9AD4APgA9AD7QPiA80D5wPnA80D/wP/A80DxQPnA9ID4gPiA9ID0APnA/8D0gP/A8UD/gP+AwAE/wP/AwAEAQQBBAcE/wP/AwcE0gPPA9AD0gPSAwcEzwPRA9ADzwPRA+0D0APPAwcE6gPlA+0D0QPlA9oD7QPRA88D5gPmA88D6gPlA9ED5APkA9ED5gPlA+QD2gPqAwcE1QPqA9UD5gPVAwcE1APmA9UD0wPVA9QD0wPmA9MD5APTA9QD1gPWA9QD3gPoA9YD3gPWA+4D0wPkA9MD7gPpA9YD6APpA+4D1gPxA+QD7gPuA+kD8QPaA+QD8QPoA/ID6QPxA+kD8gPxA/ID2gPoA9cD8gPaA/ID1wMpBCgEJwQ0BCkEJwRGBCcEKARGBEgEJwQnBDUENAQnBEgENQRTBDUESARJBDUEUwRIBFIEUwRJBDYENQQ0BDUENgRKBDYESQRHBFIESARIBEYERwRHBEsEUgRKBFsENgRbBDQENgRcBFsESgRcBGgEWwRpBGgEXARoBFYEWwRWBDQEWwRiBFYEaARWBFUENARWBGIEVQRVBGIEYwRjBGsEVQQ0BFUEKQRVBGsEXgRVBF4EKQRrBFoEXgRnBFoEawRnBGYEWgQpBF4EPgQuBF4EWgQ+BF4ELgQyBCkEPgQuBDIEPgRaBGYEWQRaBFkELgRmBGoEWQQuBFkEMARZBGoEXQRZBF0EMARqBFgEXQRlBFgEagRlBGQEWAQtBF0EWARYBGQEVwRYBFcELQRkBGwEVwQ8BF0ELQQwBF0EPAQtBDsEPAQ8BDsEMAQrBDsELQQtBFcEKgQqBCsELQRXBGwEXwRXBF8EKgRsBGAEXwRtBGAEbARBBF8EYARgBGEEQQRBBGEEQwQ/BF8EQQQqBF8EPwRDBEAEQQRBBEAEPwREBEAEQwREBJgEQAQ/BEAEQgQ/BCwEKgRCBCwEPwQsBCsEKgRCBEAElgRCBJYELARABJgElwSWBEAElwSlBJcEmASkBJcEpQSjBJcEpASWBJcEowQsBJYEjgSWBKMEjgQsBI4EKwSOBKMEmwSOBJsEjwQrBI4EjwSPBJsEnAShBI8EnASUBCsEjwSUBI8EoQQ7BCsElASUBKEEkAQ7BJQEPQQ9BJQEkASQBKEEnQQwBDsEPQSQBJ0EkQSRBJ0EngSiBJEEngSRBFEEkASQBFEEPQQ9BC8EMARRBC8EPQQwBC8ELgQvBDIELgRRBDIELwSVBJEEogSVBFEEkQSVBKIEjQSNBKIEmgSZBI0EmgQxBFEElQQxBDIEUQQzBJUEjQQxBJUEMwSMBI0EmQSNBIwEMwSfBIwEmQQyBDEEKAQoBDEEMwQoBCkEMgQzBIwEiwSSBIwEnwSMBJIEiwSSBJ8EkwSTBJ8EoAQ6BJIEkwQzBIsEVAQoBDMEVASLBJIEOAQ4BJIEOgSLBDgEVAQ3BDgEOgQ5BDgENwRUBDgEOQQ3BE4EOQQ5BE4ETARMBFQEOQRLBEwETgRQBFQETAQoBFQEUARNBEwESwRMBE0EUARNBEsERwRQBE8EKARQBE0ETwQoBE8ERQRNBEUETwRHBEUETQRGBCgERQRHBEYERQRwBG8EbgRuBG8EcQRxBHQEbgRuBHQEgQRxBIkEdASJBIoEdAR0BIoEiASHBHQEiAR0BIAEgQRzBHQEhwRyBIAEdAR0BHMEcgRyBHMEdQRyBIIEgAR2BHIEdQR3BHIEdgR3BIIEcgR4BHcEdgR3BHkEggR5BHcEeASCBHkEgwR5BHgEegR5BHoEgwR6BHgEewSDBHoEhAR6BHsEfAR6BHwEhAR8BHsEfQR9BH4EfASEBHwEhQR8BH4EfwR8BH8EhQSFBH8EhgSoBKcEpgSoBLsEpwSnBLsEvASqBKgEpgTABKcEvATABL8EpwS/BL4EpwS9BKcEvgS1BKcEvQS1BLQEpwSnBLQEpgS2BKYEtASpBKoEpgSpBKYEtgSrBKoEqQSpBKwEqwS2BK0EqQStBKwEqQS3BK0EtgSsBK0ErgS3BK8ErQSuBK0ErwS4BK8EtwSuBK8EsAS4BLEErwSwBK8EsQSxBLIEsAS5BLEEuASzBLIEsQS5BLMEsQS6BLMEuQQCAAEAAAADAAEAAgABABMAAAATAAEAEgAGAAUABAAFAAgABAAEAAgABwAFAAYADAAGAA0ADAALAAoACQBUAAoACwALAFUAVABWAFUACwBZAFUAVgAQAA8ADgBcAA4ADwAQABEADwAOABgAEAAQABcAEQAOAB8AGAAXAD0AEQARAD0APAA9AD8APAA8AD8APgAfACIAGAAiAB8AIAAhACAAHwAgACQAIgAiACQAIwAvACMAJAAwACMALwAWABUAFABfABUAFgAWAF4AXwBfAF4AXQAbABoAGQAmABkAGgA7ABoAGwBAADsAGwBAABsAWgBaAEEAQABbAEEAWgBBAB4AQAAlADsAQABAAB4AJQA7ACUAHAAcACUAHgBYADsAHAAeAB0AHAApACgAJwAqACgAKQAnACsAKQAsACsAJwArACwALgAuACwALQA3AC4ALQA4AC4ANwA3ADkAOAA6ADkANwAzADIAMQA0ADIAMwA1ADIANAA2ADIANQBEAEMAQgBFAEQAQgBCAEYARQBHAEYAQgBGAEcASQBJAEcASABMAEsASgBXAEwASgBNAEsATABLAE4ASgBPAE4ASwBQAE4ATwBRAE4AUABQAFIAUQBTAFIAUABiAGEAYABiAGAAvwBtAGAAYQBtAGEAcABlAGQAYwBmAGQAZQBvAGQAZgBkAG8AbgBpAGgAZwBoALcAZwC3AGgAuAC4ALkAtwC6ALkAuABsAGsAagBsALMAawCzALAAawBrALAArgCwAK8ArgBzAHIAcQBxALYAcwCgAHIAcwCsAHEAcgCfAHIAoAB8AHEArACgAJcAnwCZAJcAoACZAJgAlwCaAJgAmQB7AHwArAB8AHsAegB6AH4AfAB7AIQAegCGAIQAewCGAIUAhACHAIUAhgB2AHUAdAB0AH8AdgB2AJYAdQCWAKQAdQB1AKQAsgCkAKMAsgCyAKMAsQCkAHgAowCWAH0ApAB9AHgApAB9AJYAdwB9AHcAeACWAK0AdwB5AHgAdwCCAIEAgACBAI8AgACDAIEAggCAAI8AjgCPAI0AjgCOAI0AjACCAJIAgwCTAJIAggCUAJIAkwCVAJIAlACKAIkAiACLAIkAigCJAJAAiACRAJAAiQCdAJwAmwC0AJsAnAC1ALQAnACeAJwAnQChAJ4AnQCiAJ4AoQCnAKYApQCoAKYApwCnAKsAqACpAKYAqACqAKYAqQCpALwAqgC7ALwAqQC9ALwAuwC+ALwAvQA="
+          }
+        }
+      },
+      "resourceVersion": 3,
+      "saveDateTime": "1048576",
+      "surfaceAreaPerAxis": {
+        "$type": "Vector3",
+        "X": 0.0163206309,
+        "Y": 0.00920246262,
+        "Z": 0.00455767848
+      },
+      "useRayTracingShadowLODBias": 0
+    },
+    "EmbeddedFiles": []
+  }
+}

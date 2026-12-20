@@ -473,6 +473,10 @@ public class SantaSystem extends ScriptableSystem {
             this.m_tickCount = 0;
             this.ScheduleNextTick(0.25);
         }
+        // Compatibilidad retroactiva v1.1.0: partidas completadas en v1.0.0 reciben el arsenal navideño una sola vez
+        if this.GetCurrentStage() >= 90 && this.GetFact(n"santa_v2077_arsenal_v110_granted") == 0 {
+            this.GrantHolidayArsenalv110();
+        }
     }
 
     public final func SetDialogWidgetController(ctrl: wref<dialogWidgetGameController>) -> Void {
@@ -2415,7 +2419,9 @@ public class SantaSystem extends ScriptableSystem {
         } else if act == 6 {
             this.GrantMoney(8000);
             this.GiveItemDelayed(t"Items.SantaV2077_Shard_RewardSummary", 1, 0.50);
-            this.ShowToast(this.GetLoc(n"santa_hud_paid_a", "Recibidos 8.000 €$. Final A: Desenchufar el Milagro."));
+            this.GiveItemDelayed(t"Items.SantaV2077_CandyCaneSMG", 1, 0.90);
+            this.SetFact(n"santa_v2077_arsenal_v110_granted", 1);
+            this.ShowToast(this.GetLoc(n"santa_hud_paid_a", "Recibidos 8.000 €$, Bastón de Caramelo. Final A: Desenchufar el Milagro."));
             this.ShowRewardCard(1);
             this.ActivateStage(91, true);
         } else if act == 7 {
@@ -2423,15 +2429,53 @@ public class SantaSystem extends ScriptableSystem {
             this.GiveItemDelayed(t"Items.SantaV2077_Shard_NiceCert", 1, 0.45);
             this.GiveItemDelayed(t"Items.SantaV2077_Shard_RewardSummary", 1, 0.80);
             this.GiveItemDelayed(t"Items.SantaV2077_TacticalCoal", 1, 1.15);
-            this.ShowToast(this.GetLoc(n"santa_hud_paid_b", "Recibidos 4.000 €$, Certificado y El Carbón Táctico. Final B: Espíritu Libre."));
+            this.GiveItemDelayed(t"Items.SantaV2077_CandyCaneSMG", 1, 1.45);
+            this.GiveItemDelayed(t"Items.SantaV2077_TreeLMG", 1, 1.75);
+            this.SetFact(n"santa_v2077_arsenal_v110_granted", 1);
+            this.ShowToast(this.GetLoc(n"santa_hud_paid_b", "Recibidos 4.000 €$, Certificado y Arsenal Navideño Completo (3 armas). Final B."));
             this.ShowRewardCard(2);
             this.ActivateStage(92, true);
         } else if act == 8 {
             this.GrantMoney(12000);
             this.GiveItemDelayed(t"Items.SantaV2077_Shard_RewardSummary", 1, 0.50);
-            this.ShowToast(this.GetLoc(n"santa_hud_paid_c", "Recibidos 12.000 €$. Final C: Liquidación de Activos."));
+            this.GiveItemDelayed(t"Items.SantaV2077_TreeLMG", 1, 0.90);
+            this.SetFact(n"santa_v2077_arsenal_v110_granted", 1);
+            this.ShowToast(this.GetLoc(n"santa_hud_paid_c", "Recibidos 12.000 €$ y Árbol de Navidad-2077. Final C: Liquidación de Activos."));
             this.ShowRewardCard(3);
             this.ActivateStage(93, true);
+        }
+    }
+
+    public final func GrantHolidayArsenalv110() -> Void {
+        let game: GameInstance = this.GetGameInstance();
+        let player: ref<PlayerPuppet> = GetPlayer(game);
+        let ts: ref<TransactionSystem> = GameInstance.GetTransactionSystem(game);
+        if !IsDefined(player) || !IsDefined(ts) { return; }
+
+        let granted: Int32 = 0;
+        let coalID: ItemID = ItemID.FromTDBID(t"Items.SantaV2077_TacticalCoal");
+        let caneID: ItemID = ItemID.FromTDBID(t"Items.SantaV2077_CandyCaneSMG");
+        let treeID: ItemID = ItemID.FromTDBID(t"Items.SantaV2077_TreeLMG");
+
+        if !ts.HasItem(player, coalID) {
+            this.GiveItemDelayed(t"Items.SantaV2077_TacticalCoal", 1, 0.35);
+            granted += 1;
+        }
+        if !ts.HasItem(player, caneID) {
+            this.GiveItemDelayed(t"Items.SantaV2077_CandyCaneSMG", 1, 0.70);
+            granted += 1;
+        }
+        if !ts.HasItem(player, treeID) {
+            this.GiveItemDelayed(t"Items.SantaV2077_TreeLMG", 1, 1.05);
+            granted += 1;
+        }
+
+        this.SetFact(n"santa_v2077_arsenal_v110_granted", 1);
+        SantaAudioBridge.PlaySfx(game, n"santa_sfx_cascabel", player.GetEntityID());
+        if granted > 0 {
+            this.ShowToast("¡Arsenal Navideño v1.1.0 entregado! (Carbón Táctico, Bastón de Caramelo, Árbol-2077)");
+        } else {
+            this.ShowToast("Ya tienes las 3 armas navideñas de S.A.N.T.A. v2.077 en tu inventario.");
         }
     }
 
@@ -2516,11 +2560,11 @@ public class SantaSystem extends ScriptableSystem {
 
         let bodyTxt: String = "";
         if endingKind == 1 {
-            bodyTxt = this.GetLoc(n"santa_rew_a_body", "FINAL A: +8.000 €$ | Nicolás libre.");
+            bodyTxt = this.GetLoc(n"santa_rew_a_body", "FINAL A: +8.000 €$ | Nicolás libre | Bastón de Caramelo (SMG Icónico).");
         } else if endingKind == 2 {
-            bodyTxt = this.GetLoc(n"santa_rew_b_body", "FINAL B: +4.000 €$ | El Carbón Táctico (+28 Térmico, +18% Crítico, -15% Recarga).");
+            bodyTxt = this.GetLoc(n"santa_rew_b_body", "FINAL B: +4.000 €$ | Arsenal Completo: Carbón Táctico + Bastón de Caramelo + Árbol-2077.");
         } else {
-            bodyTxt = this.GetLoc(n"santa_rew_c_body", "FINAL C: +12.000 €$ | Chip transferido.");
+            bodyTxt = this.GetLoc(n"santa_rew_c_body", "FINAL C: +12.000 €$ | Chip transferido | Árbol de Navidad-2077 (LMG Icónica).");
         }
         if IsDefined(this.m_rewardCardTitle) {
             this.m_rewardCardTitle.SetText(this.GetLoc(n"santa_rew_title", "RECOMPENSAS — S.A.N.T.A. v2.077"));

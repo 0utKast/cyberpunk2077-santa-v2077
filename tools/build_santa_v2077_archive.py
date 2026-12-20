@@ -263,11 +263,11 @@ def build_loc_dicts() -> tuple[dict[str, str], dict[str, str]]:
         ),
         "santa_shard_rewards_name": "Ficha de Recompensas — Caso Noel",
         "santa_shard_rewards_desc": (
-            "RESUMEN DE RECOMPENSAS DE S.A.N.T.A. v2.077:\n"
-            "• Final A (Borrar chip): +8.000 €$ y Nicolás libre.\n"
-            "• Final B (Separar chip): +4.000 €$, Certificado Oficial y pistola icónica "
-            "«El Carbón Táctico» (+28 Daño Térmico, +18% Crítico, -15% tiempo de recarga).\n"
-            "• Final C (Vender a Bárbara): +12.000 €$."
+            "RESUMEN DE RECOMPENSAS DE S.A.N.T.A. v2.077 (v1.1.0):\n"
+            "• Final A (Borrar chip): +8.000 €$, Nicolás libre y subfusil icónico «Bastón de Caramelo».\n"
+            "• Final B (Separar chip): +4.000 €$, Certificado Oficial y EL ARSENAL NAVIDEÑO COMPLETO "
+            "(«El Carbón Táctico», «Bastón de Caramelo» y «Árbol de Navidad-2077»).\n"
+            "• Final C (Vender a Bárbara): +12.000 €$ y ametralladora icónica «Árbol de Navidad-2077»."
         ),
         "santa_shard_liq_name": "Orden de Liquidación Total — Caso Noel",
         "santa_shard_liq_desc": (
@@ -297,7 +297,11 @@ def build_loc_dicts() -> tuple[dict[str, str], dict[str, str]]:
             "Válido por un burrito tibio y una sonrisa sin anuncios."
         ),
         "santa_item_coal_name": "El Carbón Táctico",
-        "santa_item_coal_desc": "Pistola icónica regalada por S.A.N.T.A. v2.077 desde el quiosco cuatro. Efectos: +28 Daño Térmico, +18% Probabilidad Crítica, -15% tiempo de recarga.",
+        "santa_item_coal_desc": "Pistola icónica negro carbón mate con brasas rojas incandescentes. Bonificaciones: +28 Daño Térmico, +18% Probabilidad Crítica, -15% tiempo de recarga.",
+        "santa_item_candycane_name": "Bastón de Caramelo",
+        "santa_item_candycane_desc": "Subfusil icónico Saratoga pintado a rayas rojo carmesí y blanco caramelo con remates dorados. Efecto «Menta Explosiva»: +24 Daño Térmico, +20% Probabilidad Crítica, +15% cadencia de tiro.",
+        "santa_item_treelmg_name": "Árbol de Navidad-2077",
+        "santa_item_treelmg_desc": "Ametralladora ligera icónica Defender en verde pino metálico con adornos dorados y luces festivas emisivas. Efecto «Ráfaga Festiva»: +22 Daño Térmico, +18 Daño Eléctrico, +30 balas en cargador y -20% retroceso.",
     }
 
     en: dict[str, str] = {
@@ -458,11 +462,11 @@ def build_loc_dicts() -> tuple[dict[str, str], dict[str, str]]:
         ),
         "santa_shard_rewards_name": "Reward Summary — Noel Case",
         "santa_shard_rewards_desc": (
-            "S.A.N.T.A. v2.077 REWARD SUMMARY:\n"
-            "• Ending A (Wipe chip): +€$8,000 and Nicholas freed.\n"
-            "• Ending B (Split chip): +€$4,000, Official Certificate, and iconic pistol "
-            "\"Tactical Coal\" (+28 Thermal Damage, +18% Crit Chance, -15% reload time).\n"
-            "• Ending C (Sell to Barbara): +€$12,000."
+            "S.A.N.T.A. v2.077 REWARD SUMMARY (v1.1.0):\n"
+            "• Ending A (Wipe chip): +€$8,000, Nicholas freed, and iconic SMG \"Candy Cane\".\n"
+            "• Ending B (Split chip): +€$4,000, Official Certificate, and the FULL HOLIDAY ARSENAL "
+            "(\"Tactical Coal\", \"Candy Cane\", and \"Tannenbaum-2077\").\n"
+            "• Ending C (Sell to Barbara): +€$12,000 and iconic LMG \"Tannenbaum-2077\"."
         ),
 
         "santa_shard_liq_name": "Full Liquidation Order — Noel Case",
@@ -494,7 +498,11 @@ def build_loc_dicts() -> tuple[dict[str, str], dict[str, str]]:
             "Good for one lukewarm burrito and an ad-free smile."
         ),
         "santa_item_coal_name": "Tactical Coal",
-        "santa_item_coal_desc": "Iconic pistol gifted by S.A.N.T.A. v2.077 from kiosk four. Bonuses: +28 Thermal Damage, +18% Crit Chance, -15% reload time.",
+        "santa_item_coal_desc": "Iconic matte-charcoal pistol with glowing ember-red sights and trim. Bonuses: +28 Thermal Damage, +18% Crit Chance, -15% reload time.",
+        "santa_item_candycane_name": "Candy Cane",
+        "santa_item_candycane_desc": "Iconic striped crimson-and-white Militech Saratoga SMG with gold trim. Peppermint Burn: +24 Thermal Damage, +20% Crit Chance, +15% fire rate.",
+        "santa_item_treelmg_name": "Tannenbaum-2077",
+        "santa_item_treelmg_desc": "Iconic pine-green Constitutional Defender LMG with gold and crimson holiday trim plus glowing festive lights. Festive Barrage: +22 Thermal Damage, +18 Electric Damage, +30 mag capacity, -20% recoil.",
     }
 
     for row in SANTA_LINES:
@@ -840,7 +848,25 @@ def main() -> None:
         assert (rt_dir / f"{fname}.json").is_file()
         print(f"[Loc OK] {fname} ({len(mapping)} claves, {lbin.stat().st_size:,} B)")
 
-    # 3. Empaquetar SantaV2077.archive (38 entradas exactas)
+    # 2b. Deserializar armas navideñas v1.1.0 + factory santa_items.csv hacia PACK_STAGE
+    w_src_root = SRC_ACTORS_ARCHIVE / "santa_v2077" / "weapons"
+    f_src_json = SRC_ACTORS_ARCHIVE / "santa_v2077" / "factories" / "santa_items.csv.json"
+    if w_src_root.is_dir() and f_src_json.is_file():
+        w_jsons = sorted(w_src_root.rglob("*.json"))
+        for wj in w_jsons:
+            rel_dir = wj.parent.relative_to(SRC_ACTORS_ARCHIVE)
+            out_dir = PACK_STAGE / rel_dir
+            out_dir.mkdir(parents=True, exist_ok=True)
+            _assert_no_ep1(wj.read_text(encoding="utf-8"), str(wj))
+            _run_wk(["convert", "deserialize", str(wj), "-o", str(out_dir)])
+        f_out_dir = PACK_STAGE / "santa_v2077" / "factories"
+        f_out_dir.mkdir(parents=True, exist_ok=True)
+        _assert_no_ep1(f_src_json.read_text(encoding="utf-8"), str(f_src_json))
+        _run_wk(["convert", "deserialize", str(f_src_json), "-o", str(f_out_dir)])
+        assert (f_out_dir / "santa_items.csv").is_file(), "No se generó santa_items.csv"
+        print(f"[Weapons OK] {len(w_jsons)} CR2W de armas navideñas + santa_items.csv compilados")
+
+    # 3. Empaquetar SantaV2077.archive
     assert not list(PACK_STAGE.rglob("*.json")) or all(p.parent == l_dir for p in PACK_STAGE.rglob("*.json"))
     _run_wk(["pack", str(PACK_STAGE), "-o", str(OUT_MOD_DIR)])
     arch_path = OUT_MOD_DIR / "SantaV2077.archive"
@@ -863,6 +889,8 @@ def main() -> None:
         "# S.A.N.T.A. v2.077 (SantaV2077) — ArchiveXL manifest\n"
         "journal:\n"
         "  - santa_v2077\\journal\\santa_v2077.journal\n"
+        "factories:\n"
+        "  - santa_v2077\\factories\\santa_items.csv\n"
         "localization:\n"
         "  onscreens:\n"
         "    en-us: santa_v2077\\localization\\en-us.json\n"

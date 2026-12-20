@@ -1,5 +1,5 @@
-S.A.N.T.A. v2.077 (v1.0.0)
-===========================
+S.A.N.T.A. v2.077 (v1.1.0 — Holiday Arsenal Update)
+==================================================
 Author: 0utKast
 Portal / Central Hub: https://videotutoriales.com/
 GitHub Repository & Releases: https://github.com/0utKast/cyberpunk2077-santa-v2077
@@ -21,10 +21,11 @@ KEY FEATURES
 - 247 original audio files via Audioware: 121 EN + 121 ES studio voice lines, 4 original ElevenLabs cyberpunk Christmas carols (playing automatically from the possessed Burrito machine until you silence the Carol Repeater), and 1 sleigh-bell censor SFX.
 - Automatic EN/ES switching linked directly to Cyberpunk 2077's language settings.
 - 6 collectible humorous shards (Liquidation Order, Night City Naughty List 2077, Rent Invoice in C Major, Moderately Nice Kid Certificate, Survival Manual, Reward Summary).
-- 3 unique endings with real rewards:
-  * Ending A ("Unplug the Miracle"): 8,000 eds — free Nicholas cleanly.
-  * Ending B ("Free Spirit on the Net"): save both Nicholas & S.A.N.T.A. in Kiosk 4 + 4,000 eds + Moderately Nice Kid Certificate + Iconic Legendary Pistol "Tactical Coal" (+28 Thermal Damage, +18% Crit Chance, 15% faster reload).
-  * Ending C ("Asset Liquidation"): 12,000 eds — sell the rights to Barbara Cat.
+- 3 unique endings with custom 3D holiday weapons (Holiday Arsenal v1.1.0):
+  * Ending A ("Unplug the Miracle"): 8,000 eds + Iconic SMG "Candy Cane" (crimson-and-white striped Militech Saratoga, +24 Thermal, +20% Crit, +15% fire rate).
+  * Ending B ("Free Spirit on the Net"): save both Nicholas & S.A.N.T.A. in Kiosk 4 + 4,000 eds + Moderately Nice Kid Certificate + FULL HOLIDAY ARSENAL ("Tactical Coal" matte-charcoal/ember Unity, "Candy Cane" SMG, and "Tannenbaum-2077" pine-green/gold Defender LMG).
+  * Ending C ("Asset Liquidation"): 12,000 eds + Iconic LMG "Tannenbaum-2077" (+22 Thermal, +18 Electric, +30 mag capacity, -20% recoil).
+- Retroactive v1.0.0 save support: loading a completed v1.0.0 save grants all 3 holiday weapons once automatically (plus a quick button in the CET panel).
 - Optional 24-page full-color companion Graphic Novel (PDF & CBZ, EN & ES) hosted in GitHub Releases and Nexus optional files.
 - Optional CET control/debug panel for scouting, fast-traveling to spots, or testing quest stages.
 
@@ -41,7 +42,7 @@ REQUIRED CORE FRAMEWORKS (INSTALL SEPARATELY — NO DLLS BUNDLED)
 INSTALLATION
 ------------
 1. Install all 7 open-source core frameworks above.
-2. Extract SantaV2077_v1.0.0.zip directly into your Cyberpunk 2077 root folder (or install via Vortex / Mod Organizer 2).
+2. Extract SantaV2077_v1.1.0.zip directly into your Cyberpunk 2077 root folder (or install via Vortex / Mod Organizer 2).
 3. Load a free-roam save (Act 2+ / SceneTier == 1) and wait for Ricky "Bargains" Goya's holocall to begin the mission.
 
 AUDIO & AI TRANSPARENCY

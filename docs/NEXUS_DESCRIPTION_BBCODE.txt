@@ -18,18 +18,19 @@ Down on his luck in The Glen, street actor [b]Nicholas Noel[/b] took a cheap Nov
 
 Desperate ad fixer [b]Ricky "Bargains" Goya[/b] reaches out via holocall and begs V to unplug the old man in red before Kiroshi and Militech sue his agency into orbit. Along the way you will tackle possessed machines, scavengers, repo agents, a Confession Kiosk, a relentless Carol Repeater, and razor-tongued IP lawyer [b]Barbara Cat[/b].
 
-[size=5][b]Key Features (v1.0.0)[/b][/size]
+[size=5][b]Key Features (v1.1.0 — Holiday Arsenal Update)[/b][/size]
 [list]
 [*][b]7 Hand-Picked Pedestrian Locations:[/b] Fresh scenes across The Glen and Heywood — zero reused mod spots and clean sightlines.[/*]
 [*][b]Dual-Layer Live Holocall Intro:[/b] Custom [font=Courier New].bk2[/font] video holocall with Ricky "Bargains" Goya synced to EN/ES audio.[/*]
 [*][b]Custom 3D NPCs:[/b] Dedicated Nicholas Noel / S.A.N.T.A. v2.077 model (red coat, white fur trim, full beard, cyan Kiroshi monocle, red temple LED) plus unique appearances for Ricky Goya and Barbara Cat.[/*]
 [*][b]247 Original Audio Files via Audioware:[/b] [b]121 EN + 121 ES[/b] studio voice lines, [b]1 sleigh-bell censor SFX[/b], and [b]4 original cyberpunk Christmas carols[/b] that play automatically from the possessed Burrito machine until you shut down the Carol Repeater.[/*]
 [*][b]6 Collectible Shards:[/b] Liquidation Order, Night City Naughty List 2077, Rent Invoice in C Major, Moderately Nice Kid Certificate, Survival Manual, and Reward Summary.[/*]
-[*][b]3 Unique Endings & Real Rewards:[/b]
+[*][b]3 Unique Endings & Custom 3D Holiday Arsenal (v1.1.0):[/b]
   [list]
-  [*][b]Ending A — Unplug the Miracle:[/b] 8,000 eddies and clean peace for Nicholas.[/*]
-  [*][b]Ending B — Free Spirit on the Net:[/b] Separate the partition to free both Nicholas and S.A.N.T.A. inside Kiosk 4 + 4,000 eddies + Moderately Nice Kid Certificate + Legendary Iconic pistol [b]"Tactical Coal"[/b] (+28 Thermal Damage, +18% Crit Chance, 15% faster reload).[/*]
-  [*][b]Ending C — Asset Liquidation:[/b] 12,000 eddies — sell the chip rights to Barbara Cat.[/*]
+  [*][b]Candy Cane (Iconic SMG):[/b] Crimson-and-white striped Militech Saratoga with gold trim & candy-red emissive sights ([i]Peppermint Burn[/i]: +24 Thermal Damage, +20% Crit Chance, +15% fire rate).[/*]
+  [*][b]Tannenbaum-2077 (Iconic LMG):[/b] Pine-green Constitutional Defender with gold & crimson holiday trim plus glowing festive lights ([i]Festive Barrage[/i]: +22 Thermal, +18 Electric, +30 mag capacity, -20% recoil).[/*]
+  [*][b]Tactical Coal (Iconic Pistol, Visual Upgrade):[/b] Matte charcoal carbon-fiber Unity with glowing ember-red accents & sights (+28 Thermal, +18% Crit Chance, -15% reload time).[/*]
+  [*][b]Ending Rewards:[/b] [b]Ending A[/b] = 8,000 eds + [i]Candy Cane[/i] · [b]Ending B[/b] = 4,000 eds + Certificate + [b]All 3 Holiday Weapons[/b] · [b]Ending C[/b] = 12,000 eds + [i]Tannenbaum-2077[/i]. Existing [font=Courier New]v1.0.0[/font] completed saves receive all 3 weapons automatically (plus a quick button in the CET panel).[/*]
   [/list][/*]
 [*][b]Optional CET Utility Panel:[/b] Inspect quest progress or teleport straight to each act checkpoint for scouting or testing.[/*]
 [/list]
@@ -40,7 +41,7 @@ Available under [b]Optional Files[/b] (manual download, no mod manager required)
 [size=5][b]Installation[/b][/size]
 [list=1]
 [*]Install all 7 required open-source frameworks listed above.[/*]
-[*]Install [font=Courier New]SantaV2077_v1.0.0.zip[/font] via Vortex / Mod Organizer 2, or extract it into your Cyberpunk 2077 root directory.[/*]
+[*]Install [font=Courier New]SantaV2077_v1.1.0.zip[/font] via Vortex / Mod Organizer 2, or extract it into your Cyberpunk 2077 root directory.[/*]
 [*]Load any free-roam save (Act 2+ / post-prologue) and wait for Ricky "Bargains" Goya's holocall to start the quest.[/*]
 [/list]
 
