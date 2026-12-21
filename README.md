@@ -1,10 +1,10 @@
-# Cyberpunk 2077 — S.A.N.T.A. v2.077 (`v1.1.0`)
+# Cyberpunk 2077 — S.A.N.T.A. v2.077 (`v1.1.1`)
 
 ### *Dark-Comedy Holiday Quest Mod · Custom 3D NPC · 3 Custom 3D Holiday Weapons · 7 Locations · 3 Unique Endings* — **247 Original Audio Files (`121 EN + 121 ES` + `4` Cyberpunk Carols + `1` Censor SFX)** · **24-Page Bilingual Graphic Novel (`PDF & CBZ`)** · **100% Base Game `2.x` (`0 ep1`)**
 
 [![License: MIT & Open Permissions](https://img.shields.io/badge/License-MIT%20%28100%25%20Open%20Permissions%29-brightgreen.svg)](LICENSE)
 [![Nexus Mods #41793](https://img.shields.io/badge/Nexus%20Mods-%2341793-da8e35.svg)](https://www.nexusmods.com/cyberpunk2077/mods/41793)
-[![Release v1.1.0](https://img.shields.io/badge/Release-v1.1.0%20Holiday%20Arsenal-00c8ff.svg)](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/tag/v1.1.0)
+[![Release v1.1.1](https://img.shields.io/badge/Release-v1.1.1%20Holiday%20Arsenal-00c8ff.svg)](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/tag/v1.1.1)
 [![YouTube 4K Official Trailer](https://img.shields.io/badge/YouTube-Official%204K%20Trailer-ff0000.svg)](https://youtu.be/KDrxvDVvqzY)
 [![Cyberpunk 2077 2.x](https://img.shields.io/badge/Cyberpunk%202077-2.x%20Base%20Game%20%280%20ep1%29-00f0ff.svg)](#installation--language-switching)
 [![Audio 247 Files](https://img.shields.io/badge/Audio-247%20Files%20%28EN%20%26%20ES%20%2B%204%20Carols%29-00e676.svg)](#audio--ai-transparency)
@@ -19,7 +19,7 @@
 > - **Central Hub / Portal Central:** [videotutoriales.com](https://videotutoriales.com/)
 > - **Nexus Mods Page (`cyberpunk2077/mods/41793`):** [nexusmods.com/cyberpunk2077/mods/41793](https://www.nexusmods.com/cyberpunk2077/mods/41793)
 > - **Watch Official 4K Mod Trailer (`2:10`):** [youtu.be/KDrxvDVvqzY](https://youtu.be/KDrxvDVvqzY)
-> - **Mod Package (`SantaV2077_v1.1.0.zip`, `74.0 MB`):** [GitHub Release `v1.1.0`](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/download/v1.1.0/SantaV2077_v1.1.0.zip) — *Holiday Arsenal Update · Unified Bilingual Edition (EN & ES Voice-Over + 4 Original Cyberpunk Carols + 3 Custom 3D Holiday Weapons)*
+> - **Mod Package (`SantaV2077_v1.1.1.zip`, `74.0 MB`):** [GitHub Release `v1.1.1`](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/download/v1.1.1/SantaV2077_v1.1.1.zip) — *Holiday Arsenal Update · Unified Bilingual Edition (EN & ES Voice-Over + 4 Original Cyberpunk Carols + 3 Custom 3D Holiday Weapons)*
 > - **Free 24-Page Full-Color Graphic Novel (All Languages & Formats):**
 >   - English PDF (`21.8 MB`): [View in Repo (`comic/S_A_N_T_A_v2077_Full_Comic_EN.pdf`)](comic/S_A_N_T_A_v2077_Full_Comic_EN.pdf) · [Direct Release Download](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/download/v1.0.0/S_A_N_T_A_v2077_Full_Comic_EN.pdf)
 >   - English CBZ (`68.3 MB`): [Direct Release Download (`S_A_N_T_A_v2077_Full_Comic_EN.cbz`)](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/download/v1.0.0/S_A_N_T_A_v2077_Full_Comic_EN.cbz)
@@ -69,6 +69,9 @@ Struggling street actor **Nicholas Noel** accepted a cheap November promo gig fr
    - **Upgraded `"Tactical Coal"` Pistol (`Items.SantaV2077_TacticalCoal`):** Custom matte charcoal carbon-fiber & glowing ember-red 3D finish (`+28` Thermal Damage, `+18%` Crit Chance, `-15%` reload time).
    - **Retroactive Grant for `v1.0.0` Saves:** Completed saves (`stage >= 90`) automatically receive the new Holiday Arsenal once on load (or via the CET panel button).
 
+### What's New in `v1.1.1` (*19-Locale Compatibility Patch*)
+- Expanded `SantaV2077.yaml` (all 96 Audioware voices) and `SantaV2077.xl` (ArchiveXL, zero tabs) to all 19 official Cyberpunk 2077 locales with clean English fallback for non-EN/ES game languages (`es-es`/`es-mx` unchanged).
+
 ### What's New in `v1.1.0` (*Holiday Arsenal Update*)
 - Added 2 brand-new custom 3D iconic Christmas weapons (`Candy Cane` SMG & `Tannenbaum-2077` LMG) built from 100% base-game modular weapon parts (`slotPartListPreset` + `IconicWeapon` + `Quality.IconicItem`).
 - Upgraded `Tactical Coal` pistol with a custom matte carbon-fiber & glowing ember-red 3D appearance.
@@ -86,7 +89,7 @@ Struggling street actor **Nicholas Noel** accepted a cheap November promo gig fr
   - [RED4ext](https://github.com/WopsS/RED4ext) · [ArchiveXL](https://github.com/psiberx/cp2077-archive-xl) · [TweakXL](https://github.com/psiberx/cp2077-tweak-xl) · [Codeware](https://github.com/psiberx/cp2077-codeware) · [redscript](https://github.com/jac3km4/redscript) · [Audioware](https://github.com/cyb3rpsych0s1s/audioware) · [Cyber Engine Tweaks (CET)](https://github.com/maximegmd/CyberEngineTweaks)
 
 1. Install all 7 frameworks above.
-2. Download [`SantaV2077_v1.1.0.zip`](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/download/v1.1.0/SantaV2077_v1.1.0.zip) and install via **Vortex** / **MO2**, or extract directly into your `Cyberpunk 2077` root folder.
+2. Download [`SantaV2077_v1.1.1.zip`](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/download/v1.1.1/SantaV2077_v1.1.1.zip) and install via **Vortex** / **MO2**, or extract directly into your `Cyberpunk 2077` root folder.
 3. Load any free-roam save (Act 2+ / `SceneTier == 1`) and wait for Ricky Goya's holocall.
 4. Language (`EN` / `ES`) switches automatically based on Cyberpunk 2077's **Settings → Language**.
 
@@ -137,6 +140,6 @@ cyberpunk2077-santa-v2077/
 ## 3. Instalación en Español y Permisos Abiertos
 
 1. Instala por separado los **7 frameworks open-source** (`RED4ext`, `ArchiveXL`, `TweakXL`, `Codeware`, `redscript`, `Audioware` y `Cyber Engine Tweaks`; nunca se incluyen `.dll`).
-2. Descarga [`SantaV2077_v1.1.0.zip`](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/download/v1.1.0/SantaV2077_v1.1.0.zip) e instálalo con **Vortex** / **MO2** o extráelo en la raíz de **Cyberpunk 2077**.
+2. Descarga [`SantaV2077_v1.1.1.zip`](https://github.com/0utKast/cyberpunk2077-santa-v2077/releases/download/v1.1.1/SantaV2077_v1.1.1.zip) e instálalo con **Vortex** / **MO2** o extráelo en la raíz de **Cyberpunk 2077**.
 3. Carga una partida en modo libre (Acto 2+ / `SceneTier == 1`) y espera la videollamada de Ricky «Chollos» Goya.
 4. **Permisos 100 % Abiertos (MIT):** libre modificación, reutilización, traducción y redistribución acreditando a **0utKast** y a los autores open-source de [`CREDITS.md`](CREDITS.md).

@@ -1,10 +1,26 @@
 # S.A.N.T.A. v2.077 (SantaV2077) — ArchiveXL manifest
 journal:
-  - santa_v2077\journal\santa_v2077.journal
+- santa_v2077\journal\santa_v2077.journal
 factories:
-  - santa_v2077\factories\santa_items.csv
+- santa_v2077\factories\santa_items.csv
 localization:
   onscreens:
     en-us: santa_v2077\localization\en-us.json
     es-es: santa_v2077\localization\es-es.json
     es-mx: santa_v2077\localization\es-es.json
+    de-de: santa_v2077\localization\en-us.json
+    fr-fr: santa_v2077\localization\en-us.json
+    pl-pl: santa_v2077\localization\en-us.json
+    pt-br: santa_v2077\localization\en-us.json
+    it-it: santa_v2077\localization\en-us.json
+    ru-ru: santa_v2077\localization\en-us.json
+    jp-jp: santa_v2077\localization\en-us.json
+    kr-kr: santa_v2077\localization\en-us.json
+    zh-cn: santa_v2077\localization\en-us.json
+    zh-tw: santa_v2077\localization\en-us.json
+    cz-cz: santa_v2077\localization\en-us.json
+    hu-hu: santa_v2077\localization\en-us.json
+    tr-tr: santa_v2077\localization\en-us.json
+    ar-ar: santa_v2077\localization\en-us.json
+    th-th: santa_v2077\localization\en-us.json
+    ua-ua: santa_v2077\localization\en-us.json
